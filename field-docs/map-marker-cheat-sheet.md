@@ -40,238 +40,460 @@ Snippets encased by square brackets (`[`, `]`) are to be replaced with the relev
 | Point of Interest | POI [Marker Name] | POI Spruce |
 
 
-<details>
-<summary><strong>Objective Names (Aurebesh)</strong></summary>
 
-| Letter | Designation |
-|:---:|---|
-| A | Aurek |
-| B | Besh |
-| D | Dorn |
-| E | Esk |
-| G | Grek |
-| H | Herf |
-| J | Jenth |
-| K | Krill |
-| L | Leth |
-| M | Mern |
-| P | Peth |
-| Q | Qek |
-| R | Resh |
-| S | Senth |
-| T | Trill |
-| U | Usk |
-| V | Vev |
-| X | Xesh |
-| Y | Yirt |
-| Z | Zerek |
+<div class="objective-chart marker-chart">
 
-</details>
+  <div class="objective-header">
+    <h2>Marker Designations</h2>
+    <p>Reference list of approved marker naming conventions.</p>
+    <input
+      type="search"
+      id="markerSearch"
+      placeholder="Search marker designations..."
+      aria-label="Search marker designations"
+    >
+  </div>
 
-<details>
-<summary><strong>Marker Names (Creatures)</strong></summary>
+  <div class="objective-list" id="markerList">
 
-| Letter | Designation |
-|:---:|---|
-| A | Acklay |
-| B | Bocatt |
-| C | Cannok |
-| D | Dewback |
-| E | Elix |
-| F | Firebeetle |
-| G | Gundark |
-| H | Howler |
-| I | Icewolf |
-| J | Jawa |
-| K | Krayt |
-| L | Lothcat |
-| M | Merdoc |
-| N | Nexu |
-| O | Orray |
-| P | Porg |
-| R | Rancor |
-| S | Sarlacc |
-| T | Tauntaun |
-| V | Vulptex |
-| W | Wampa |
-| Y | Yayax |
-| Z | Zakkeg |
+    <!-- AUREBESH -->
+    <details class="objective">
+      <summary>Objective Names (Aurebesh)</summary>
+      <div class="objective-content">
+        <div class="marker-grid">
+          <div class="marker-entry"><strong>A</strong><span>Aurek</span></div>
+          <div class="marker-entry"><strong>B</strong><span>Besh</span></div>
+          <div class="marker-entry"><strong>D</strong><span>Dorn</span></div>
+          <div class="marker-entry"><strong>E</strong><span>Esk</span></div>
+          <div class="marker-entry"><strong>G</strong><span>Grek</span></div>
+          <div class="marker-entry"><strong>H</strong><span>Herf</span></div>
+          <div class="marker-entry"><strong>J</strong><span>Jenth</span></div>
+          <div class="marker-entry"><strong>K</strong><span>Krill</span></div>
+          <div class="marker-entry"><strong>L</strong><span>Leth</span></div>
+          <div class="marker-entry"><strong>M</strong><span>Mern</span></div>
+          <div class="marker-entry"><strong>P</strong><span>Peth</span></div>
+          <div class="marker-entry"><strong>Q</strong><span>Qek</span></div>
+          <div class="marker-entry"><strong>R</strong><span>Resh</span></div>
+          <div class="marker-entry"><strong>S</strong><span>Senth</span></div>
+          <div class="marker-entry"><strong>T</strong><span>Trill</span></div>
+          <div class="marker-entry"><strong>U</strong><span>Usk</span></div>
+          <div class="marker-entry"><strong>V</strong><span>Vev</span></div>
+          <div class="marker-entry"><strong>X</strong><span>Xesh</span></div>
+          <div class="marker-entry"><strong>Y</strong><span>Yirt</span></div>
+          <div class="marker-entry"><strong>Z</strong><span>Zerek</span></div>
+        </div>
+      </div>
+    </details>
 
-</details>
+    <!-- CREATURES -->
+    <details class="objective">
+      <summary>Marker Names (Creatures)</summary>
+      <div class="objective-content">
+        <div class="marker-grid">
+          <div class="marker-entry"><strong>A</strong><span>Acklay</span></div>
+          <div class="marker-entry"><strong>B</strong><span>Bocatt</span></div>
+          <div class="marker-entry"><strong>C</strong><span>Cannok</span></div>
+          <div class="marker-entry"><strong>D</strong><span>Dewback</span></div>
+          <div class="marker-entry"><strong>E</strong><span>Elix</span></div>
+          <div class="marker-entry"><strong>F</strong><span>Firebeetle</span></div>
+          <div class="marker-entry"><strong>G</strong><span>Gundark</span></div>
+          <div class="marker-entry"><strong>H</strong><span>Howler</span></div>
+          <div class="marker-entry"><strong>I</strong><span>Icewolf</span></div>
+          <div class="marker-entry"><strong>J</strong><span>Jawa</span></div>
+          <div class="marker-entry"><strong>K</strong><span>Krayt</span></div>
+          <div class="marker-entry"><strong>L</strong><span>Lothcat</span></div>
+          <div class="marker-entry"><strong>M</strong><span>Merdoc</span></div>
+          <div class="marker-entry"><strong>N</strong><span>Nexu</span></div>
+          <div class="marker-entry"><strong>O</strong><span>Orray</span></div>
+          <div class="marker-entry"><strong>P</strong><span>Porg</span></div>
+          <div class="marker-entry"><strong>R</strong><span>Rancor</span></div>
+          <div class="marker-entry"><strong>S</strong><span>Sarlacc</span></div>
+          <div class="marker-entry"><strong>T</strong><span>Tauntaun</span></div>
+          <div class="marker-entry"><strong>V</strong><span>Vulptex</span></div>
+          <div class="marker-entry"><strong>W</strong><span>Wampa</span></div>
+          <div class="marker-entry"><strong>Y</strong><span>Yayax</span></div>
+          <div class="marker-entry"><strong>Z</strong><span>Zakkeg</span></div>
+        </div>
+      </div>
+    </details>
 
-<details>
-<summary><strong>Marker Names (Wood)</strong></summary>
+    <!-- WOOD -->
+    <details class="objective">
+      <summary>Marker Names (Wood)</summary>
+      <div class="objective-content">
+        <div class="marker-grid">
+          <div class="marker-entry"><strong>A</strong><span>Aspen</span></div>
+          <div class="marker-entry"><strong>B</strong><span>Birch</span></div>
+          <div class="marker-entry"><strong>C</strong><span>Ceder</span></div>
+          <div class="marker-entry"><strong>D</strong><span>Danta</span></div>
+          <div class="marker-entry"><strong>E</strong><span>Elm</span></div>
+          <div class="marker-entry"><strong>F</strong><span>Fir</span></div>
+          <div class="marker-entry"><strong>G</strong><span>Greenheart</span></div>
+          <div class="marker-entry"><strong>H</strong><span>Hawthorn</span></div>
+          <div class="marker-entry"><strong>I</strong><span>Iroko</span></div>
+          <div class="marker-entry"><strong>J</strong><span>Jarrah</span></div>
+          <div class="marker-entry"><strong>K</strong><span>Koto</span></div>
+          <div class="marker-entry"><strong>M</strong><span>Maple</span></div>
+          <div class="marker-entry"><strong>N</strong><span>Narra</span></div>
+          <div class="marker-entry"><strong>O</strong><span>Oak</span></div>
+          <div class="marker-entry"><strong>P</strong><span>Pine</span></div>
+          <div class="marker-entry"><strong>Q</strong><span>Quina</span></div>
+          <div class="marker-entry"><strong>R</strong><span>Redwood</span></div>
+          <div class="marker-entry"><strong>S</strong><span>Spruce</span></div>
+          <div class="marker-entry"><strong>T</strong><span>Teak</span></div>
+          <div class="marker-entry"><strong>U</strong><span>Utile</span></div>
+          <div class="marker-entry"><strong>V</strong><span>Verawood</span></div>
+          <div class="marker-entry"><strong>W</strong><span>Walnut</span></div>
+          <div class="marker-entry"><strong>Y</strong><span>Yew</span></div>
+          <div class="marker-entry"><strong>Z</strong><span>Zitan</span></div>
+        </div>
+      </div>
+    </details>
 
-| Letter | Designation |
-|:---:|---|
-| A | Aspen |
-| B | Birch |
-| C | Ceder |
-| D | Danta |
-| E | Elm |
-| F | Fir |
-| G | Greenheart |
-| H | Hawthorn |
-| I | Iroko |
-| J | Jarrah |
-| K | Koto |
-| M | Maple |
-| N | Narra |
-| O | Oak |
-| P | Pine |
-| Q | Quina |
-| R | Redwood |
-| S | Spruce |
-| T | Teak |
-| U | Utile |
-| V | Verawood |
-| W | Walnut |
-| Y | Yew |
-| Z | Zitan |
+    <!-- MINERALS -->
+    <details class="objective">
+      <summary>Marker Names (Minerals)</summary>
+      <div class="objective-content">
+        <div class="marker-grid">
+          <div class="marker-entry"><strong>A</strong><span>Amber</span></div>
+          <div class="marker-entry"><strong>B</strong><span>Bronze</span></div>
+          <div class="marker-entry"><strong>C</strong><span>Copper / Cobalt</span></div>
+          <div class="marker-entry"><strong>D</strong><span>Diamond</span></div>
+          <div class="marker-entry"><strong>E</strong><span>Emerald</span></div>
+          <div class="marker-entry"><strong>G</strong><span>Gold / Garnet</span></div>
+          <div class="marker-entry"><strong>H</strong><span>Halite</span></div>
+          <div class="marker-entry"><strong>I</strong><span>Iron</span></div>
+          <div class="marker-entry"><strong>J</strong><span>Jade</span></div>
+          <div class="marker-entry"><strong>M</strong><span>Mercury</span></div>
+          <div class="marker-entry"><strong>N</strong><span>Nickel</span></div>
+          <div class="marker-entry"><strong>O</strong><span>Onyx</span></div>
+          <div class="marker-entry"><strong>P</strong><span>Platinum / Pearl</span></div>
+          <div class="marker-entry"><strong>R</strong><span>Ruby</span></div>
+          <div class="marker-entry"><strong>S</strong><span>Silver / Sapphire</span></div>
+          <div class="marker-entry"><strong>T</strong><span>Tin / Topaz</span></div>
+          <div class="marker-entry"><strong>Y</strong><span>Yttrium</span></div>
+          <div class="marker-entry"><strong>Z</strong><span>Zinc</span></div>
+        </div>
+      </div>
+    </details>
 
-</details>
+    <!-- POLICE PHONETIC -->
+    <details class="objective">
+      <summary>Marker Names (Police Phonetic)</summary>
+      <div class="objective-content">
+        <div class="marker-grid">
+          <div class="marker-entry"><strong>A</strong><span>Adam</span></div>
+          <div class="marker-entry"><strong>B</strong><span>Boy</span></div>
+          <div class="marker-entry"><strong>D</strong><span>David</span></div>
+          <div class="marker-entry"><strong>E</strong><span>Edward</span></div>
+          <div class="marker-entry"><strong>F</strong><span>Frank</span></div>
+          <div class="marker-entry"><strong>G</strong><span>George</span></div>
+          <div class="marker-entry"><strong>H</strong><span>Henry</span></div>
+          <div class="marker-entry"><strong>J</strong><span>John</span></div>
+          <div class="marker-entry"><strong>K</strong><span>King</span></div>
+          <div class="marker-entry"><strong>L</strong><span>Lincoln</span></div>
+          <div class="marker-entry"><strong>M</strong><span>Mike</span></div>
+          <div class="marker-entry"><strong>N</strong><span>Nora</span></div>
+          <div class="marker-entry"><strong>O</strong><span>Ocean</span></div>
+          <div class="marker-entry"><strong>P</strong><span>Peter</span></div>
+          <div class="marker-entry"><strong>Q</strong><span>Queen</span></div>
+          <div class="marker-entry"><strong>R</strong><span>Robert</span></div>
+          <div class="marker-entry"><strong>S</strong><span>Sam</span></div>
+          <div class="marker-entry"><strong>T</strong><span>Tom</span></div>
+          <div class="marker-entry"><strong>U</strong><span>Union</span></div>
+          <div class="marker-entry"><strong>V</strong><span>Victor</span></div>
+          <div class="marker-entry"><strong>W</strong><span>William</span></div>
+          <div class="marker-entry"><strong>Y</strong><span>Young</span></div>
+          <div class="marker-entry"><strong>Z</strong><span>Zebra</span></div>
+        </div>
+      </div>
+    </details>
 
-<details>
-<summary><strong>Marker Names (Minerals)</strong></summary>
+    <!-- FRUITS -->
+    <details class="objective">
+      <summary>Marker Names (Fruits)</summary>
+      <div class="objective-content">
+        <div class="marker-grid">
+          <div class="marker-entry"><strong>A</strong><span>Apple</span></div>
+          <div class="marker-entry"><strong>B</strong><span>Banana</span></div>
+          <div class="marker-entry"><strong>C</strong><span>Cranberry</span></div>
+          <div class="marker-entry"><strong>D</strong><span>Date</span></div>
+          <div class="marker-entry"><strong>E</strong><span>Elderberry</span></div>
+          <div class="marker-entry"><strong>F</strong><span>Fig</span></div>
+          <div class="marker-entry"><strong>G</strong><span>Grape</span></div>
+          <div class="marker-entry"><strong>H</strong><span>Honeydew</span></div>
+          <div class="marker-entry"><strong>J</strong><span>Jackfruit</span></div>
+          <div class="marker-entry"><strong>K</strong><span>Kiwi</span></div>
+          <div class="marker-entry"><strong>L</strong><span>Lemon</span></div>
+          <div class="marker-entry"><strong>M</strong><span>Mango</span></div>
+          <div class="marker-entry"><strong>N</strong><span>Nectarine</span></div>
+          <div class="marker-entry"><strong>O</strong><span>Orange</span></div>
+          <div class="marker-entry"><strong>P</strong><span>Papaya</span></div>
+          <div class="marker-entry"><strong>Q</strong><span>Quince</span></div>
+          <div class="marker-entry"><strong>R</strong><span>Raspberry</span></div>
+          <div class="marker-entry"><strong>S</strong><span>Strawberry</span></div>
+          <div class="marker-entry"><strong>V</strong><span>Vanilla</span></div>
+          <div class="marker-entry"><strong>W</strong><span>Watermelon</span></div>
+          <div class="marker-entry"><strong>Z</strong><span>Zucchini</span></div>
+        </div>
+      </div>
+    </details>
 
-| Letter | Designation |
-|:---:|---|
-| A | Amber |
-| B | Bronze |
-| C | Copper / Cobalt |
-| D | Diamond |
-| E | Emerald |
-| G | Gold / Garnet |
-| H | Halite |
-| I | Iron |
-| J | Jade |
-| M | Mercury |
-| N | Nickel |
-| O | Onyx |
-| P | Platinum / Pearl |
-| R | Ruby |
-| S | Silver / Sapphire |
-| T | Tin / Topaz |
-| Y | Yttrium |
-| Z | Zinc |
+    <!-- PLANETS -->
+    <details class="objective">
+      <summary>Marker Names (Planets)</summary>
+      <div class="objective-content">
+        <div class="marker-grid">
+          <div class="marker-entry"><strong>A</strong><span>Anaxes</span></div>
+          <div class="marker-entry"><strong>B</strong><span>Bespin</span></div>
+          <div class="marker-entry"><strong>C</strong><span>Cona</span></div>
+          <div class="marker-entry"><strong>D</strong><span>Duro</span></div>
+          <div class="marker-entry"><strong>E</strong><span>Endor</span></div>
+          <div class="marker-entry"><strong>F</strong><span>Feenix</span></div>
+          <div class="marker-entry"><strong>G</strong><span>Ghorman</span></div>
+          <div class="marker-entry"><strong>H</strong><span>Hoth</span></div>
+          <div class="marker-entry"><strong>I</strong><span>Iium</span></div>
+          <div class="marker-entry"><strong>J</strong><span>Jakku</span></div>
+          <div class="marker-entry"><strong>K</strong><span>Kamino</span></div>
+          <div class="marker-entry"><strong>L</strong><span>Lothal</span></div>
+          <div class="marker-entry"><strong>M</strong><span>Mustafar</span></div>
+          <div class="marker-entry"><strong>N</strong><span>Noctu</span></div>
+          <div class="marker-entry"><strong>O</strong><span>Orin</span></div>
+          <div class="marker-entry"><strong>P</strong><span>Pabu</span></div>
+          <div class="marker-entry"><strong>Q</strong><span>Quila</span></div>
+          <div class="marker-entry"><strong>R</strong><span>Ryloth</span></div>
+          <div class="marker-entry"><strong>S</strong><span>Skako</span></div>
+          <div class="marker-entry"><strong>T</strong><span>Tatooine</span></div>
+          <div class="marker-entry"><strong>U</strong><span>Umbara</span></div>
+          <div class="marker-entry"><strong>V</strong><span>Vanqor</span></div>
+          <div class="marker-entry"><strong>W</strong><span>Wayland</span></div>
+          <div class="marker-entry"><strong>X</strong><span>Xorrn</span></div>
+          <div class="marker-entry"><strong>Y</strong><span>Yavin</span></div>
+          <div class="marker-entry"><strong>Z</strong><span>Zeffo</span></div>
+        </div>
+      </div>
+    </details>
 
-</details>
+    <!-- PLATOON CALLSIGNS -->
+    <details class="objective">
+      <summary>Platoon Marker Names (Callsigns)</summary>
+      <div class="objective-content">
+        <p>For element-specific markers only (RPs, OW, etc.).</p>
+        <div class="marker-grid">
+          <div class="marker-entry"><strong>A</strong><span>Alpha / Alor</span></div>
+          <div class="marker-entry"><strong>B</strong><span>Bravo</span></div>
+          <div class="marker-entry"><strong>C</strong><span>Charlie</span></div>
+          <div class="marker-entry"><strong>D</strong><span>Delta</span></div>
+          <div class="marker-entry"><strong>E</strong><span>Echo</span></div>
+          <div class="marker-entry"><strong>F</strong><span>Foxtrot</span></div>
+          <div class="marker-entry"><strong>H</strong><span>Haran</span></div>
+          <div class="marker-entry"><strong>J</strong><span>Jaro</span></div>
+          <div class="marker-entry"><strong>S</strong><span>Sierra / Solus</span></div>
+          <div class="marker-entry"><strong>T</strong><span>Tome</span></div>
+          <div class="marker-entry"><strong>W</strong><span>Warden</span></div>
+          <div class="marker-entry"><strong>Z</strong><span>Zulu</span></div>
+        </div>
+      </div>
+    </details>
 
-<details>
-<summary><strong>Marker Names (Police Phonetic)</strong></summary>
+  </div>
 
-| Letter | Designation |
-|:---:|---|
-| A | Adam |
-| B | Boy |
-| D | David |
-| E | Edward |
-| F | Frank |
-| G | George |
-| H | Henry |
-| J | John |
-| K | King |
-| L | Lincoln |
-| M | Mike |
-| N | Nora |
-| O | Ocean |
-| P | Peter |
-| Q | Queen |
-| R | Robert |
-| S | Sam |
-| T | Tom |
-| U | Union |
-| V | Victor |
-| W | William |
-| Y | Young |
-| Z | Zebra |
+  <p id="noMarkers" hidden>No marker designations found.</p>
+</div>
 
-</details>
+<style>
+.marker-chart {
+  width: 100%;
+  color: #e8e8e8 !important;
+}
 
-<details>
-<summary><strong>Marker Names (Fruits)</strong></summary>
+.marker-chart .objective-header {
+  margin-bottom: 20px;
+}
 
-| Letter | Designation |
-|:---:|---|
-| A | Apple |
-| B | Banana |
-| C | Cranberry |
-| D | Date |
-| E | Elderberry |
-| F | Fig |
-| G | Grape |
-| H | Honeydew |
-| J | Jackfruit |
-| K | Kiwi |
-| L | Lemon |
-| M | Mango |
-| N | Nectarine |
-| O | Orange |
-| P | Papaya |
-| Q | Quince |
-| R | Raspberry |
-| S | Strawberry |
-| V | Vanilla |
-| W | Watermelon |
-| Z | Zucchini |
+.marker-chart .objective-header h2,
+.marker-chart .objective-header p {
+  color: #ffffff !important;
+}
 
-</details>
+.marker-chart .objective-header p {
+  opacity: 0.7;
+  margin-bottom: 15px;
+}
 
-<details>
-<summary><strong>Marker Names (Planets)</strong></summary>
+.marker-chart #markerSearch {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #505866;
+  border-radius: 8px;
+  background: #252a33;
+  color: #ffffff;
+  font-size: 15px;
+}
 
-| Letter | Designation |
-|:---:|---|
-| A | Anaxes |
-| B | Bespin |
-| C | Cona |
-| D | Duro |
-| E | Endor |
-| F | Feenix |
-| G | Ghorman |
-| H | Hoth |
-| I | Iium |
-| J | Jakku |
-| K | Kamino |
-| L | Lothal |
-| M | Mustafar |
-| N | Noctu |
-| O | Orin |
-| P | Pabu |
-| Q | Quila |
-| R | Ryloth |
-| S | Skako |
-| T | Tatooine |
-| U | Umbara |
-| V | Vanqor |
-| W | Wayland |
-| X | Xorrn |
-| Y | Yavin |
-| Z | Zeffo |
+.marker-chart #markerSearch:focus {
+  outline: 2px solid var(--link-color, #4b9eff);
+  outline-offset: 2px;
+}
 
-</details>
+.marker-chart .objective {
+  margin-bottom: 10px;
+  border: 1px solid #454d59;
+  border-radius: 8px;
+  background: #3b414a;
+  overflow: hidden;
+}
 
-<details>
-<summary><strong>Platoon Marker Names (Callsigns)</strong></summary>
+.marker-chart .objective summary {
+  cursor: pointer;
+  padding: 16px;
+  font-weight: 600;
+  color: #ffffff;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
 
-*For element-specific markers only (RPs, OW, etc.).*
+.marker-chart .objective summary::-webkit-details-marker {
+  display: none;
+}
 
-| Letter | Designation |
-|:---:|---|
-| A | Alpha / Alor |
-| B | Bravo |
-| C | Charlie |
-| D | Delta |
-| E | Echo |
-| F | Foxtrot |
-| H | Haran |
-| J | Jaro |
-| S | Sierra / Solus |
-| T | Tome |
-| W | Warden |
-| Z | Zulu |
+.marker-chart .objective summary::after {
+  content: "+";
+  font-size: 20px;
+  opacity: 0.7;
+}
 
-</details>
+.marker-chart .objective[open] summary::after {
+  content: "−";
+}
+
+.marker-chart .objective summary:hover {
+  background: #303640;
+}
+
+.marker-chart .objective-content {
+  padding: 12px 18px 18px;
+  border-top: 1px solid #454d59;
+  color: #e0e0e0;
+}
+
+.marker-chart .objective-content > p {
+  color: #d1d5db;
+  font-size: 14px;
+  margin-top: 0;
+}
+
+/* Marker designation layout */
+.marker-chart .marker-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px 12px;
+}
+
+.marker-chart .marker-entry {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 9px 12px;
+  border-radius: 6px;
+  background: #292f39;
+  min-width: 0;
+}
+
+.marker-chart .marker-entry strong {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 27px;
+  height: 27px;
+  border-radius: 5px;
+  background: #454d59;
+  color: #8db8ff;
+  font-size: 13px;
+}
+
+.marker-chart .marker-entry span {
+  color: #e0e0e0;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+/* Search results */
+.marker-chart #noMarkers {
+  text-align: center;
+  padding: 20px;
+  color: #e0e0e0;
+  opacity: 0.7;
+}
+
+.marker-chart [hidden] {
+  display: none !important;
+}
+
+@media (max-width: 600px) {
+  .marker-chart .marker-grid {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+
+<script>
+(function () {
+  const search = document.getElementById("markerSearch");
+  const list = document.getElementById("markerList");
+  const empty = document.getElementById("noMarkers");
+
+  if (!search || !list || !empty) return;
+
+  const categories = Array.from(
+    list.querySelectorAll(".objective")
+  );
+
+  search.addEventListener("input", function () {
+    const query = search.value.trim().toLowerCase();
+    let visibleCategories = 0;
+
+    categories.forEach(function (category) {
+      const entries = Array.from(
+        category.querySelectorAll(".marker-entry")
+      );
+
+      const categoryName = category.querySelector("summary").textContent.toLowerCase();
+
+      const categoryMatches = categoryName.includes(query);
+
+      let visibleEntries = 0;
+
+      entries.forEach(function (entry) {
+        const matches = entry.textContent.toLowerCase().includes(query);
+
+        entry.hidden = !matches && !categoryMatches;
+
+        if (matches || categoryMatches) visibleEntries++;
+      });
+
+      const matches = categoryMatches || visibleEntries > 0;
+
+      category.hidden = !matches;
+
+      if (matches) {
+        visibleCategories++;
+
+        if (query && !categoryMatches) {
+          category.open = true;
+        }
+      }
+    });
+
+    empty.hidden = visibleCategories !== 0;
+  });
+})();
+</script>
 
 
 ## Glossary
