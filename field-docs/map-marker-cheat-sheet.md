@@ -39,7 +39,7 @@ Snippets encased by square brackets (`[`, `]`) are to be replaced with the relev
 | Fire Support Target | TGT [Callsign] [Nr] | TGT Warden 1 |
 | Point of Interest | POI [Marker Name] | POI Spruce |
 
-
+## Marker Name Examples
 
 <div class="objective-chart marker-chart">
 
