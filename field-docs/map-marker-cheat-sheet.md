@@ -390,8 +390,10 @@ Snippets encased by square brackets (`[`, `]`) are to be replaced with the relev
 /* Marker designation layout */
 .marker-grid {
     display: grid;
-    grid-template-columns: 1fr;
-    gap: 8px;
+    grid-template-rows: repeat(5, auto);
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(0, 1fr);
+    gap: 8px 16px;
 }
 
 .marker-chart .marker-entry {
