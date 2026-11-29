@@ -39,125 +39,240 @@ Snippets encased by square brackets (`[`, `]`) are to be replaced with the relev
 | Fire Support Target | TGT [Callsign] [Nr] | TGT Warden 1 |
 | Point of Interest | POI [Marker Name] | POI Spruce |
 
-## Objective Names (Aurebesh)
 
-| Letter | Name | Letter | Name | Letter | Name |
-| --- | --- | --- | --- | --- | --- |
-| A | Aurek | K | Krill | U | Usk |
-| B | Besh | L | Leth | V | Vev |
-| C |  | M | Mern | W |  |
-| D | Dorn | N |  | X | Xesh |
-| E | Esk | O |  | Y | Yirt |
-| F |  | P | Peth | Z | Zerek |
-| G | Grek | Q | Qek |  |  |
-| H | Herf | R | Resh |  |  |
-| I |  | S | Senth |  |  |
-| J | Jenth | T | Trill |  |  |
+<details>
+<summary><strong>Objective Names (Aurebesh)</strong></summary>
 
-## Marker Names (Creatures)
+| Letter | Designation |
+|:---:|---|
+| A | Aurek |
+| B | Besh |
+| D | Dorn |
+| E | Esk |
+| G | Grek |
+| H | Herf |
+| J | Jenth |
+| K | Krill |
+| L | Leth |
+| M | Mern |
+| P | Peth |
+| Q | Qek |
+| R | Resh |
+| S | Senth |
+| T | Trill |
+| U | Usk |
+| V | Vev |
+| X | Xesh |
+| Y | Yirt |
+| Z | Zerek |
 
-| Letter | Name | Letter | Name | Letter | Name |
-| --- | --- | --- | --- | --- | --- |
-| A | Acklay | K | Krayt | U |  |
-| B | Bocatt | L | Lothcat | V | Vulptex |
-| C | Cannok | M | Merdoc | W | Wampa |
-| D | Dewback | N | Nexu | X |  |
-| E | Elix | O | Orray | Y | Yayax |
-| F | Firebeetle | P | Porg | Z | Zakkeg |
-| G | Gundark | Q |  |  |  |
-| H | Howler | R | Rancor |  |  |
-| I | Icewolf | S | Sarlacc |  |  |
-| J | Jawa | T | Tauntaun |  |  |
+</details>
 
-## Marker Names (Wood)
+<details>
+<summary><strong>Marker Names (Creatures)</strong></summary>
 
-| Letter | Name | Letter | Name | Letter | Name |
-| --- | --- | --- | --- | --- | --- |
-| A | Aspen | K | Koto | U | Utile |
-| B | Birch | L |  | V | Verawood |
-| C | Ceder | M | Maple | W | Walnut |
-| D | Danta | N | Narra | X |  |
-| E | Elm | O | Oak | Y | Yew |
-| F | Fir | P | Pine | Z | Zitan |
-| G | Greenheart | Q | Quina |  |  |
-| H | Hawthorn | R | Redwood |  |  |
-| I | Iroko | S | Spruce |  |  |
-| J | Jarrah | T | Teak |  |  |
+| Letter | Designation |
+|:---:|---|
+| A | Acklay |
+| B | Bocatt |
+| C | Cannok |
+| D | Dewback |
+| E | Elix |
+| F | Firebeetle |
+| G | Gundark |
+| H | Howler |
+| I | Icewolf |
+| J | Jawa |
+| K | Krayt |
+| L | Lothcat |
+| M | Merdoc |
+| N | Nexu |
+| O | Orray |
+| P | Porg |
+| R | Rancor |
+| S | Sarlacc |
+| T | Tauntaun |
+| V | Vulptex |
+| W | Wampa |
+| Y | Yayax |
+| Z | Zakkeg |
 
-## Marker Names (Minerals)
+</details>
 
-| Letter | Name | Letter | Name | Letter | Name |
-| --- | --- | --- | --- | --- | --- |
-| A | Amber | K |  | U |  |
-| B | Bronze | L |  | V |  |
-| C | Copper / Cobalt | M | Mercury | W |  |
-| D | Diamond | N | Nickel | X |  |
-| E | Emerald | O | Onyx | Y | Yttrium |
-| F |  | P | Platinum / Pearl | Z | Zinc |
-| G | Gold / Garnet | Q |  |  |  |
-| H | Halite | R | Ruby |  |  |
-| I | Iron | S | Silver / Sapphire |  |  |
-| J | Jade | T | Tin / Topaz |  |  |
+<details>
+<summary><strong>Marker Names (Wood)</strong></summary>
 
-## Marker Names (Police Phonetic)
+| Letter | Designation |
+|:---:|---|
+| A | Aspen |
+| B | Birch |
+| C | Ceder |
+| D | Danta |
+| E | Elm |
+| F | Fir |
+| G | Greenheart |
+| H | Hawthorn |
+| I | Iroko |
+| J | Jarrah |
+| K | Koto |
+| M | Maple |
+| N | Narra |
+| O | Oak |
+| P | Pine |
+| Q | Quina |
+| R | Redwood |
+| S | Spruce |
+| T | Teak |
+| U | Utile |
+| V | Verawood |
+| W | Walnut |
+| Y | Yew |
+| Z | Zitan |
 
-| Letter | Name | Letter | Name | Letter | Name |
-| --- | --- | --- | --- | --- | --- |
-| A | Adam | K | King | U | Union |
-| B | Boy | L | Lincoln | V | Victor |
-| C |  | M | Mike | W | William |
-| D | David | N | Nora | X |  |
-| E | Edward | O | Ocean | Y | Young |
-| F | Frank | P | Peter | Z | Zebra |
-| G | George | Q | Queen |  |  |
-| H | Henry | R | Robert |  |  |
-| I |  | S | Sam |  |  |
-| J | John | T | Tom |  |  |
+</details>
 
-## Marker Names (Fruits)
+<details>
+<summary><strong>Marker Names (Minerals)</strong></summary>
 
-| Letter | Name | Letter | Name | Letter | Name |
-| --- | --- | --- | --- | --- | --- |
-| A | Apple | K | Kiwi | U |  |
-| B | Banana | L | Lemon | V | Vanilla |
-| C | Cranberry | M | Mango | W | Watermelon |
-| D | Date | N | Nectarine | X |  |
-| E | Elderberry | O | Orange | Y |  |
-| F | Fig | P | Papaya | Z | Zucchini |
-| G | Grape | Q | Quince |  |  |
-| H | Honeydew | R | Raspberry |  |  |
-| I |  | S | Strawberry |  |  |
-| J | Jackfruit | T |  |  |  |
+| Letter | Designation |
+|:---:|---|
+| A | Amber |
+| B | Bronze |
+| C | Copper / Cobalt |
+| D | Diamond |
+| E | Emerald |
+| G | Gold / Garnet |
+| H | Halite |
+| I | Iron |
+| J | Jade |
+| M | Mercury |
+| N | Nickel |
+| O | Onyx |
+| P | Platinum / Pearl |
+| R | Ruby |
+| S | Silver / Sapphire |
+| T | Tin / Topaz |
+| Y | Yttrium |
+| Z | Zinc |
 
-## Marker Names (Planets)
+</details>
 
-| Letter | Name | Letter | Name | Letter | Name |
-| --- | --- | --- | --- | --- | --- |
-| A | Anaxes | K | Kamino | U | Umbara |
-| B | Bespin | L | Lothal | V | Vanqor |
-| C | Cona | M | Mustafar | W | Wayland |
-| D | Duro | N | Noctu | X | Xorrn |
-| E | Endor | O | Orin | Y | Yavin |
-| F | Feenix | P | Pabu | Z | Zeffo |
-| G | Ghorman | Q | Quila |  |  |
-| H | Hoth | R | Ryloth |  |  |
-| I | Iium | S | Skako |  |  |
-| J | Jakku | T | Tatooine |  |  |
+<details>
+<summary><strong>Marker Names (Police Phonetic)</strong></summary>
 
-## Platoon Marker Names (Callsigns, To be used for element-specific markers only, RPs, OW, ETC)
+| Letter | Designation |
+|:---:|---|
+| A | Adam |
+| B | Boy |
+| D | David |
+| E | Edward |
+| F | Frank |
+| G | George |
+| H | Henry |
+| J | John |
+| K | King |
+| L | Lincoln |
+| M | Mike |
+| N | Nora |
+| O | Ocean |
+| P | Peter |
+| Q | Queen |
+| R | Robert |
+| S | Sam |
+| T | Tom |
+| U | Union |
+| V | Victor |
+| W | William |
+| Y | Young |
+| Z | Zebra |
 
-| Letter | Name | Letter | Name | Letter | Name |
-| --- | --- | --- | --- | --- | --- |
-| A | Alpha/Alor | K |  | U |  |
-| B | Bravo | L |  | V |  |
-| C | Charlie | M |  | W | Warden |
-| D | Delta | N |  | X |  |
-| E | Echo | O |  | Y |  |
-| F | Foxtrot | P |  | Z | Zulu |
-| G |  | Q |  |  |  |
-| H | Haran | R |  |  |  |
-| I |  | S | Sierra/Solus |  |  |
-| J | Jaro | T | Tome |  |  |
+</details>
+
+<details>
+<summary><strong>Marker Names (Fruits)</strong></summary>
+
+| Letter | Designation |
+|:---:|---|
+| A | Apple |
+| B | Banana |
+| C | Cranberry |
+| D | Date |
+| E | Elderberry |
+| F | Fig |
+| G | Grape |
+| H | Honeydew |
+| J | Jackfruit |
+| K | Kiwi |
+| L | Lemon |
+| M | Mango |
+| N | Nectarine |
+| O | Orange |
+| P | Papaya |
+| Q | Quince |
+| R | Raspberry |
+| S | Strawberry |
+| V | Vanilla |
+| W | Watermelon |
+| Z | Zucchini |
+
+</details>
+
+<details>
+<summary><strong>Marker Names (Planets)</strong></summary>
+
+| Letter | Designation |
+|:---:|---|
+| A | Anaxes |
+| B | Bespin |
+| C | Cona |
+| D | Duro |
+| E | Endor |
+| F | Feenix |
+| G | Ghorman |
+| H | Hoth |
+| I | Iium |
+| J | Jakku |
+| K | Kamino |
+| L | Lothal |
+| M | Mustafar |
+| N | Noctu |
+| O | Orin |
+| P | Pabu |
+| Q | Quila |
+| R | Ryloth |
+| S | Skako |
+| T | Tatooine |
+| U | Umbara |
+| V | Vanqor |
+| W | Wayland |
+| X | Xorrn |
+| Y | Yavin |
+| Z | Zeffo |
+
+</details>
+
+<details>
+<summary><strong>Platoon Marker Names (Callsigns)</strong></summary>
+
+*For element-specific markers only (RPs, OW, etc.).*
+
+| Letter | Designation |
+|:---:|---|
+| A | Alpha / Alor |
+| B | Bravo |
+| C | Charlie |
+| D | Delta |
+| E | Echo |
+| F | Foxtrot |
+| H | Haran |
+| J | Jaro |
+| S | Sierra / Solus |
+| T | Tome |
+| W | Warden |
+| Z | Zulu |
+
+</details>
+
 
 ## Glossary
 
