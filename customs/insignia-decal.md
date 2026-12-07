@@ -49,4 +49,4 @@ For example, the Burger King logo is not permitted.
 
 All available decals can be viewed in <#957956909883875378>.
 
-See [[color-and-visor-rules|Color & Visor Rules]] for additional color restrictions.
+See [Color & Visor Rules]({{ '/customs/color-visor' | relative_url }}) for additional color restrictions.

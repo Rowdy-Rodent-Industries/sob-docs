@@ -21,7 +21,7 @@ In addition to the standard greys, specialized troopers may use:
 If a member chooses to use their squad's color:
 
 - The entire squad must agree on and use that color.
-- The color must be approved in accordance with the [[color-and-visor-rules|Color & Visor Rules]].
+- The color must be approved in accordance with the [Color & Visor Rules]({{ '/customs/color-visor' | relative_url }}).
 
 ## Armor Submission Requirements
 
@@ -61,4 +61,4 @@ These markings must be placed on the left breastplate.
 ## Design Restrictions
 
 - Members may not copy the armor design of an existing armor.
-- All other applicable [[general-armor-rules|General Armor Rules]] and [[color-and-visor-rules|Color & Visor Rules]] must be followed.
+- All other applicable [General Armor Rules]({{ '/customs/general_rules' | relative_url }}) and [Color & Visor Rules]({{ '/customs/color-visor' | relative_url }}) must be followed.
