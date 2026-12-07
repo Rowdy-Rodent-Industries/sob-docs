@@ -10,9 +10,9 @@ These rules apply to all custom armor submissions unless a more specific customi
 
 ## Submissions and Eligibility
 
-- All custom submissions must be made in <#1072502925995286668>. There are no exceptions.
+- All custom submissions must be made in Custom Submissions in Discord. There are no exceptions.
 - Requests for armor or updates may only be submitted after the member has earned the ability to receive that custom.
-- Any alterations to existing armor must be resubmitted in <#1072502925995286668>.
+- Any alterations to existing armor must be resubmitted in Custom Submissions.
 - Major changes will not be permitted on a regular basis. Approval is at the discretion of the Texture Team.
 - Designs may be denied. If a design is denied, the member will be advised of the reasons so amendments can be made.
 
