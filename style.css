@@ -70,6 +70,18 @@
     <div class="navlabel">STANDARD OPERATING PROCEDURES</div>
     <a href="{{ '/sop/leadership-sop' | relative_url }}">Leadership SOP</a>
 
+    <div class="navlabel">Customs Rules and Allotments</div>
+    <a href="{{ '/customs/overview' | relative_url }}">Customs Overview</a>
+    <a href="{{ '/customs/squad-naming' | relative_url }}">Squad Naming Rules</a>
+    <a href="{{ '/customs/general_rules' | relative_url }}">General Armor Rules</a>
+    <a href="{{ '/customs/custom-allotments' | relative_url }}">Custom Allotments</a>
+    <a href="{{ '/customs/helmet-eligibility' | relative_url }}">Helmet Eligibility</a>
+    <a href="{{ '/customs/spec-armor' | relative_url }}">Specialized Trooper Armor</a>
+    <a href="{{ '/customs/color-visor' | relative_url }}">Color & Visor Rules</a>
+    <a href="{{ '/customs/insignia-decal' | relative_url }}">Insignia & Decals Rules</a>
+    <a href="{{ '/customs/faces' | relative_url }}">Custom Face Rules</a>
+    <a href="{{ '/customs/vehicles' | relative_url }}">Custom Vehicle Rules</a>
+
 </nav>
 
 
