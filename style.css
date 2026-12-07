@@ -72,8 +72,8 @@
 
     <div class="navlabel">Customs Rules and Allotments</div>
     <a href="{{ '/customs/overview' | relative_url }}">Customs Overview</a>
-    <a href="{{ '/customs/squad-naming' | relative_url }}">Squad Naming Rules</a>
     <a href="{{ '/customs/general_rules' | relative_url }}">General Armor Rules</a>
+    <a href="{{ '/customs/squad-naming' | relative_url }}">Squad Naming Rules</a>
     <a href="{{ '/customs/custom-allotments' | relative_url }}">Custom Allotments</a>
     <a href="{{ '/customs/helmet-eligibility' | relative_url }}">Helmet Eligibility</a>
     <a href="{{ '/customs/spec-armor' | relative_url }}">Specialized Trooper Armor</a>

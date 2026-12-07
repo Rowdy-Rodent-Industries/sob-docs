@@ -51,8 +51,8 @@ Operating procedures for different parts of the community
 All information pertaining to customization within the commmunity
 
 - [Customization Overview]({{ '/customs/overview' | relative_url }})
-- [Squad Naming Rules]({{ '/customs/squad-naming' | relative_url }})
 - [General Armor Rules]({{ '/customs/general_rules' | relative_url }})
+- [Squad Naming Rules]({{ '/customs/squad-naming' | relative_url }})
 - [Custom Allotments]({{ '/customs/custom-allotments' | relative_url }})
 - [Helmet Eligibility]({{ '/customs/helmet-eligibility' | relative_url }})
 - [Specialized Trooper Armor]({{ '/customs/spec-armor' | relative_url }})

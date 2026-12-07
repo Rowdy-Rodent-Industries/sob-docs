@@ -4,7 +4,6 @@ title: Faces Rules
 category: Customs
 ---
 
-
 # Custom Face Rules
 
 The following requirements apply to custom Clone Trooper faces.
