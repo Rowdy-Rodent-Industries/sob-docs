@@ -81,6 +81,7 @@
     <a href="{{ '/customs/insignia-decal' | relative_url }}">Insignia & Decals Rules</a>
     <a href="{{ '/customs/faces' | relative_url }}">Custom Face Rules</a>
     <a href="{{ '/customs/vehicles' | relative_url }}">Custom Vehicle Rules</a>
+    <a href="{{ '/customs/color-reference' | relative_url }}">Color References</a>
 
 </nav>
 

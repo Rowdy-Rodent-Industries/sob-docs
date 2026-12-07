@@ -60,3 +60,4 @@ All information pertaining to customization within the commmunity
 - [Insignia & Decals Rules]({{ '/customs/insignia-decal' | relative_url }})
 - [Custom Face Rules]({{ '/customs/faces' | relative_url }})
 - [Custom Vehicle Rules]({{ '/customs/vehicles' | relative_url }})
+- [Color References]({{ '/customs/color-reference' | relative_url }})
