@@ -49,13 +49,13 @@ Operating procedures for different parts of the community
 ## Standard Operating Procedure Documents
 
 
-- [Customization Overview]({{ '/customization/overview' | relative_url }})
-- [Squad Naming Rules]({{ '/customization/squad-naming' | relative_url }})
-- [General Armor Rules]({{ '/customization/general_rules' | relative_url }})
-- [Custom Allotments]({{ '/customization/custom-allotments' | relative_url }})
-- [Helmet Eligibility]({{ '/customization/helmet-eligibility' | relative_url }})
-- [Specialized Trooper Armor]({{ '/customization/spec-armor' | relative_url }})
-- [Color & Visor Rules]({{ '/customization/color-visor' | relative_url }})
-- [Insignia & Decals Rules]({{ '/customization/insignia-decal' | relative_url }})
-- [Custom Face Rules]({{ '/customization/faces' | relative_url }})
-- [Custom Vehicle Rules]({{ '/customization/vehicles' | relative_url }})
+- [Customization Overview]({{ '/customs/overview' | relative_url }})
+- [Squad Naming Rules]({{ '/customs/squad-naming' | relative_url }})
+- [General Armor Rules]({{ '/customs/general_rules' | relative_url }})
+- [Custom Allotments]({{ '/customs/custom-allotments' | relative_url }})
+- [Helmet Eligibility]({{ '/customs/helmet-eligibility' | relative_url }})
+- [Specialized Trooper Armor]({{ '/customs/spec-armor' | relative_url }})
+- [Color & Visor Rules]({{ '/customs/color-visor' | relative_url }})
+- [Insignia & Decals Rules]({{ '/customs/insignia-decal' | relative_url }})
+- [Custom Face Rules]({{ '/customs/faces' | relative_url }})
+- [Custom Vehicle Rules]({{ '/customs/vehicles' | relative_url }})
