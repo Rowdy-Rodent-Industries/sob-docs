@@ -4,6 +4,10 @@ title: Color Codes Reference
 category: Customs
 ---
 
+# Color References
+
+This is the Library of color codes used for the SOB
+
 ## Rank Colors
 
 | Rank | Hex Code | Preview |
