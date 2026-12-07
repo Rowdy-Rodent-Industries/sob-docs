@@ -52,10 +52,10 @@ Trooper customization is rank-restricted:
 
 Company COs and XOs may receive customs for each specialization after achieving all three specializations, regardless of previous billet.
 
-See [[general-armor-rules|General Armor Rules]] for additional information.
+See [General Armor Rules]({{ '/customs/general_rules' | relative_url }}) for additional information.
 
 ## Related Guides
 
-- [[helmet-eligibility|Helmet Eligibility]]
-- [[specialized-armor|Specialized Trooper Armor]]
-- [[color-and-visor-rules|Color & Visor Rules]]
+- [Helmet Eligibility]({{ '/customs/helmet-eligibility' | relative_url }})
+- [Specialized Trooper Armor]({{ '/customs/spec-armor' | relative_url }})
+- [Color & Visor Rules]({{ '/customs/color-visor' | relative_url }})
