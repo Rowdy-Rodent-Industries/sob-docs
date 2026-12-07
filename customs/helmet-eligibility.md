@@ -29,4 +29,4 @@ The following helmets are available to members who meet the corresponding requir
 - Mixing and matching specialized helmets and armor is prohibited.
 - Members using P2 armor must have earned the ability to create a Special Operations Helmet before selecting their helmet.
 
-See [[general-armor-rules|General Armor Rules]] for additional helmet restrictions.
+See [General Armor Rules]({{ '/customs/general_rules' | relative_url }}) for additional helmet restrictions.
