@@ -10,16 +10,16 @@ This section contains the rules and eligibility requirements governing squad nam
 
 ## Guides
 
-- [[squad-naming|Squad Naming]] — Naming standards and Brigade approval.
-- [[general-armor-rules|General Armor Rules]] — Submission procedures, restrictions, edits, and approval.
-- [[custom-allotments|Custom Allotments]] — Available custom items by specialization and rank.
-- [[helmet-eligibility|Helmet Eligibility]] — Approved helmets and their requirements.
-- [[specialized-armor|Specialized Trooper Armor]] — Armor configurations, backpacks, and leadership markings.
-- [[color-and-visor-rules|Color & Visor Rules]] — Permitted colors, rank restrictions, squad colors, and visors.
-- [[insignia-and-decals|Insignia & Decals]] — Achievement insignia and personal decals.
-- [[custom-faces|Custom Faces]] — Clone face customization.
-- [[screen-bracers|Custom Screen Bracers]] — Screen bracer colors and decals.
-- [[custom-vehicles|Custom Vehicles]] — Vehicle customization restrictions.
+- [Squad Naming]( {{ '/customization/squad-naming' | relative_url }} ) — Naming standards and Brigade approval.
+- [General Armor Rules]( {{ '/customization/general_rules' | relative_url }} ) — Submission procedures, restrictions, edits, and approval.
+- [Custom Allotments]( {{ '/customization/custom-allotments' | relative_url }} ) — Available custom items by specialization and rank.
+- [Helmet Eligibility]( {{ '/customization/helmet-eligibility' | relative_url }} ) — Approved helmets and their requirements.
+- [Specialized Trooper Armor]( {{ '/customization/spec-armor' | relative_url }} ) — Armor configurations, backpacks, and leadership markings.
+- [Color & Visor Rules]( {{ '/customization/color-visor' | relative_url }} ) — Permitted colors, rank restrictions, squad colors, and visors.
+- [Insignia & Decals]( {{ '/customization/insignia-decal' | relative_url }} ) — Achievement insignia and personal decals.
+- [Custom Faces]( {{ '/customization/faces' | relative_url }} ) — Clone face customization.
+- [Custom Screen Bracers]( {{ '/customization/screen-bracers' | relative_url }} ) — Screen bracer colors and decals.
+- [Custom Vehicles]( {{ '/customization/vehicles' | relative_url }} ) — Vehicle customization restrictions.
 
 ## Important Submission Information
 
