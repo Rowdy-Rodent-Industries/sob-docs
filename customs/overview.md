@@ -10,16 +10,15 @@ This section contains the rules and eligibility requirements governing squad nam
 
 ## Guides
 
-- [Squad Naming]( {{ '/customization/squad-naming' | relative_url }} ) — Naming standards and Brigade approval.
-- [General Armor Rules]( {{ '/customization/general_rules' | relative_url }} ) — Submission procedures, restrictions, edits, and approval.
-- [Custom Allotments]( {{ '/customization/custom-allotments' | relative_url }} ) — Available custom items by specialization and rank.
-- [Helmet Eligibility]( {{ '/customization/helmet-eligibility' | relative_url }} ) — Approved helmets and their requirements.
-- [Specialized Trooper Armor]( {{ '/customization/spec-armor' | relative_url }} ) — Armor configurations, backpacks, and leadership markings.
-- [Color & Visor Rules]( {{ '/customization/color-visor' | relative_url }} ) — Permitted colors, rank restrictions, squad colors, and visors.
-- [Insignia & Decals]( {{ '/customization/insignia-decal' | relative_url }} ) — Achievement insignia and personal decals.
-- [Custom Faces]( {{ '/customization/faces' | relative_url }} ) — Clone face customization.
-- [Custom Screen Bracers]( {{ '/customization/screen-bracers' | relative_url }} ) — Screen bracer colors and decals.
-- [Custom Vehicles]( {{ '/customization/vehicles' | relative_url }} ) — Vehicle customization restrictions.
+- [Squad Naming]( {{ '/customs/squad-naming' | relative_url }} ) — Naming standards and Brigade approval.
+- [General Armor Rules]( {{ '/customs/general_rules' | relative_url }} ) — Submission procedures, restrictions, edits, and approval.
+- [Custom Allotments]( {{ '/customs/custom-allotments' | relative_url }} ) — Available custom items by specialization and rank.
+- [Helmet Eligibility]( {{ '/customs/helmet-eligibility' | relative_url }} ) — Approved helmets and their requirements.
+- [Specialized Trooper Armor]( {{ '/customs/spec-armor' | relative_url }} ) — Armor configurations, backpacks, and leadership markings.
+- [Color & Visor Rules]( {{ '/customs/color-visor' | relative_url }} ) — Permitted colors, rank restrictions, squad colors, and visors.
+- [Insignia & Decals]( {{ '/customs/insignia-decal' | relative_url }} ) — Achievement insignia and personal decals.
+- [Custom Faces]( {{ '/customs/faces' | relative_url }} ) — Clone face customization.
+- [Custom Vehicles]( {{ '/customs/vehicles' | relative_url }} ) — Vehicle customization restrictions.
 
 ## Important Submission Information
 
