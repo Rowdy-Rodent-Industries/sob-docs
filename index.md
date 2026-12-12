@@ -10,7 +10,7 @@ Welcome to the SOB documentation library. Browse by section or use **Search docu
 ## Community
 
 - [SOB Constitution]({{ '/community/sob-constitution' | relative_url }}) — Community rules and procedures
-- [SOB Discpline Guide]({{ '/community/discpline_guide' | relative_url }}) — Leadership Discpline Guide
+- [SOB Discipline Guide]({{ '/community/discipline_guide' | relative_url }}) — Leadership Discipline Guide
 - [SOB Leadership Structure]({{ '/community/leadership_structure' | relative_url }}) — Leadership Structure
 - [SOB Path to Specialization]({{ '/community/spec_path' | relative_url }}) — The guide to how to be come specialized
 
@@ -38,7 +38,7 @@ Quick references and training handouts for SOB members.
 - [Insertions Reference]({{ '/references/insertions-reference' | relative_url }})
 - [Technician Reference]({{ '/references/technician-reference' | relative_url }})
 - [ARC Reference]({{ '/references/arc-reference' | relative_url }})
-- [Commando Reference]({{ /references/commando-reference' | relative_url }})
+- [Commando Reference]({{ '/references/commando-reference' | relative_url }})
 
 ## Standard Operating Procedure Documents
 
