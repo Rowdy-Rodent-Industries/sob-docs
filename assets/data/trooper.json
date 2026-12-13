@@ -1,0 +1,585 @@
+{
+  "categories": [
+    "Primary Weapon",
+    "Secondary Weapon",
+    "Tertiary Weapon",
+    "Grenades",
+    "Explosives",
+    "Medical Supplies",
+    "Misc Equipment",
+    "Headgear",
+    "Uniform",
+    "Vest",
+    "Backpack",
+    "Facewear",
+    "NVGs",
+    "Binoculars",
+    "Terminal",
+    "Communication",
+    "Watch"
+  ],
+  "qualification": {
+    "Standard": {
+      "name": "Rifleman | Basic Equipment",
+      "training": "",
+      "equipment": {
+        "Primary Weapon": [
+          "DC-15A/S",
+          "DC-15A (Woodstock) | SCT+",
+          "DC-15C | CLC+"
+        ],
+        "Secondary Weapon": [
+          "DC-17s",
+          "DC-17s (Dual) | CP+"
+        ],
+        "Tertiary Weapon": [
+          "RPS-6 (Disposable) | CP+",
+          "DP-23"
+        ],
+        "Grenades": [
+          "Luma Grenade (Any)",
+          "Baradium-Core Thermal Detonator",
+          "Droid Attack Flare Launcher",
+          "Emergency Flare Launcher",
+          "Nacht-10 Impact Smoke (Any)",
+          "Nacht-5 Smoke Grenade (Any)",
+          "Thermal Detonator",
+          "IR Grenade",
+          "M127A1 Hand Held Signal (Any)",
+          "Sonic Detonator",
+          "Droid Popper"
+        ],
+        "Medical Supplies": [
+          "Bandage (Any)",
+          "Bacta 250-1000ml",
+          "Epinepherine Autoinjector",
+          "Symoxin",
+          "Tourniquet (CAT)"
+        ],
+        "Misc Equipment": [
+          "Cable Ties",
+          "Earplugs",
+          "Entrenching Tool",
+          "Fulton MX-991",
+          "Head Lamp",
+          "Helmet Camera",
+          "IR Strobe",
+          "Maglite XL50",
+          "Map Tools",
+          "MicroDAGR",
+          "Spray Paint (Any)",
+          "Wirecutter",
+          "GD300 Android",
+          "Rugged Tablet | CLC+"
+        ],
+        "Headgear": [
+          "Equivalent Rank Helmet"
+        ],
+        "Uniform": [
+          "Equivalent Rank Armour"
+        ],
+        "Vest": [
+          "Clone Trooper Holster",
+          "Heavy Vest | SCT+",
+          "Equivalent Rank Vest"
+        ],
+        "Backpack": [
+          "Clone Trooper Backpack",
+          "Clone RTO Backpack | SL/2IC"
+        ],
+        "Facewear": [
+          "Belt Bag",
+          "Heavy Vest | SCT+",
+          "Clone Trooper Macrobinoculars",
+          "Clone Trooper P2 Helmet Interior",
+          "Clone Trooper Rangefinder",
+          "Clone Trooper Specialist Macrobinoculars"
+        ],
+        "NVGs": [
+          "Clone Trooper NVG Chip",
+          "Clone Tooper Rangefinder",
+          "Clone Trooper Specialist Macrobinoculars",
+          "Clone Trooper Macrobinoculars"
+        ],
+        "Binoculars": [
+          "Clone Trooper Electrobinocular",
+          "Vector 21"
+        ],
+        "Terminal": [
+          "GPS"
+        ],
+        "Communication": [
+          "CWP-8"
+        ],
+        "Watch": [
+          "Watch",
+          "Altimeter Watch"
+        ]
+      }
+    }
+  },
+  "mos": {
+    "Rifleman": {
+      "training": "",
+      "equipment": {}
+    },
+    "AT Trooper": {
+      "name": "AT Trooper",
+      "training": "",
+      "equipment": {
+        "Tertiary Weapon": [
+          "RPS-6"
+        ]
+      },
+      "limit": ""
+    },
+    "Demolitionist": {
+      "name": "Demolitionist",
+      "training": "",
+      "equipment": {
+        "Primary Weapon": [
+          "DC-15A/S GL | Used for MED only",
+          "DC-15A (Woodstock) GL | Used for MED only | SCT+",
+          "DC-15C GL | Used for MED only | CLC+"
+        ],
+        "Grenades": [
+          "Magnetic Explosive Device",
+          "Throwable Charge"
+        ],
+        "Explosives": [
+          "DetPack"
+        ],
+        "Misc Equipment": [
+          "TRX-12 Mine Detection System",
+          "Defusal Kit",
+          "M57 Firing Device",
+          "Advanced Firing Device"
+        ],
+        "Headgear": [
+          "Equivalent Rank EOD Helmet"
+        ],
+        "Uniform": [
+          "Equivalent Rank EOD Armour"
+        ],
+        "Backpack": [
+          "EOD Backpack"
+        ]
+      },
+      "limit": ""
+    },
+    "Grenadier": {
+      "name": "Grenadier",
+      "training": "",
+      "equipment": {
+        "Primary Weapon": [
+          "DC-15A/S GL",
+          "DC-15A GL (Woodstock) | SCT+",
+          "DC-15C GL | CLC+"
+        ]
+      },
+      "limit": ""
+    },
+    "CQC": {
+      "name": "CQC",
+      "training": "",
+      "equipment": {
+        "Explosives": [
+          "DB-90 Breaching Charge"
+        ],
+        "Misc Equipment": [
+          "ALCD-1233 Lockpick",
+          "Cable Ties",
+          "Axe",
+          "Defusal Kit",
+          "M57 Firing Device",
+          "Riot Shield"
+        ]
+      },
+      "limit": ""
+    },
+    "Combat Medic": {
+      "name": "Combat Medic\n(One Per Squad)",
+      "training": "",
+      "equipment": {
+        "Medical Supplies": [
+          "Splint",
+          "Surgical Kit",
+          "Anti-Chemical Inhaler"
+        ],
+        "Headgear": [
+          "Equivalent Rank Medic Helmet"
+        ],
+        "Uniform": [
+          "Equivalent Rank Medic Armour"
+        ],
+        "Backpack": [
+          "Medic Backpack"
+        ]
+      },
+      "limit": "(One Per Squad)"
+    },
+    "Autorifleman": {
+      "name": "Autorifleman",
+      "training": "",
+      "equipment": {
+        "Primary Weapon": [
+          "DC-15L",
+          "Z-6",
+          "Valken-39Y"
+        ]
+      },
+      "limit": ""
+    },
+    "Marksman": {
+      "name": "Marksman",
+      "training": "",
+      "equipment": {
+        "Primary Weapon": [
+          "DC-15LE",
+          "DW-32S",
+          "EE-2 Blaster Rifle",
+          "Valken-38X"
+        ],
+        "Tertiary Weapon": [
+          "DC-15S"
+        ],
+        "Grenades": [
+          "Hunt IR"
+        ],
+        "Medical Supplies": [
+          "Vutalamine"
+        ],
+        "Misc Equipment": [
+          "Hunt IR Monitor"
+        ]
+      },
+      "limit": ""
+    },
+    "Officer - CSM+": {
+      "name": "Officer - CSM+\n(If not running ARC kit)",
+      "training": "",
+      "equipment": {
+        "Primary Weapon": [
+          "DC-15M",
+          "Westar M-5",
+          "Verpine Shatter Rifle"
+        ],
+        "Secondary Weapon": [
+          "DC-17s (Dual)",
+          "RSKF-44 (Single Barrel)"
+        ],
+        "Grenades": [
+          "Personal Shield"
+        ],
+        "Explosives": [
+          "DetPack"
+        ],
+        "Medical Supplies": [
+          "Bacta Patch",
+          "Bacta Spray",
+          "Batroxobine",
+          "Blood IV (Any)",
+          "Morphine Autoinjector",
+          "Pentabenzadrenolyne",
+          "RFX/K Medisensor",
+          "Splint",
+          "Surgical Kit",
+          "Vutalamine",
+          "Anti-Chemical Inhaler"
+        ],
+        "Misc Equipment": [
+          "TRX-12 Mine Detection System",
+          "Defusal Kit",
+          "Advanced Firing Device",
+          "M57 Firing Device",
+          "MM9 HE Rocket"
+        ],
+        "Backpack": [
+          "ARC Trooper Backpack"
+        ],
+        "NVGs": [
+          "Clone Trooper Command Visor (CL+)"
+        ],
+        "Terminal": [
+          "UAV Terminal"
+        ]
+      },
+      "limit": "(If not running ARC kit)"
+    }
+  },
+  "source_columns": [
+    {
+      "name": "Rifleman | Basic Equipment",
+      "training": "",
+      "equipment": {
+        "Primary Weapon": [
+          "DC-15A/S",
+          "DC-15A (Woodstock) | SCT+",
+          "DC-15C | CLC+"
+        ],
+        "Secondary Weapon": [
+          "DC-17s",
+          "DC-17s (Dual) | CP+"
+        ],
+        "Tertiary Weapon": [
+          "RPS-6 (Disposable) | CP+",
+          "DP-23"
+        ],
+        "Grenades": [
+          "Luma Grenade (Any)",
+          "Baradium-Core Thermal Detonator",
+          "Droid Attack Flare Launcher",
+          "Emergency Flare Launcher",
+          "Nacht-10 Impact Smoke (Any)",
+          "Nacht-5 Smoke Grenade (Any)",
+          "Thermal Detonator",
+          "IR Grenade",
+          "M127A1 Hand Held Signal (Any)",
+          "Sonic Detonator",
+          "Droid Popper"
+        ],
+        "Medical Supplies": [
+          "Bandage (Any)",
+          "Bacta 250-1000ml",
+          "Epinepherine Autoinjector",
+          "Symoxin",
+          "Tourniquet (CAT)"
+        ],
+        "Misc Equipment": [
+          "Cable Ties",
+          "Earplugs",
+          "Entrenching Tool",
+          "Fulton MX-991",
+          "Head Lamp",
+          "Helmet Camera",
+          "IR Strobe",
+          "Maglite XL50",
+          "Map Tools",
+          "MicroDAGR",
+          "Spray Paint (Any)",
+          "Wirecutter",
+          "GD300 Android",
+          "Rugged Tablet | CLC+"
+        ],
+        "Headgear": [
+          "Equivalent Rank Helmet"
+        ],
+        "Uniform": [
+          "Equivalent Rank Armour"
+        ],
+        "Vest": [
+          "Clone Trooper Holster",
+          "Heavy Vest | SCT+",
+          "Equivalent Rank Vest"
+        ],
+        "Backpack": [
+          "Clone Trooper Backpack",
+          "Clone RTO Backpack | SL/2IC"
+        ],
+        "Facewear": [
+          "Belt Bag",
+          "Heavy Vest | SCT+",
+          "Clone Trooper Macrobinoculars",
+          "Clone Trooper P2 Helmet Interior",
+          "Clone Trooper Rangefinder",
+          "Clone Trooper Specialist Macrobinoculars"
+        ],
+        "NVGs": [
+          "Clone Trooper NVG Chip",
+          "Clone Tooper Rangefinder",
+          "Clone Trooper Specialist Macrobinoculars",
+          "Clone Trooper Macrobinoculars"
+        ],
+        "Binoculars": [
+          "Clone Trooper Electrobinocular",
+          "Vector 21"
+        ],
+        "Terminal": [
+          "GPS"
+        ],
+        "Communication": [
+          "CWP-8"
+        ],
+        "Watch": [
+          "Watch",
+          "Altimeter Watch"
+        ]
+      }
+    },
+    {
+      "name": "AT Trooper",
+      "training": "",
+      "equipment": {
+        "Tertiary Weapon": [
+          "RPS-6"
+        ]
+      }
+    },
+    {
+      "name": "Demolitionist",
+      "training": "",
+      "equipment": {
+        "Primary Weapon": [
+          "DC-15A/S GL | Used for MED only",
+          "DC-15A (Woodstock) GL | Used for MED only | SCT+",
+          "DC-15C GL | Used for MED only | CLC+"
+        ],
+        "Grenades": [
+          "Magnetic Explosive Device",
+          "Throwable Charge"
+        ],
+        "Explosives": [
+          "DetPack"
+        ],
+        "Misc Equipment": [
+          "TRX-12 Mine Detection System",
+          "Defusal Kit",
+          "M57 Firing Device",
+          "Advanced Firing Device"
+        ],
+        "Headgear": [
+          "Equivalent Rank EOD Helmet"
+        ],
+        "Uniform": [
+          "Equivalent Rank EOD Armour"
+        ],
+        "Backpack": [
+          "EOD Backpack"
+        ]
+      }
+    },
+    {
+      "name": "Grenadier",
+      "training": "",
+      "equipment": {
+        "Primary Weapon": [
+          "DC-15A/S GL",
+          "DC-15A GL (Woodstock) | SCT+",
+          "DC-15C GL | CLC+"
+        ]
+      }
+    },
+    {
+      "name": "CQC",
+      "training": "",
+      "equipment": {
+        "Explosives": [
+          "DB-90 Breaching Charge"
+        ],
+        "Misc Equipment": [
+          "ALCD-1233 Lockpick",
+          "Cable Ties",
+          "Axe",
+          "Defusal Kit",
+          "M57 Firing Device",
+          "Riot Shield"
+        ]
+      }
+    },
+    {
+      "name": "Combat Medic\n(One Per Squad)",
+      "training": "",
+      "equipment": {
+        "Medical Supplies": [
+          "Splint",
+          "Surgical Kit",
+          "Anti-Chemical Inhaler"
+        ],
+        "Headgear": [
+          "Equivalent Rank Medic Helmet"
+        ],
+        "Uniform": [
+          "Equivalent Rank Medic Armour"
+        ],
+        "Backpack": [
+          "Medic Backpack"
+        ]
+      }
+    },
+    {
+      "name": "Autorifleman",
+      "training": "",
+      "equipment": {
+        "Primary Weapon": [
+          "DC-15L",
+          "Z-6",
+          "Valken-39Y"
+        ]
+      }
+    },
+    {
+      "name": "Marksman",
+      "training": "",
+      "equipment": {
+        "Primary Weapon": [
+          "DC-15LE",
+          "DW-32S",
+          "EE-2 Blaster Rifle",
+          "Valken-38X"
+        ],
+        "Tertiary Weapon": [
+          "DC-15S"
+        ],
+        "Grenades": [
+          "Hunt IR"
+        ],
+        "Medical Supplies": [
+          "Vutalamine"
+        ],
+        "Misc Equipment": [
+          "Hunt IR Monitor"
+        ]
+      }
+    },
+    {
+      "name": "Officer - CSM+\n(If not running ARC kit)",
+      "training": "",
+      "equipment": {
+        "Primary Weapon": [
+          "DC-15M",
+          "Westar M-5",
+          "Verpine Shatter Rifle"
+        ],
+        "Secondary Weapon": [
+          "DC-17s (Dual)",
+          "RSKF-44 (Single Barrel)"
+        ],
+        "Grenades": [
+          "Personal Shield"
+        ],
+        "Explosives": [
+          "DetPack"
+        ],
+        "Medical Supplies": [
+          "Bacta Patch",
+          "Bacta Spray",
+          "Batroxobine",
+          "Blood IV (Any)",
+          "Morphine Autoinjector",
+          "Pentabenzadrenolyne",
+          "RFX/K Medisensor",
+          "Splint",
+          "Surgical Kit",
+          "Vutalamine",
+          "Anti-Chemical Inhaler"
+        ],
+        "Misc Equipment": [
+          "TRX-12 Mine Detection System",
+          "Defusal Kit",
+          "Advanced Firing Device",
+          "M57 Firing Device",
+          "MM9 HE Rocket"
+        ],
+        "Backpack": [
+          "ARC Trooper Backpack"
+        ],
+        "NVGs": [
+          "Clone Trooper Command Visor (CL+)"
+        ],
+        "Terminal": [
+          "UAV Terminal"
+        ]
+      }
+    }
+  ]
+}

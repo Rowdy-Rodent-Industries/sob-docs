@@ -1,0 +1,778 @@
+{
+  "categories": [
+    "Primary Weapon",
+    "Secondary Weapon",
+    "Tertiary Weapon",
+    "Grenades",
+    "Explosives",
+    "Drones",
+    "Medical Supplies",
+    "Misc Equipment",
+    "Headgear",
+    "Uniform",
+    "Vest",
+    "Backpack",
+    "Facewear",
+    "NVGs",
+    "Binoculars",
+    "Terminal",
+    "Communication",
+    "Watch"
+  ],
+  "qualification": {
+    "Full Spec": {
+      "name": "Rifleman | Basic Equipment",
+      "training": "Passing of RC Passing Exam",
+      "equipment": {
+        "Primary Weapon": [
+          "DC-17M"
+        ],
+        "Secondary Weapon": [
+          "DC-15s"
+        ],
+        "Tertiary Weapon": [
+          "ACP Repeater Gun",
+          "ACP Scatter Gun"
+        ],
+        "Grenades": [
+          "Luma Grenade (Any)",
+          "Baradium-Core Thermal Detonator",
+          "Droid Attack Flare Launcher",
+          "Emergency Flare Launcher",
+          "Nacht-10 Impact Smoke (Any)",
+          "Nacht-5 Smoke Grenade (Any)",
+          "Sonic Detonator",
+          "Thermal Detonator",
+          "IR Grenade",
+          "M127A1 Hand Held Signal (Any)",
+          "Halothane Grenade",
+          "Droid Popper"
+        ],
+        "Medical Supplies": [
+          "Bandage (Any)",
+          "Bacta 250-1000ml",
+          "Epinepherine Autoinjector",
+          "Symoxin",
+          "Tourniquet (CAT)",
+          "Anti-Chemical Inhaler"
+        ],
+        "Misc Equipment": [
+          "Computer Spike",
+          "Cable Ties",
+          "Earplugs",
+          "Entrenching Tool",
+          "Fulton MX-991",
+          "Head Lamp",
+          "Helmet Camera",
+          "IR Strobe",
+          "Knuckle Plate Vibro Blade",
+          "Maglite XL50",
+          "Map Tools",
+          "Spray Paint (Any)",
+          "Wirecutter",
+          "MicroDAGR",
+          "Rugged Tablet",
+          "ST-91 Stun Cartridge",
+          "GD300 Android"
+        ],
+        "Headgear": [
+          "Katarn I Commando Helmet | Role Specific"
+        ],
+        "Uniform": [
+          "Katarn-Class Commando Armor | Role Specific"
+        ],
+        "Vest": [
+          "Katarn I Commando Vest | Role Specific"
+        ],
+        "Backpack": [
+          "Katarn I Commando Backpack | Role Specific"
+        ],
+        "Facewear": [
+          "Belt Bag",
+          "Commando Helmet Antenna",
+          "Commando NV Visor",
+          "Commando Vest",
+          "Katarn OS Hud Projector"
+        ],
+        "NVGs": [
+          "Commando Helmet Antenna",
+          "Commando NV Visor",
+          "Katarn Mk1 Visor Chip"
+        ],
+        "Binoculars": [
+          "Clone Trooper Electrobinoculars",
+          "Vector 21"
+        ],
+        "Terminal": [
+          "GPS"
+        ],
+        "Communication": [
+          "CWP-8"
+        ],
+        "Watch": [
+          "Watch",
+          "Altimeter Watch"
+        ]
+      }
+    },
+    "Cadet": {
+      "name": "Cadet",
+      "training": "RC Training",
+      "equipment": {
+        "Primary Weapon": [
+          "DC-17M"
+        ],
+        "Secondary Weapon": [
+          "DC-15s"
+        ],
+        "Tertiary Weapon": [
+          "ACP Repeater Gun",
+          "ACP Scatter Gun"
+        ],
+        "Grenades": [
+          "Luma Grenade (Any)",
+          "Baradium-Core Thermal Detonator",
+          "Droid Attack Flare Launcher",
+          "Emergency Flare Launcher",
+          "Nacht-10 Impact Smoke (Any)",
+          "Nacht-5 Smoke Grenade (Any)",
+          "Sonic Detonator",
+          "Thermal Detonator",
+          "IR Grenade",
+          "M127A1 Hand Held Signal (Any)",
+          "Halothane Grenade",
+          "Droid Popper"
+        ],
+        "Medical Supplies": [
+          "Bandage (Any)",
+          "Bacta 250-1000ml",
+          "Epinepherine Autoinjector",
+          "Symoxin",
+          "Tourniquet (CAT)",
+          "Anti-Chemical Inhaler"
+        ],
+        "Misc Equipment": [
+          "Computer Spike",
+          "Cable Ties",
+          "Earplugs",
+          "Entrenching Tool",
+          "Fulton MX-991",
+          "Head Lamp",
+          "Helmet Camera",
+          "IR Strobe",
+          "Knuckle Plate Vibro Blade",
+          "Maglite XL50",
+          "Map Tools",
+          "Spray Paint (Any)",
+          "Wirecutter",
+          "MicroDAGR",
+          "Rugged Tablet",
+          "ST-91 Stun Cartridge",
+          "GD300 Android"
+        ],
+        "Headgear": [
+          "Katarn I Commando Helmet | Cadet"
+        ],
+        "Uniform": [
+          "Katarn-Class Commando Armor | Cadet"
+        ],
+        "Vest": [
+          "Katarn I Commando Vest | Cadet"
+        ],
+        "Backpack": [
+          "Katarn I Commando Backpack | Cadet"
+        ],
+        "Facewear": [
+          "Belt Bag",
+          "Commando Helmet Antenna",
+          "Commando NV Visor",
+          "Commando Vest",
+          "Katarn OS Hud Projector"
+        ],
+        "NVGs": [
+          "Commando Helmet Antenna",
+          "Commando NV Visor",
+          "Katarn Mk1 Visor Chip"
+        ],
+        "Binoculars": [
+          "Clone Trooper Electrobinoculars",
+          "Vector 21"
+        ],
+        "Terminal": [
+          "GPS"
+        ],
+        "Communication": [
+          "CWP-8"
+        ],
+        "Watch": [
+          "Watch",
+          "Altimeter Watch"
+        ]
+      }
+    }
+  },
+  "mos": {
+    "Rifleman": {
+      "training": "",
+      "equipment": {}
+    },
+    "Enhanced Combat Medic": {
+      "name": "Enhanced Combat Medic\n(One Per Squad)",
+      "training": "Advanced Medical Training",
+      "equipment": {
+        "Secondary Weapon": [
+          "Field Defibrillation Unit"
+        ],
+        "Medical Supplies": [
+          "Adenosine Autoinjector",
+          "Bacta Patch",
+          "Bacta Spray",
+          "Batroxobine",
+          "Morphine Autoinjector",
+          "Pentabenzadrenolyne",
+          "RFX/K Medisensor",
+          "Splint",
+          "Surgical Kit",
+          "Vutalamine"
+        ]
+      },
+      "limit": "(One Per Squad)"
+    },
+    "CQC Specialist": {
+      "name": "CQC Specialist",
+      "training": "Assault Training",
+      "equipment": {
+        "Secondary Weapon": [
+          "Hammer",
+          "RSKF-44 (Single Barrel)"
+        ],
+        "Tertiary Weapon": [
+          "DP-23",
+          "ACP Array Scatter Gun",
+          "Boltblaster Shotgun",
+          "BTX-42 Flamethrower | 1 Per Platoon"
+        ],
+        "Grenades": [
+          "Personal Shield"
+        ],
+        "Explosives": [
+          "DB-90 Breaching Charge"
+        ],
+        "Misc Equipment": [
+          "ALCD-1233 Lockpick",
+          "Axe",
+          "Defusal Kit",
+          "M57 Firing Device"
+        ]
+      },
+      "limit": ""
+    },
+    "Demolitionist": {
+      "name": "Demolitionist",
+      "training": "EOD Training",
+      "equipment": {
+        "Primary Weapon": [
+          "ZH LR GL"
+        ],
+        "Tertiary Weapon": [
+          "RD-4 | 1 Per Platoon",
+          "PLX-1 | 1 Per Platoon",
+          "E403 Assault Cannon | 1 Per Platoon",
+          "Heavy Z-6 | 1 Per Platoon"
+        ],
+        "Grenades": [
+          "Throwable Charge",
+          "Magnetic Explosive Device"
+        ],
+        "Explosives": [
+          "HX-AT Mine",
+          "DB-90 Breaching Charge",
+          "DetPack",
+          "DP-3 Demolition Charge",
+          "EC-01",
+          "APERS Mine Dispenser",
+          "M18A1 Claymore",
+          "M4A1 SLAM",
+          "PMR-3 Anti-Personnel Tripwire Mine",
+          "VS-50 Anti-Personnel Mine"
+        ],
+        "Misc Equipment": [
+          "Advanced Firing Device",
+          "Defusal Kit",
+          "TRX-12 Mine Detection System",
+          "Mine Detector"
+        ]
+      },
+      "limit": ""
+    },
+    "Scout Sniper": {
+      "name": "Scout Sniper",
+      "training": "Recon Training",
+      "equipment": {
+        "Primary Weapon": [
+          "EE-2 Blaster Rifle"
+        ],
+        "Secondary Weapon": [
+          "RSKF-44 (Single Barrel)"
+        ],
+        "Tertiary Weapon": [
+          "ZH Long Rifle",
+          "DC-15X",
+          "Firepuncher",
+          "Bowcaster | 1 Per Platoon"
+        ],
+        "Grenades": [
+          "Hunt IR"
+        ],
+        "Drones": [
+          "Prowler 500 (Packed)",
+          "Prowler 1000 (Packed)",
+          "Hornet",
+          "Raven"
+        ],
+        "Medical Supplies": [
+          "Vutalamine"
+        ],
+        "Misc Equipment": [
+          "SSWT Kit",
+          "UAV Battery",
+          "Hunt IR Monitor"
+        ],
+        "Terminal": [
+          "UAV Terminal"
+        ]
+      },
+      "limit": ""
+    },
+    "Advanced Weapons": {
+      "name": "Advanced Weapons",
+      "training": "RC Training",
+      "equipment": {
+        "Primary Weapon": [
+          "Causality",
+          "LS 150 Heavy Repeater",
+          "Cyclone Repeater",
+          "Z-6"
+        ],
+        "Secondary Weapon": [
+          "RSKF-44 (Single Barrel)",
+          "Causality Pistol"
+        ],
+        "Tertiary Weapon": [
+          "Z-6 Chaingun | 1 Per Platoon",
+          "Heavy Repeater | 1 Per Platoon",
+          "E403 Assault Cannon | 1 Per Platoon",
+          "BTX-42 Flamethrower | 1 Per Platoon",
+          ""
+        ]
+      },
+      "limit": ""
+    },
+    "Technician": {
+      "name": "Technician",
+      "training": "Tech",
+      "equipment": {
+        "Secondary Weapon": [
+          "Spectrum Device"
+        ],
+        "Grenades": [
+          "Auto-Turret (Packed)"
+        ],
+        "Drones": [
+          "Blaster Turret (Packed)",
+          "MSE-6 (Packed)",
+          "Prowler 500 (Packed)",
+          "Prowler 1000 (Packed)",
+          "PAAP",
+          "PATP",
+          "Hornet",
+          "Raven"
+        ],
+        "Misc Equipment": [
+          "Droid Caller",
+          "MSE-6 Maintenance Kit",
+          "MSE-6 Series Manual",
+          "Technician's Datapad",
+          "UAV Battery",
+          "Tech Antenna"
+        ],
+        "Terminal": [
+          "UAV Terminal"
+        ]
+      },
+      "limit": ""
+    }
+  },
+  "source_columns": [
+    {
+      "name": "Rifleman | Basic Equipment",
+      "training": "Passing of RC Passing Exam",
+      "equipment": {
+        "Primary Weapon": [
+          "DC-17M"
+        ],
+        "Secondary Weapon": [
+          "DC-15s"
+        ],
+        "Tertiary Weapon": [
+          "ACP Repeater Gun",
+          "ACP Scatter Gun"
+        ],
+        "Grenades": [
+          "Luma Grenade (Any)",
+          "Baradium-Core Thermal Detonator",
+          "Droid Attack Flare Launcher",
+          "Emergency Flare Launcher",
+          "Nacht-10 Impact Smoke (Any)",
+          "Nacht-5 Smoke Grenade (Any)",
+          "Sonic Detonator",
+          "Thermal Detonator",
+          "IR Grenade",
+          "M127A1 Hand Held Signal (Any)",
+          "Halothane Grenade",
+          "Droid Popper"
+        ],
+        "Medical Supplies": [
+          "Bandage (Any)",
+          "Bacta 250-1000ml",
+          "Epinepherine Autoinjector",
+          "Symoxin",
+          "Tourniquet (CAT)",
+          "Anti-Chemical Inhaler"
+        ],
+        "Misc Equipment": [
+          "Computer Spike",
+          "Cable Ties",
+          "Earplugs",
+          "Entrenching Tool",
+          "Fulton MX-991",
+          "Head Lamp",
+          "Helmet Camera",
+          "IR Strobe",
+          "Knuckle Plate Vibro Blade",
+          "Maglite XL50",
+          "Map Tools",
+          "Spray Paint (Any)",
+          "Wirecutter",
+          "MicroDAGR",
+          "Rugged Tablet",
+          "ST-91 Stun Cartridge",
+          "GD300 Android"
+        ],
+        "Headgear": [
+          "Katarn I Commando Helmet | Role Specific"
+        ],
+        "Uniform": [
+          "Katarn-Class Commando Armor | Role Specific"
+        ],
+        "Vest": [
+          "Katarn I Commando Vest | Role Specific"
+        ],
+        "Backpack": [
+          "Katarn I Commando Backpack | Role Specific"
+        ],
+        "Facewear": [
+          "Belt Bag",
+          "Commando Helmet Antenna",
+          "Commando NV Visor",
+          "Commando Vest",
+          "Katarn OS Hud Projector"
+        ],
+        "NVGs": [
+          "Commando Helmet Antenna",
+          "Commando NV Visor",
+          "Katarn Mk1 Visor Chip"
+        ],
+        "Binoculars": [
+          "Clone Trooper Electrobinoculars",
+          "Vector 21"
+        ],
+        "Terminal": [
+          "GPS"
+        ],
+        "Communication": [
+          "CWP-8"
+        ],
+        "Watch": [
+          "Watch",
+          "Altimeter Watch"
+        ]
+      }
+    },
+    {
+      "name": "Cadet",
+      "training": "RC Training",
+      "equipment": {
+        "Primary Weapon": [
+          "DC-17M"
+        ],
+        "Secondary Weapon": [
+          "DC-15s"
+        ],
+        "Tertiary Weapon": [
+          "ACP Repeater Gun",
+          "ACP Scatter Gun"
+        ],
+        "Grenades": [
+          "Luma Grenade (Any)",
+          "Baradium-Core Thermal Detonator",
+          "Droid Attack Flare Launcher",
+          "Emergency Flare Launcher",
+          "Nacht-10 Impact Smoke (Any)",
+          "Nacht-5 Smoke Grenade (Any)",
+          "Sonic Detonator",
+          "Thermal Detonator",
+          "IR Grenade",
+          "M127A1 Hand Held Signal (Any)",
+          "Halothane Grenade",
+          "Droid Popper"
+        ],
+        "Medical Supplies": [
+          "Bandage (Any)",
+          "Bacta 250-1000ml",
+          "Epinepherine Autoinjector",
+          "Symoxin",
+          "Tourniquet (CAT)",
+          "Anti-Chemical Inhaler"
+        ],
+        "Misc Equipment": [
+          "Computer Spike",
+          "Cable Ties",
+          "Earplugs",
+          "Entrenching Tool",
+          "Fulton MX-991",
+          "Head Lamp",
+          "Helmet Camera",
+          "IR Strobe",
+          "Knuckle Plate Vibro Blade",
+          "Maglite XL50",
+          "Map Tools",
+          "Spray Paint (Any)",
+          "Wirecutter",
+          "MicroDAGR",
+          "Rugged Tablet",
+          "ST-91 Stun Cartridge",
+          "GD300 Android"
+        ],
+        "Headgear": [
+          "Katarn I Commando Helmet | Cadet"
+        ],
+        "Uniform": [
+          "Katarn-Class Commando Armor | Cadet"
+        ],
+        "Vest": [
+          "Katarn I Commando Vest | Cadet"
+        ],
+        "Backpack": [
+          "Katarn I Commando Backpack | Cadet"
+        ],
+        "Facewear": [
+          "Belt Bag",
+          "Commando Helmet Antenna",
+          "Commando NV Visor",
+          "Commando Vest",
+          "Katarn OS Hud Projector"
+        ],
+        "NVGs": [
+          "Commando Helmet Antenna",
+          "Commando NV Visor",
+          "Katarn Mk1 Visor Chip"
+        ],
+        "Binoculars": [
+          "Clone Trooper Electrobinoculars",
+          "Vector 21"
+        ],
+        "Terminal": [
+          "GPS"
+        ],
+        "Communication": [
+          "CWP-8"
+        ],
+        "Watch": [
+          "Watch",
+          "Altimeter Watch"
+        ]
+      }
+    },
+    {
+      "name": "Enhanced Combat Medic\n(One Per Squad)",
+      "training": "Advanced Medical Training",
+      "equipment": {
+        "Secondary Weapon": [
+          "Field Defibrillation Unit"
+        ],
+        "Medical Supplies": [
+          "Adenosine Autoinjector",
+          "Bacta Patch",
+          "Bacta Spray",
+          "Batroxobine",
+          "Morphine Autoinjector",
+          "Pentabenzadrenolyne",
+          "RFX/K Medisensor",
+          "Splint",
+          "Surgical Kit",
+          "Vutalamine"
+        ]
+      }
+    },
+    {
+      "name": "CQC Specialist",
+      "training": "Assault Training",
+      "equipment": {
+        "Secondary Weapon": [
+          "Hammer",
+          "RSKF-44 (Single Barrel)"
+        ],
+        "Tertiary Weapon": [
+          "DP-23",
+          "ACP Array Scatter Gun",
+          "Boltblaster Shotgun",
+          "BTX-42 Flamethrower | 1 Per Platoon"
+        ],
+        "Grenades": [
+          "Personal Shield"
+        ],
+        "Explosives": [
+          "DB-90 Breaching Charge"
+        ],
+        "Misc Equipment": [
+          "ALCD-1233 Lockpick",
+          "Axe",
+          "Defusal Kit",
+          "M57 Firing Device"
+        ]
+      }
+    },
+    {
+      "name": "Demolitionist",
+      "training": "EOD Training",
+      "equipment": {
+        "Primary Weapon": [
+          "ZH LR GL"
+        ],
+        "Tertiary Weapon": [
+          "RD-4 | 1 Per Platoon",
+          "PLX-1 | 1 Per Platoon",
+          "E403 Assault Cannon | 1 Per Platoon",
+          "Heavy Z-6 | 1 Per Platoon"
+        ],
+        "Grenades": [
+          "Throwable Charge",
+          "Magnetic Explosive Device"
+        ],
+        "Explosives": [
+          "HX-AT Mine",
+          "DB-90 Breaching Charge",
+          "DetPack",
+          "DP-3 Demolition Charge",
+          "EC-01",
+          "APERS Mine Dispenser",
+          "M18A1 Claymore",
+          "M4A1 SLAM",
+          "PMR-3 Anti-Personnel Tripwire Mine",
+          "VS-50 Anti-Personnel Mine"
+        ],
+        "Misc Equipment": [
+          "Advanced Firing Device",
+          "Defusal Kit",
+          "TRX-12 Mine Detection System",
+          "Mine Detector"
+        ]
+      }
+    },
+    {
+      "name": "Scout Sniper",
+      "training": "Recon Training",
+      "equipment": {
+        "Primary Weapon": [
+          "EE-2 Blaster Rifle"
+        ],
+        "Secondary Weapon": [
+          "RSKF-44 (Single Barrel)"
+        ],
+        "Tertiary Weapon": [
+          "ZH Long Rifle",
+          "DC-15X",
+          "Firepuncher",
+          "Bowcaster | 1 Per Platoon"
+        ],
+        "Grenades": [
+          "Hunt IR"
+        ],
+        "Drones": [
+          "Prowler 500 (Packed)",
+          "Prowler 1000 (Packed)",
+          "Hornet",
+          "Raven"
+        ],
+        "Medical Supplies": [
+          "Vutalamine"
+        ],
+        "Misc Equipment": [
+          "SSWT Kit",
+          "UAV Battery",
+          "Hunt IR Monitor"
+        ],
+        "Terminal": [
+          "UAV Terminal"
+        ]
+      }
+    },
+    {
+      "name": "Advanced Weapons",
+      "training": "RC Training",
+      "equipment": {
+        "Primary Weapon": [
+          "Causality",
+          "LS 150 Heavy Repeater",
+          "Cyclone Repeater",
+          "Z-6"
+        ],
+        "Secondary Weapon": [
+          "RSKF-44 (Single Barrel)",
+          "Causality Pistol"
+        ],
+        "Tertiary Weapon": [
+          "Z-6 Chaingun | 1 Per Platoon",
+          "Heavy Repeater | 1 Per Platoon",
+          "E403 Assault Cannon | 1 Per Platoon",
+          "BTX-42 Flamethrower | 1 Per Platoon",
+          ""
+        ]
+      }
+    },
+    {
+      "name": "Technician",
+      "training": "Tech",
+      "equipment": {
+        "Secondary Weapon": [
+          "Spectrum Device"
+        ],
+        "Grenades": [
+          "Auto-Turret (Packed)"
+        ],
+        "Drones": [
+          "Blaster Turret (Packed)",
+          "MSE-6 (Packed)",
+          "Prowler 500 (Packed)",
+          "Prowler 1000 (Packed)",
+          "PAAP",
+          "PATP",
+          "Hornet",
+          "Raven"
+        ],
+        "Misc Equipment": [
+          "Droid Caller",
+          "MSE-6 Maintenance Kit",
+          "MSE-6 Series Manual",
+          "Technician's Datapad",
+          "UAV Battery",
+          "Tech Antenna"
+        ],
+        "Terminal": [
+          "UAV Terminal"
+        ]
+      }
+    }
+  ]
+}

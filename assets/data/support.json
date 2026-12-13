@@ -1,0 +1,572 @@
+{
+  "categories": [
+    "Primary Weapon",
+    "Secondary Weapon",
+    "Tertiary Weapon",
+    "Grenades",
+    "Explosives",
+    "Drones",
+    "Medical Supplies",
+    "Misc Equipment",
+    "Headgear",
+    "Uniform",
+    "Vest",
+    "Backpack",
+    "Facewear",
+    "NVGs",
+    "Binocluars",
+    "Terminal",
+    "Communication",
+    "Watch"
+  ],
+  "qualification": {
+    "Ground": {
+      "name": "Ground | Basic Equipment",
+      "training": "",
+      "equipment": {
+        "Primary Weapon": [
+          "DC-15A/S",
+          "DC-15A/S GL",
+          "DC-15C | CP+",
+          "DC-15C GL | CP+",
+          "DC-15L",
+          "DC-15LE",
+          "Z6",
+          "ACP-Array Scatter Gun",
+          "Arkanian Blaster"
+        ],
+        "Secondary Weapon": [
+          "A180",
+          "DC-17s",
+          "DC-17s (Dual) | CP+"
+        ],
+        "Tertiary Weapon": [
+          "RPS-6 (Disposable) | CP+",
+          "AD-BM12 (Tripod)",
+          "AD-BM12 (Tube)"
+        ],
+        "Grenades": [
+          "Luma Grenade (Any)",
+          "Baradium-Core Thermal Detonator",
+          "Droid Attack Flare Launcher",
+          "Emergency Flare Launcher",
+          "Nacht-10 Impact Smoke (Any)",
+          "Nacht-5 Smoke Grenade (Any)",
+          "Thermal Detonator",
+          "IR Grenade",
+          "M127A1 Hand Held Signal (Any)",
+          "Halothane Grenade",
+          "Personal Shields",
+          "MED",
+          "Sonic Detonator",
+          "Throwable Charge",
+          "Droid Popper"
+        ],
+        "Drones": [
+          "Prowler 500 (Packed)",
+          "Honeybadger",
+          "Raven",
+          "Hornet",
+          "Wasp (All Variants)"
+        ],
+        "Medical Supplies": [
+          "Bandage (Any)",
+          "Bacta 250-1000ml",
+          "Epinepherine Autoinjector",
+          "Symoxin",
+          "Tourniquet (CAT)"
+        ],
+        "Misc Equipment": [
+          "Cable Ties",
+          "Earplugs",
+          "Entrenching Tool",
+          "Fulton MX-991",
+          "Head Lamp",
+          "Helmet Camera",
+          "IR Strobe",
+          "Maglite XL50",
+          "Map Tools",
+          "Spray Paint (Any)",
+          "Wirecutter",
+          "ALCD Lockpick",
+          "Entrenching Tool",
+          "UAV Battery",
+          "Advanced Firing Device",
+          "MicroDAGR",
+          "GD300 Android",
+          "Rugged Tablet"
+        ],
+        "Headgear": [
+          "Field Support Helmet"
+        ],
+        "Uniform": [
+          "Field Support Uniform"
+        ],
+        "Vest": [
+          "Clone Trooper Holster",
+          "Field Support Suspenders",
+          "Equivelant Rank Vest"
+        ],
+        "Backpack": [
+          "Field Support Backpack"
+        ],
+        "Facewear": [
+          "Belt Bag",
+          "Clone Trooper P2 Helmet Interior"
+        ],
+        "NVGs": [
+          "Clone Trooper Macrobinoculars",
+          "Clone Trooper NVG Chip",
+          "Clone Tooper Rangefinder",
+          "Clone Trooper Specialist Macrobinoculars"
+        ],
+        "Binocluars": [
+          "Clone Trooper Electrobinocular",
+          "Vector 21"
+        ],
+        "Terminal": [
+          "GPS",
+          "UAV Terminal"
+        ],
+        "Communication": [
+          "CWP-8"
+        ],
+        "Watch": [
+          "Watch",
+          "Altimeter Watch"
+        ]
+      }
+    },
+    "Air": {
+      "name": "Air | Basic Equipment",
+      "training": "",
+      "equipment": {
+        "Secondary Weapon": [
+          "SE-14R"
+        ],
+        "Grenades": [
+          "Luma Grenade (Any)",
+          "Baradium-Core Thermal Detonator",
+          "Droid Attack Flare Launcher",
+          "Emergency Flare Launcher",
+          "Nacht-10 Impact Smoke (Any)",
+          "Nacht-5 Smoke Grenade (Any)",
+          "Thermal Detonator",
+          "IR Grenade",
+          "M127A1 Hand Held Signal (Any)",
+          "Halothane Grenade",
+          "Sonic Detonator"
+        ],
+        "Medical Supplies": [
+          "Bandage (Any)",
+          "Bacta 250-1000ml",
+          "Epinepherine Autoinjector",
+          "Symoxin",
+          "Tourniquet (CAT)",
+          "Splint",
+          "Surgical Kit",
+          "Anti-Chemical Inhaler"
+        ],
+        "Misc Equipment": [
+          "Cable Ties",
+          "Earplugs",
+          "Entrenching Tool",
+          "Fulton MX-991",
+          "Head Lamp",
+          "Helmet Camera",
+          "IR Strobe",
+          "Maglite XL50",
+          "Map Tools",
+          "Spray Paint (Any)",
+          "Wirecutter",
+          "ALCD Lockpick",
+          "Entrenching Tool",
+          "UAV Battery",
+          "Advanced Firing Device",
+          "MicroDAGR",
+          "GD300 Android",
+          "Rugged Tablet"
+        ],
+        "Headgear": [
+          "Clone Pilot Helmet"
+        ],
+        "Uniform": [
+          "Clone Pilot Armor"
+        ],
+        "Vest": [
+          "Clone Trooper Holster",
+          "Field Support Suspenders",
+          "Equivelant Rank Vest"
+        ],
+        "Backpack": [
+          "Clone Pilot Survival Pack (X-Ray)"
+        ],
+        "Facewear": [
+          "Belt Bag",
+          "Clone Trooper P2 Helmet Interior"
+        ],
+        "NVGs": [
+          "Katarn Mk1 Visor Chip"
+        ],
+        "Binocluars": [
+          "Clone Trooper Electrobinocular",
+          "Vector 21"
+        ],
+        "Terminal": [
+          "GPS",
+          "UAV Terminal"
+        ],
+        "Communication": [
+          "CWP-8"
+        ],
+        "Watch": [
+          "Watch",
+          "Altimeter Watch"
+        ]
+      }
+    }
+  },
+  "mos": {
+    "Basic Equipment": {
+      "training": "",
+      "equipment": {}
+    },
+    "Paramedic": {
+      "name": "Paramedic",
+      "training": "",
+      "equipment": {
+        "Secondary Weapon": [
+          "Field Defibrilation Unit"
+        ],
+        "Medical Supplies": [
+          "Bacta Patch",
+          "Bacta Spray",
+          "Batroxobine",
+          "Deraformine",
+          "Morphine Autoinjector",
+          "Nevastrin-8",
+          "Pentabenzadrenolyne (PBA)",
+          "Personal Aid Kit",
+          "RFX/K Medisensor",
+          "Splint",
+          "Surgical Kit",
+          "Vutalamine",
+          "Anti-Chemical Inhaler"
+        ],
+        "Misc Equipment": [
+          "Stretcher (Folded)"
+        ],
+        "Headgear": [
+          "Field Support Medic Helmet"
+        ],
+        "Uniform": [
+          "Field Support Medic Armour"
+        ]
+      },
+      "limit": ""
+    },
+    "Combat Engineer": {
+      "name": "Combat Engineer",
+      "training": "",
+      "equipment": {
+        "Tertiary Weapon": [
+          "RPS-6"
+        ],
+        "Explosives": [
+          "Anti-Personnel Tripwire Mine",
+          "APERS Mine Dispenser",
+          "HX-AT Mine",
+          "M18A1 Claymore",
+          "VS-50 Anti-Personnel Mine",
+          "[DB-90] Breaching Charge",
+          "Detpack",
+          "DP-3",
+          "EC-01",
+          "M4A1 Slam"
+        ],
+        "Misc Equipment": [
+          "M57 Firing Device",
+          "Defusal Kit",
+          "TRX-12 Mine Detection System",
+          "Rope (Any)",
+          "Toolkit",
+          "Wirecutter",
+          "AD-BM",
+          "PAAP/PATP"
+        ]
+      },
+      "limit": ""
+    }
+  },
+  "source_columns": [
+    {
+      "name": "Ground | Basic Equipment",
+      "training": "",
+      "equipment": {
+        "Primary Weapon": [
+          "DC-15A/S",
+          "DC-15A/S GL",
+          "DC-15C | CP+",
+          "DC-15C GL | CP+",
+          "DC-15L",
+          "DC-15LE",
+          "Z6",
+          "ACP-Array Scatter Gun",
+          "Arkanian Blaster"
+        ],
+        "Secondary Weapon": [
+          "A180",
+          "DC-17s",
+          "DC-17s (Dual) | CP+"
+        ],
+        "Tertiary Weapon": [
+          "RPS-6 (Disposable) | CP+",
+          "AD-BM12 (Tripod)",
+          "AD-BM12 (Tube)"
+        ],
+        "Grenades": [
+          "Luma Grenade (Any)",
+          "Baradium-Core Thermal Detonator",
+          "Droid Attack Flare Launcher",
+          "Emergency Flare Launcher",
+          "Nacht-10 Impact Smoke (Any)",
+          "Nacht-5 Smoke Grenade (Any)",
+          "Thermal Detonator",
+          "IR Grenade",
+          "M127A1 Hand Held Signal (Any)",
+          "Halothane Grenade",
+          "Personal Shields",
+          "MED",
+          "Sonic Detonator",
+          "Throwable Charge",
+          "Droid Popper"
+        ],
+        "Drones": [
+          "Prowler 500 (Packed)",
+          "Honeybadger",
+          "Raven",
+          "Hornet",
+          "Wasp (All Variants)"
+        ],
+        "Medical Supplies": [
+          "Bandage (Any)",
+          "Bacta 250-1000ml",
+          "Epinepherine Autoinjector",
+          "Symoxin",
+          "Tourniquet (CAT)"
+        ],
+        "Misc Equipment": [
+          "Cable Ties",
+          "Earplugs",
+          "Entrenching Tool",
+          "Fulton MX-991",
+          "Head Lamp",
+          "Helmet Camera",
+          "IR Strobe",
+          "Maglite XL50",
+          "Map Tools",
+          "Spray Paint (Any)",
+          "Wirecutter",
+          "ALCD Lockpick",
+          "Entrenching Tool",
+          "UAV Battery",
+          "Advanced Firing Device",
+          "MicroDAGR",
+          "GD300 Android",
+          "Rugged Tablet"
+        ],
+        "Headgear": [
+          "Field Support Helmet"
+        ],
+        "Uniform": [
+          "Field Support Uniform"
+        ],
+        "Vest": [
+          "Clone Trooper Holster",
+          "Field Support Suspenders",
+          "Equivelant Rank Vest"
+        ],
+        "Backpack": [
+          "Field Support Backpack"
+        ],
+        "Facewear": [
+          "Belt Bag",
+          "Clone Trooper P2 Helmet Interior"
+        ],
+        "NVGs": [
+          "Clone Trooper Macrobinoculars",
+          "Clone Trooper NVG Chip",
+          "Clone Tooper Rangefinder",
+          "Clone Trooper Specialist Macrobinoculars"
+        ],
+        "Binocluars": [
+          "Clone Trooper Electrobinocular",
+          "Vector 21"
+        ],
+        "Terminal": [
+          "GPS",
+          "UAV Terminal"
+        ],
+        "Communication": [
+          "CWP-8"
+        ],
+        "Watch": [
+          "Watch",
+          "Altimeter Watch"
+        ]
+      }
+    },
+    {
+      "name": "Air | Basic Equipment",
+      "training": "",
+      "equipment": {
+        "Secondary Weapon": [
+          "SE-14R"
+        ],
+        "Grenades": [
+          "Luma Grenade (Any)",
+          "Baradium-Core Thermal Detonator",
+          "Droid Attack Flare Launcher",
+          "Emergency Flare Launcher",
+          "Nacht-10 Impact Smoke (Any)",
+          "Nacht-5 Smoke Grenade (Any)",
+          "Thermal Detonator",
+          "IR Grenade",
+          "M127A1 Hand Held Signal (Any)",
+          "Halothane Grenade",
+          "Sonic Detonator"
+        ],
+        "Medical Supplies": [
+          "Bandage (Any)",
+          "Bacta 250-1000ml",
+          "Epinepherine Autoinjector",
+          "Symoxin",
+          "Tourniquet (CAT)",
+          "Splint",
+          "Surgical Kit",
+          "Anti-Chemical Inhaler"
+        ],
+        "Misc Equipment": [
+          "Cable Ties",
+          "Earplugs",
+          "Entrenching Tool",
+          "Fulton MX-991",
+          "Head Lamp",
+          "Helmet Camera",
+          "IR Strobe",
+          "Maglite XL50",
+          "Map Tools",
+          "Spray Paint (Any)",
+          "Wirecutter",
+          "ALCD Lockpick",
+          "Entrenching Tool",
+          "UAV Battery",
+          "Advanced Firing Device",
+          "MicroDAGR",
+          "GD300 Android",
+          "Rugged Tablet"
+        ],
+        "Headgear": [
+          "Clone Pilot Helmet"
+        ],
+        "Uniform": [
+          "Clone Pilot Armor"
+        ],
+        "Vest": [
+          "Clone Trooper Holster",
+          "Field Support Suspenders",
+          "Equivelant Rank Vest"
+        ],
+        "Backpack": [
+          "Clone Pilot Survival Pack (X-Ray)"
+        ],
+        "Facewear": [
+          "Belt Bag",
+          "Clone Trooper P2 Helmet Interior"
+        ],
+        "NVGs": [
+          "Katarn Mk1 Visor Chip"
+        ],
+        "Binocluars": [
+          "Clone Trooper Electrobinocular",
+          "Vector 21"
+        ],
+        "Terminal": [
+          "GPS",
+          "UAV Terminal"
+        ],
+        "Communication": [
+          "CWP-8"
+        ],
+        "Watch": [
+          "Watch",
+          "Altimeter Watch"
+        ]
+      }
+    },
+    {
+      "name": "Paramedic",
+      "training": "",
+      "equipment": {
+        "Secondary Weapon": [
+          "Field Defibrilation Unit"
+        ],
+        "Medical Supplies": [
+          "Bacta Patch",
+          "Bacta Spray",
+          "Batroxobine",
+          "Deraformine",
+          "Morphine Autoinjector",
+          "Nevastrin-8",
+          "Pentabenzadrenolyne (PBA)",
+          "Personal Aid Kit",
+          "RFX/K Medisensor",
+          "Splint",
+          "Surgical Kit",
+          "Vutalamine",
+          "Anti-Chemical Inhaler"
+        ],
+        "Misc Equipment": [
+          "Stretcher (Folded)"
+        ],
+        "Headgear": [
+          "Field Support Medic Helmet"
+        ],
+        "Uniform": [
+          "Field Support Medic Armour"
+        ]
+      }
+    },
+    {
+      "name": "Combat Engineer",
+      "training": "",
+      "equipment": {
+        "Tertiary Weapon": [
+          "RPS-6"
+        ],
+        "Explosives": [
+          "Anti-Personnel Tripwire Mine",
+          "APERS Mine Dispenser",
+          "HX-AT Mine",
+          "M18A1 Claymore",
+          "VS-50 Anti-Personnel Mine",
+          "[DB-90] Breaching Charge",
+          "Detpack",
+          "DP-3",
+          "EC-01",
+          "M4A1 Slam"
+        ],
+        "Misc Equipment": [
+          "M57 Firing Device",
+          "Defusal Kit",
+          "TRX-12 Mine Detection System",
+          "Rope (Any)",
+          "Toolkit",
+          "Wirecutter",
+          "AD-BM",
+          "PAAP/PATP"
+        ]
+      }
+    }
+  ]
+}

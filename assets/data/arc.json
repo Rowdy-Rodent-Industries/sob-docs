@@ -1,0 +1,887 @@
+{
+  "categories": [
+    "Primary Weapon",
+    "Secondary Weapon",
+    "Tertiary Weapon",
+    "Grenades",
+    "Explosives",
+    "Drones",
+    "Medical Supplies",
+    "Misc Equipment",
+    "Headgear",
+    "Uniform",
+    "Vest",
+    "Backpack",
+    "Facewear",
+    "NVGs",
+    "Binoculars",
+    "Terminal",
+    "Communication",
+    "Watch"
+  ],
+  "qualification": {
+    "Full Spec": {
+      "name": "Rifleman | Basic Equipment",
+      "training": "Passing of ARC Passing Exam",
+      "equipment": {
+        "Primary Weapon": [
+          "Westar M5",
+          "DC-19A/C/S"
+        ],
+        "Secondary Weapon": [
+          "DC-17s",
+          "DC-17s (Dual)"
+        ],
+        "Tertiary Weapon": [
+          "RPS-6 (Disposable)",
+          "DP-23",
+          "Cinnagaran Carbine"
+        ],
+        "Grenades": [
+          "Luma Grenade (Any)",
+          "Baradium-Core Thermal Detonator",
+          "Droid Attack Flare Launcher",
+          "Emergency Flare Launcher",
+          "Nacht-10 Impact Smoke (Any)",
+          "Nacht-5 Smoke Grenade (Any)",
+          "Thermal Detonator",
+          "IR Grenade",
+          "M127A1 Hand Held Signal (Any)",
+          "Sonic Detonator",
+          "Personal Shield",
+          "Halothane Grenade",
+          "Decoy Grenade",
+          "Droid Popper"
+        ],
+        "Explosives": [
+          "DetPack"
+        ],
+        "Medical Supplies": [
+          "Bandage (Any)",
+          "Bacta 250-1000ml",
+          "Epinephrine Autoinjector",
+          "Symoxin",
+          "Tourniquet (CAT)",
+          "Anti-Chemical Inhaler",
+          "Surgical Kit | SL Only"
+        ],
+        "Misc Equipment": [
+          "ALCD-1233 Lockpick",
+          "Computer Spike",
+          "Defusal Kit",
+          "Cable Ties",
+          "Earplugs",
+          "Entrenching Tool",
+          "Fulton MX-991",
+          "Head Lamp",
+          "Helmet Camera",
+          "IR Strobe",
+          "Maglite XL50",
+          "Map Tools",
+          "MicroDAGR",
+          "MM9 HE Rocket",
+          "M57 Firing Device",
+          "Spray Paint (Any)",
+          "Wirecutter",
+          "Rugged Tablet",
+          "GD300 Android",
+          "TRX-12 Mine Detection System"
+        ],
+        "Headgear": [
+          "ARC Trooper Helmet | Role Equivelant"
+        ],
+        "Uniform": [
+          "ARC Trooper Armour | Role Equivelant"
+        ],
+        "Vest": [
+          "ARC Trooper Vest | Role Equivelant"
+        ],
+        "Backpack": [
+          "ARC Trooper Backpack"
+        ],
+        "Facewear": [
+          "ARC Trooper Rangefinder",
+          "Belt Bag",
+          "Clone Trooper Macrobinoculars",
+          "Clone Trooper P2 Helmet Interior",
+          "Clone Trooper Rangefinder",
+          "Clone Trooper Specialist Macrobinoculars"
+        ],
+        "NVGs": [
+          "ARC Rangefinder",
+          "Clone Trooper Macrobinoculars",
+          "Clone Trooper NVG Chip",
+          "Clone Tooper Rangefinder",
+          "Clone Trooper Specialist Macrobinoculars"
+        ],
+        "Binoculars": [
+          "Clone Trooper Electrobinocular",
+          "Vector 21"
+        ],
+        "Terminal": [
+          "GPS"
+        ],
+        "Communication": [
+          "CWP-8"
+        ],
+        "Watch": [
+          "Watch",
+          "Altimeter Watch"
+        ]
+      }
+    },
+    "Cadet": {
+      "name": "Cadet",
+      "training": "ARC Training",
+      "equipment": {
+        "Primary Weapon": [
+          "Westar M5",
+          "DC-19A/C/S"
+        ],
+        "Secondary Weapon": [
+          "DC-17s",
+          "DC-17s (Dual)"
+        ],
+        "Tertiary Weapon": [
+          "RPS-6 (Disposable)",
+          "DP-23",
+          "Cinnagaran Carbine"
+        ],
+        "Grenades": [
+          "Luma Grenade (Any)",
+          "Baradium-Core Thermal Detonator",
+          "Droid Attack Flare Launcher",
+          "Emergency Flare Launcher",
+          "Nacht-10 Impact Smoke (Any)",
+          "Nacht-5 Smoke Grenade (Any)",
+          "Thermal Detonator",
+          "IR Grenade",
+          "M127A1 Hand Held Signal (Any)",
+          "Sonic Detonator",
+          "Personal Shield",
+          "Halothane Grenade",
+          "Decoy Grenade",
+          "Droid Popper"
+        ],
+        "Explosives": [
+          "DetPack"
+        ],
+        "Medical Supplies": [
+          "Bandage (Any)",
+          "Bacta 250-1000ml",
+          "Epinephrine Autoinjector",
+          "Symoxin",
+          "Tourniquet (CAT)",
+          "Anti-Chemical Inhaler",
+          "Surgical Kit | SL Only"
+        ],
+        "Misc Equipment": [
+          "ALCD-1233 Lockpick",
+          "Computer Spike",
+          "Defusal Kit",
+          "Cable Ties",
+          "Earplugs",
+          "Entrenching Tool",
+          "Fulton MX-991",
+          "Head Lamp",
+          "Helmet Camera",
+          "IR Strobe",
+          "Maglite XL50",
+          "Map Tools",
+          "MicroDAGR",
+          "MM9 HE Rocket",
+          "M57 Firing Device",
+          "Spray Paint (Any)",
+          "Wirecutter",
+          "Rugged Tablet",
+          "GD300 Android",
+          "TRX-12 Mine Detection System"
+        ],
+        "Headgear": [
+          "ARC Trooper Helmet | Cadet"
+        ],
+        "Uniform": [
+          "ARC Trooper Armour | Cadet"
+        ],
+        "Vest": [
+          "ARC Trooper Vest | Cadet"
+        ],
+        "Backpack": [
+          "ARC Trooper Backpack | Cadet"
+        ],
+        "Facewear": [
+          "ARC Trooper Rangefinder",
+          "Belt Bag",
+          "Clone Trooper Macrobinoculars",
+          "Clone Trooper P2 Helmet Interior",
+          "Clone Trooper Rangefinder",
+          "Clone Trooper Specialist Macrobinoculars"
+        ],
+        "NVGs": [
+          "ARC Rangefinder",
+          "Clone Trooper Macrobinoculars",
+          "Clone Trooper NVG Chip",
+          "Clone Tooper Rangefinder",
+          "Clone Trooper Specialist Macrobinoculars"
+        ],
+        "Binoculars": [
+          "Clone Trooper Electrobinocular",
+          "Vector 21"
+        ],
+        "Terminal": [
+          "GPS"
+        ],
+        "Communication": [
+          "CWP-8"
+        ],
+        "Watch": [
+          "Watch",
+          "Altimeter Watch"
+        ]
+      }
+    }
+  },
+  "mos": {
+    "Rifleman": {
+      "training": "",
+      "equipment": {}
+    },
+    "Recon Sniper": {
+      "name": "Recon Sniper",
+      "training": "Recon Training",
+      "equipment": {
+        "Primary Weapon": [
+          "Valken-38X",
+          "Verpine Shatter Rifle",
+          "DC-19LE",
+          "DC-19X",
+          "DLT-19X",
+          "ZH Long Rifle"
+        ],
+        "Secondary Weapon": [
+          "RSKF-44 (Single Barrel)"
+        ],
+        "Tertiary Weapon": [
+          "Valken-38X | If using DC-19A/S",
+          "EE-2 Blaster Rifle | If using DC-19A/S",
+          "Verpine Shatter Rifle | If using DC-19A/S",
+          "DLT-19X | If using DC-19S"
+        ],
+        "Grenades": [
+          "Hunt IR"
+        ],
+        "Drones": [
+          "Prowler 1000 (Packed) ",
+          "Prowler-1500 (Packed)",
+          "Raven",
+          "Hornet",
+          "Wasp Recon"
+        ],
+        "Medical Supplies": [
+          "Vutalamine"
+        ],
+        "Misc Equipment": [
+          "UAV Battery ",
+          "Hunt IR Monitor",
+          "SSWT Kit"
+        ],
+        "Terminal": [
+          "UAV Terminal"
+        ]
+      },
+      "limit": ""
+    },
+    "Field Surgeon": {
+      "name": "Field Surgeon\n(One Per Squad)",
+      "training": "Advanced Medical",
+      "equipment": {
+        "Secondary Weapon": [
+          "Field Defibrilation Unit"
+        ],
+        "Medical Supplies": [
+          "Adenosine Autoinjector",
+          "Bacta Patch",
+          "Bacta Spray",
+          "Batroxobine",
+          "Morphine Autoinjector",
+          "Nevastrin-8",
+          "Pentabenzadrenolyne",
+          "RFX/K Medisensor",
+          "Splints",
+          "Surgical Kit"
+        ]
+      },
+      "limit": "(One Per Squad)"
+    },
+    "Explosive Specialist": {
+      "name": "Explosive Specialist",
+      "training": "EOD",
+      "equipment": {
+        "Primary Weapon": [
+          "Westar M5 GL",
+          "DC-15A/S/C GL",
+          "ZH LR GL"
+        ],
+        "Tertiary Weapon": [
+          "RPS-6",
+          "RPS-6 Heavy Projectile",
+          "PCB-99 | 1 Per Platoon"
+        ],
+        "Grenades": [
+          "Throwable Charge",
+          "Magnetic Explosive Device"
+        ],
+        "Explosives": [
+          "HX-AT Mine",
+          "DB-90 Breaching Charge",
+          "EC-01",
+          "M18A1 Claymore",
+          "M4A1 SLAM",
+          "PMR-3 Anti-Personnel Tripwire Mine",
+          "VS-50 Anti-Personnel Mine"
+        ],
+        "Misc Equipment": [
+          "Advanced Firing Device",
+          "Mine Detector"
+        ]
+      },
+      "limit": ""
+    },
+    "CQC": {
+      "name": "CQC",
+      "training": "Assault",
+      "equipment": {
+        "Primary Weapon": [
+          "DC-15S",
+          "DP-23"
+        ],
+        "Secondary Weapon": [
+          "RSKF-44 (Single Barrel)"
+        ],
+        "Explosives": [
+          "DB-90 Breaching Charge"
+        ],
+        "Misc Equipment": [
+          "ALCD-1233 Lockpick",
+          "Axe",
+          "Defusal Kit",
+          "M57 Firing Device",
+          "Riot Shield"
+        ]
+      },
+      "limit": ""
+    },
+    "Fire Support": {
+      "name": "Fire Support",
+      "training": "ARC Training",
+      "equipment": {
+        "Primary Weapon": [
+          "Z-6",
+          "DC-15L",
+          "Valken-39Y"
+        ],
+        "Tertiary Weapon": [
+          "RD-4 | 1 Per Platoon"
+        ]
+      },
+      "limit": ""
+    },
+    "Technician": {
+      "name": "Technician",
+      "training": "Tech",
+      "equipment": {
+        "Primary Weapon": [
+          "DC-19SC"
+        ],
+        "Secondary Weapon": [
+          "Spectrum Device"
+        ],
+        "Tertiary Weapon": [
+          "EPL-2 EMP Launcher | 1 Per Platoon"
+        ],
+        "Grenades": [
+          "Auto-Turret (Packed)"
+        ],
+        "Drones": [
+          "Blaster Turret (Packed)",
+          "MSE-6 (Packed)",
+          "Prowler-1000 (Packed)",
+          "Prowler-1500 (Packed)",
+          "Prowler-Sniper (Packed)",
+          "Honeybadger",
+          "Raven",
+          "Hornet",
+          "Wasp (All Variants)",
+          "PAAP",
+          "PATP"
+        ],
+        "Misc Equipment": [
+          "Droid Caller",
+          "MSE-6 Maintenance Kit",
+          "MSE-6 Series Manual",
+          "Tech Antenna",
+          "Technician's Datapad",
+          "UAV Battery",
+          "Shadow Technician's Datapad"
+        ],
+        "Backpack": [
+          "ARC Trooper Backpack | Tech"
+        ],
+        "Terminal": [
+          "UAV Terminal"
+        ]
+      },
+      "limit": ""
+    },
+    "Exotic Weapons Specialist": {
+      "name": "Exotic Weapons Specialist",
+      "training": "ARC Training",
+      "equipment": {
+        "Primary Weapon": [
+          "Bowcaster | 1 Per Platoon",
+          "ZH-73 Assault Rifle",
+          "ACP Repeater Gun",
+          "LS 150 Heavy Repeater",
+          "T-20 Repeater Gun"
+        ],
+        "Secondary Weapon": [
+          "RSKF-44 (Single Barrel)"
+        ],
+        "Tertiary Weapon": [
+          "ACP Array Gun",
+          "PCB-99 | 1 Per Platoon",
+          "EPL-2 EMP Launcher | 1 Per Platoon",
+          "NT-242 | If using DC-19S/C | 1 Per Platoon",
+          "FC-36"
+        ]
+      },
+      "limit": ""
+    }
+  },
+  "source_columns": [
+    {
+      "name": "Rifleman | Basic Equipment",
+      "training": "Passing of ARC Passing Exam",
+      "equipment": {
+        "Primary Weapon": [
+          "Westar M5",
+          "DC-19A/C/S"
+        ],
+        "Secondary Weapon": [
+          "DC-17s",
+          "DC-17s (Dual)"
+        ],
+        "Tertiary Weapon": [
+          "RPS-6 (Disposable)",
+          "DP-23",
+          "Cinnagaran Carbine"
+        ],
+        "Grenades": [
+          "Luma Grenade (Any)",
+          "Baradium-Core Thermal Detonator",
+          "Droid Attack Flare Launcher",
+          "Emergency Flare Launcher",
+          "Nacht-10 Impact Smoke (Any)",
+          "Nacht-5 Smoke Grenade (Any)",
+          "Thermal Detonator",
+          "IR Grenade",
+          "M127A1 Hand Held Signal (Any)",
+          "Sonic Detonator",
+          "Personal Shield",
+          "Halothane Grenade",
+          "Decoy Grenade",
+          "Droid Popper"
+        ],
+        "Explosives": [
+          "DetPack"
+        ],
+        "Medical Supplies": [
+          "Bandage (Any)",
+          "Bacta 250-1000ml",
+          "Epinephrine Autoinjector",
+          "Symoxin",
+          "Tourniquet (CAT)",
+          "Anti-Chemical Inhaler",
+          "Surgical Kit | SL Only"
+        ],
+        "Misc Equipment": [
+          "ALCD-1233 Lockpick",
+          "Computer Spike",
+          "Defusal Kit",
+          "Cable Ties",
+          "Earplugs",
+          "Entrenching Tool",
+          "Fulton MX-991",
+          "Head Lamp",
+          "Helmet Camera",
+          "IR Strobe",
+          "Maglite XL50",
+          "Map Tools",
+          "MicroDAGR",
+          "MM9 HE Rocket",
+          "M57 Firing Device",
+          "Spray Paint (Any)",
+          "Wirecutter",
+          "Rugged Tablet",
+          "GD300 Android",
+          "TRX-12 Mine Detection System"
+        ],
+        "Headgear": [
+          "ARC Trooper Helmet | Role Equivelant"
+        ],
+        "Uniform": [
+          "ARC Trooper Armour | Role Equivelant"
+        ],
+        "Vest": [
+          "ARC Trooper Vest | Role Equivelant"
+        ],
+        "Backpack": [
+          "ARC Trooper Backpack"
+        ],
+        "Facewear": [
+          "ARC Trooper Rangefinder",
+          "Belt Bag",
+          "Clone Trooper Macrobinoculars",
+          "Clone Trooper P2 Helmet Interior",
+          "Clone Trooper Rangefinder",
+          "Clone Trooper Specialist Macrobinoculars"
+        ],
+        "NVGs": [
+          "ARC Rangefinder",
+          "Clone Trooper Macrobinoculars",
+          "Clone Trooper NVG Chip",
+          "Clone Tooper Rangefinder",
+          "Clone Trooper Specialist Macrobinoculars"
+        ],
+        "Binoculars": [
+          "Clone Trooper Electrobinocular",
+          "Vector 21"
+        ],
+        "Terminal": [
+          "GPS"
+        ],
+        "Communication": [
+          "CWP-8"
+        ],
+        "Watch": [
+          "Watch",
+          "Altimeter Watch"
+        ]
+      }
+    },
+    {
+      "name": "Cadet",
+      "training": "ARC Training",
+      "equipment": {
+        "Primary Weapon": [
+          "Westar M5",
+          "DC-19A/C/S"
+        ],
+        "Secondary Weapon": [
+          "DC-17s",
+          "DC-17s (Dual)"
+        ],
+        "Tertiary Weapon": [
+          "RPS-6 (Disposable)",
+          "DP-23",
+          "Cinnagaran Carbine"
+        ],
+        "Grenades": [
+          "Luma Grenade (Any)",
+          "Baradium-Core Thermal Detonator",
+          "Droid Attack Flare Launcher",
+          "Emergency Flare Launcher",
+          "Nacht-10 Impact Smoke (Any)",
+          "Nacht-5 Smoke Grenade (Any)",
+          "Thermal Detonator",
+          "IR Grenade",
+          "M127A1 Hand Held Signal (Any)",
+          "Sonic Detonator",
+          "Personal Shield",
+          "Halothane Grenade",
+          "Decoy Grenade",
+          "Droid Popper"
+        ],
+        "Explosives": [
+          "DetPack"
+        ],
+        "Medical Supplies": [
+          "Bandage (Any)",
+          "Bacta 250-1000ml",
+          "Epinephrine Autoinjector",
+          "Symoxin",
+          "Tourniquet (CAT)",
+          "Anti-Chemical Inhaler",
+          "Surgical Kit | SL Only"
+        ],
+        "Misc Equipment": [
+          "ALCD-1233 Lockpick",
+          "Computer Spike",
+          "Defusal Kit",
+          "Cable Ties",
+          "Earplugs",
+          "Entrenching Tool",
+          "Fulton MX-991",
+          "Head Lamp",
+          "Helmet Camera",
+          "IR Strobe",
+          "Maglite XL50",
+          "Map Tools",
+          "MicroDAGR",
+          "MM9 HE Rocket",
+          "M57 Firing Device",
+          "Spray Paint (Any)",
+          "Wirecutter",
+          "Rugged Tablet",
+          "GD300 Android",
+          "TRX-12 Mine Detection System"
+        ],
+        "Headgear": [
+          "ARC Trooper Helmet | Cadet"
+        ],
+        "Uniform": [
+          "ARC Trooper Armour | Cadet"
+        ],
+        "Vest": [
+          "ARC Trooper Vest | Cadet"
+        ],
+        "Backpack": [
+          "ARC Trooper Backpack | Cadet"
+        ],
+        "Facewear": [
+          "ARC Trooper Rangefinder",
+          "Belt Bag",
+          "Clone Trooper Macrobinoculars",
+          "Clone Trooper P2 Helmet Interior",
+          "Clone Trooper Rangefinder",
+          "Clone Trooper Specialist Macrobinoculars"
+        ],
+        "NVGs": [
+          "ARC Rangefinder",
+          "Clone Trooper Macrobinoculars",
+          "Clone Trooper NVG Chip",
+          "Clone Tooper Rangefinder",
+          "Clone Trooper Specialist Macrobinoculars"
+        ],
+        "Binoculars": [
+          "Clone Trooper Electrobinocular",
+          "Vector 21"
+        ],
+        "Terminal": [
+          "GPS"
+        ],
+        "Communication": [
+          "CWP-8"
+        ],
+        "Watch": [
+          "Watch",
+          "Altimeter Watch"
+        ]
+      }
+    },
+    {
+      "name": "Recon Sniper",
+      "training": "Recon Training",
+      "equipment": {
+        "Primary Weapon": [
+          "Valken-38X",
+          "Verpine Shatter Rifle",
+          "DC-19LE",
+          "DC-19X",
+          "DLT-19X",
+          "ZH Long Rifle"
+        ],
+        "Secondary Weapon": [
+          "RSKF-44 (Single Barrel)"
+        ],
+        "Tertiary Weapon": [
+          "Valken-38X | If using DC-19A/S",
+          "EE-2 Blaster Rifle | If using DC-19A/S",
+          "Verpine Shatter Rifle | If using DC-19A/S",
+          "DLT-19X | If using DC-19S"
+        ],
+        "Grenades": [
+          "Hunt IR"
+        ],
+        "Drones": [
+          "Prowler 1000 (Packed) ",
+          "Prowler-1500 (Packed)",
+          "Raven",
+          "Hornet",
+          "Wasp Recon"
+        ],
+        "Medical Supplies": [
+          "Vutalamine"
+        ],
+        "Misc Equipment": [
+          "UAV Battery ",
+          "Hunt IR Monitor",
+          "SSWT Kit"
+        ],
+        "Terminal": [
+          "UAV Terminal"
+        ]
+      }
+    },
+    {
+      "name": "Field Surgeon\n(One Per Squad)",
+      "training": "Advanced Medical",
+      "equipment": {
+        "Secondary Weapon": [
+          "Field Defibrilation Unit"
+        ],
+        "Medical Supplies": [
+          "Adenosine Autoinjector",
+          "Bacta Patch",
+          "Bacta Spray",
+          "Batroxobine",
+          "Morphine Autoinjector",
+          "Nevastrin-8",
+          "Pentabenzadrenolyne",
+          "RFX/K Medisensor",
+          "Splints",
+          "Surgical Kit"
+        ]
+      }
+    },
+    {
+      "name": "Explosive Specialist",
+      "training": "EOD",
+      "equipment": {
+        "Primary Weapon": [
+          "Westar M5 GL",
+          "DC-15A/S/C GL",
+          "ZH LR GL"
+        ],
+        "Tertiary Weapon": [
+          "RPS-6",
+          "RPS-6 Heavy Projectile",
+          "PCB-99 | 1 Per Platoon"
+        ],
+        "Grenades": [
+          "Throwable Charge",
+          "Magnetic Explosive Device"
+        ],
+        "Explosives": [
+          "HX-AT Mine",
+          "DB-90 Breaching Charge",
+          "EC-01",
+          "M18A1 Claymore",
+          "M4A1 SLAM",
+          "PMR-3 Anti-Personnel Tripwire Mine",
+          "VS-50 Anti-Personnel Mine"
+        ],
+        "Misc Equipment": [
+          "Advanced Firing Device",
+          "Mine Detector"
+        ]
+      }
+    },
+    {
+      "name": "CQC",
+      "training": "Assault",
+      "equipment": {
+        "Primary Weapon": [
+          "DC-15S",
+          "DP-23"
+        ],
+        "Secondary Weapon": [
+          "RSKF-44 (Single Barrel)"
+        ],
+        "Explosives": [
+          "DB-90 Breaching Charge"
+        ],
+        "Misc Equipment": [
+          "ALCD-1233 Lockpick",
+          "Axe",
+          "Defusal Kit",
+          "M57 Firing Device",
+          "Riot Shield"
+        ]
+      }
+    },
+    {
+      "name": "Fire Support",
+      "training": "ARC Training",
+      "equipment": {
+        "Primary Weapon": [
+          "Z-6",
+          "DC-15L",
+          "Valken-39Y"
+        ],
+        "Tertiary Weapon": [
+          "RD-4 | 1 Per Platoon"
+        ]
+      }
+    },
+    {
+      "name": "Technician",
+      "training": "Tech",
+      "equipment": {
+        "Primary Weapon": [
+          "DC-19SC"
+        ],
+        "Secondary Weapon": [
+          "Spectrum Device"
+        ],
+        "Tertiary Weapon": [
+          "EPL-2 EMP Launcher | 1 Per Platoon"
+        ],
+        "Grenades": [
+          "Auto-Turret (Packed)"
+        ],
+        "Drones": [
+          "Blaster Turret (Packed)",
+          "MSE-6 (Packed)",
+          "Prowler-1000 (Packed)",
+          "Prowler-1500 (Packed)",
+          "Prowler-Sniper (Packed)",
+          "Honeybadger",
+          "Raven",
+          "Hornet",
+          "Wasp (All Variants)",
+          "PAAP",
+          "PATP"
+        ],
+        "Misc Equipment": [
+          "Droid Caller",
+          "MSE-6 Maintenance Kit",
+          "MSE-6 Series Manual",
+          "Tech Antenna",
+          "Technician's Datapad",
+          "UAV Battery",
+          "Shadow Technician's Datapad"
+        ],
+        "Backpack": [
+          "ARC Trooper Backpack | Tech"
+        ],
+        "Terminal": [
+          "UAV Terminal"
+        ]
+      }
+    },
+    {
+      "name": "Exotic Weapons Specialist",
+      "training": "ARC Training",
+      "equipment": {
+        "Primary Weapon": [
+          "Bowcaster | 1 Per Platoon",
+          "ZH-73 Assault Rifle",
+          "ACP Repeater Gun",
+          "LS 150 Heavy Repeater",
+          "T-20 Repeater Gun"
+        ],
+        "Secondary Weapon": [
+          "RSKF-44 (Single Barrel)"
+        ],
+        "Tertiary Weapon": [
+          "ACP Array Gun",
+          "PCB-99 | 1 Per Platoon",
+          "EPL-2 EMP Launcher | 1 Per Platoon",
+          "NT-242 | If using DC-19S/C | 1 Per Platoon",
+          "FC-36"
+        ]
+      }
+    }
+  ]
+}

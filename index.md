@@ -14,6 +14,10 @@ Welcome to the SOB documentation library. Browse by section or use **Search docu
 - [SOB Leadership Structure]({{ '/community/leadership_structure' | relative_url }}) — Leadership Structure
 - [SOB Path to Specialization]({{ '/community/spec_path' | relative_url }}) — The guide to how to be come specialized
 
+## Kit & Equipment Guides
+
+- [Interactive Kit & Equipment Guide]({{ '/kit-guides/' | relative_url }}) — Equipment allowances, MOS requirements, qualification restrictions, and approved equipment for all Brigade divisions.
+
 ## Mission Making
 
 - [Objective Collection]({{ '/missionmaking/objective-collection' | relative_url }}) — mission objective ideas and outcomes
