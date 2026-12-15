@@ -1,7 +1,7 @@
 (async function(){
  const root=document.getElementById('arc-kit'); if(!root)return;
  try {
- const divisions={'Trooper':'trooper','ARC':'arc','Commando':'commando','Jump Trooper':'jumptrooper','Warden':'support'}; const datasets={}; await Promise.all(Object.entries(divisions).map(async ([name,slug])=>{const res=await fetch(root.dataset.source+slug+'.json');if(!res.ok)throw Error(name+': HTTP '+res.status);datasets[name]=await res.json()})); let data=datasets.Trooper;
+ const divisions={'Trooper':'trooper','ARC':'arc','Commando':'commando','Jump Trooper':'jumptrooper','Warden':'warden'}; const datasets={}; await Promise.all(Object.entries(divisions).map(async ([name,slug])=>{const res=await fetch(root.dataset.source+slug+'.json');if(!res.ok)throw Error(name+': HTTP '+res.status);datasets[name]=await res.json()})); let data=datasets.Trooper;
  const el=(tag,text,cls)=>{const e=document.createElement(tag);if(text)e.textContent=text;if(cls)e.className=cls;return e};
  const add=(parent,tag,text,cls)=>{const e=el(tag,text,cls);parent.append(e);return e};
  root.replaceChildren();add(root,'h1','SOB Kit Guide');add(root,'p','Special Operations Brigade · Equipment allowances');

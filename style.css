@@ -50,6 +50,7 @@
     <div class="navlabel">MISSION MAKING</div>
     <a href="{{ '/missionmaking/objective-collection' | relative_url }}">Objective Collection</a>
     <a href="{{ '/missionmaking/zeus-asset-limitations' | relative_url }}">Zeus Asset Limitations</a>
+    <a href="{{ '/mission-making/validation-checklist.html' | relative_url }}">Mission Validation Checklist</a>
 
     <div class="navlabel">FIELD REFERENCES</div>
     <a href="{{ '/field-docs/map-marker-cheat-sheet' | relative_url }}">Map Marker Cheat Sheet</a>

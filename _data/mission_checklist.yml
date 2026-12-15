@@ -1,0 +1,208 @@
+# Derived from SOB Mission Submission Form (PDF export, December 15, 2026).
+# Stable IDs preserve local checklist progress.
+complete: true
+sections:
+- id: general-settings
+  title: General Settings
+  description: Ensure that the indicated properties are set accordingly in the General Settings menu.
+  groups:
+  - id: presentation-overview
+    title: Presentation & Overview
+    items:
+    - id: title
+      text: Title - Your Operation's Name
+    - id: author
+      text: Author - Your name as it appears on Discord
+    - id: picture
+      text: Picture File Paths - \z\rri\Addons\common\data\insignias\SOB_insignia_ca.paa
+    - id: dlc
+      text: DLC - Set to "none"
+    - id: require-dlc
+      text: Require DLC - Unticked
+    image: /media/mission-checklist/presentation-overview.jpg
+    image_alt: 'Arma 3 Eden Editor: General presentation, overview and loading screen settings.'
+    image_caption: Reference configuration from the original mission submission form.
+  - id: states-misc
+    title: States & Misc
+    items:
+    - id: briefing
+      text: Show Briefing - Unticked
+    - id: debriefing
+      text: Show Debriefing - Unticked
+    - id: saving
+      text: Enable Saving - Unticked
+    - id: map
+      text: Show Map - Ticked
+    - id: compass
+      text: Show Compass - Ticked
+    - id: watch
+      text: Show Watch - Ticked
+    - id: gps
+      text: Show GPS - Ticked
+    - id: hud
+      text: Show HUD - Ticked
+    - id: uav
+      text: Show UAV Feed - Ticked
+    - id: flight
+      text: Advanced Flight Model - Unticked
+    - id: console
+      text: Debug Console - Available for host or logged in admin
+    - id: target-debug
+      text: Enable Target Debugging - Unticked
+    - id: allegiance
+      text: Independents Allegiance - As required
+    - id: binarize
+      text: Binarize the Scenario File - Unticked
+    - id: friendly
+      text: Hide Friendly Units - Ticked
+    - id: hostile
+      text: Hide Hostile Units - Ticked
+    - id: mines
+      text: Hide Mines - Ticked
+    - id: pings
+      text: Hide Tactical Pings - Ticked
+    - id: backup
+      text: Disable mission.sqm backup - Unticked
+    - id: zeus
+      text: Editable Objects (Zeus) - All
+    image: /media/mission-checklist/states-misc.jpg
+    image_alt: 'Arma 3 Eden Editor: General states and miscellaneous settings.'
+    image_caption: Reference configuration from the original mission submission form.
+- id: environment-settings
+  title: Environment Settings
+  description: Ensure that the indicated properties are set accordingly in the Environment Settings menu.
+  groups:
+  - id: environment
+    title: Environment
+    items:
+    - id: date
+      text: Date - Your choice
+    - id: time
+      text: Time - If specific time in mind, set mission start time here an hour earlier to account for load-in time
+    - id: multiplier
+      text: Time Multiplier - Set to 1
+    - id: forecast
+      text: Weather Forecast - Your choice, account for one hour load-in time before step-off
+    - id: weather
+      text: Additional Weather settings - Your choice, be aware that heavy rain/fog can heavily impact performance
+    - id: visual
+      text: Visual Settings - Leave Untouched
+- id: multiplayer-settings
+  title: Multiplayer Settings
+  description: Ensure that the indicated properties are set accordingly in the Multiplayer Settings menu.
+  groups:
+  - id: multiplayer
+    title: Multiplayer
+    items:
+    - id: game-type
+      text: Game Type - Cooperative Mission
+    - id: min-players
+      text: Min. Players - 0
+    - id: max-players
+      text: Max. Players - 100
+    - id: summary
+      text: Summary - Operation Name
+    - id: ai
+      text: Enable AI - Unticked
+    - id: auto-assign
+      text: Auto Assign Slots - Unticked
+    - id: respawn
+      text: Respawn - Respawn on Custom Position
+    - id: rulesets
+      text: Rulesets - LRG Respawn on Start Position
+    - id: respawn-delay
+      text: Respawn Delay - Set to 00:00:05
+    - id: vehicle-respawn-delay
+      text: Vehicle Respawn Delay - Set to 00:00:00
+    - id: scoreboard
+      text: Show Scoreboard - Unticked
+    - id: manual-respawn
+      text: Allow Manual Respawn - Unticked
+    - id: ai-score
+      text: Allow AI Score - Unticked
+    - id: default
+      text: Leave all other settings at default
+    image: /media/mission-checklist/multiplayer.jpg
+    image_alt: 'Arma 3 Eden Editor: multiplayer configuration including game type, lobby and respawn.'
+    image_caption: Reference configuration from the original mission submission form.
+- id: performance-settings
+  title: Performance Settings
+  description: Ensure that the indicated properties are set accordingly in the Performance Settings menu.
+  groups:
+  - id: performance
+    title: Performance
+    items:
+    - id: dynamic-simulation
+      text: Enable Dynamic Simulation - Ticked
+    - id: characters
+      text: Characters - Set to 1500m
+    - id: manned-vehicles
+      text: Manned Vehicles - Set to 2500m
+    - id: props
+      text: Props - Set to 150m
+    - id: empty-vehicles
+      text: Empty Vehicles - Set to 2500m
+    - id: is-moving
+      text: Is Moving - Set to 3x
+    - id: view-distance
+      text: Limit by View Distance - Ticked
+    image: /media/mission-checklist/performance.jpg
+    image_alt: 'Arma 3 Eden Editor: Dynamic Simulation activation distances and modifiers.'
+    image_caption: Reference configuration from the original mission submission form.
+- id: cba-settings
+  title: CBA Settings
+  description: CBA settings are handled by the server. Only include a CBA settings file if you are changing the settings for
+    your specific mission; otherwise, it is not required.
+  notice: The original form also lists cba_settings.sqf as required in the submission ZIP. Confirm with Republic Intelligence
+    whether a file is needed when using server defaults.
+  groups: []
+- id: finishing-touches
+  title: Finishing Touches
+  description: Ensure that you have followed the steps below to ensure best stability and performance of your mission file.
+  groups:
+  - id: finishing
+    title: Finishing Touches
+    items:
+    - id: template
+      text: Ensure the most up-to-date template and CBA Settings were used
+    - id: dynamic-units
+      text: Enable Dynamic Simulation on all units, except for Anti-Air assets and Aircraft
+    - id: floating-objects
+      text: Ensure there are no floating structures/objects (from Compositions etc.)
+    - id: blacklisted-assets
+      text: Ensure that no blacklisted assets were used; the most up-to-date list can be found in the scripts-and-docs channel
+        on Discord
+    - id: garrison-pathing
+      text: 'For units garrisoned in buildings/compositions, ensure that their pathing is disabled by adding the following
+        to their init field: this disableAI "PATH";'
+    - id: interactive-objects
+      text: Ensure that Dynamic Simulation is enabled for all objects that players can interact with, such as doors or destructible
+        buildings/walls
+    - id: noninteractive-objects
+      text: Ensure that "Enable Simple Object" is turned on, or that "Enable Simulation" is turned off for all objects that
+        players cannot directly interact with
+    - id: local-only
+      text: Do not set any objects to local only
+    - id: filename
+      text: 'Ensure your mission file name adheres to the following convention: MissionName_PartNr (omit the words "Operation",
+        "Part" or "Campaign"; file names must be as short as possible)'
+- id: submit-mission-file
+  title: Submit Mission File
+  description: Follow the steps below to submit your mission file to the Republic Intelligence team so it can be checked and
+    set up on the server. This checklist does not submit files for you.
+  groups:
+  - id: submit
+    title: Submit Mission
+    items:
+    - id: zip
+      text: Create a .zip file of your mission folder; ensure that it contains at least the mission.sqm and the cba_settings.sqf
+        files
+    - id: discord
+      text: On the SOB Discord server, use the /submit command of the bot. Ensure that you select the right day/purpose for
+        your mission file.
+    - id: dm
+      text: Follow the instructions in the bot’s DM; make sure that you send only the zip file and nothing else
+    - id: verify
+      text: Verify that your mission file has been submitted by waiting for the bot’s response in DMs
+  notice: The source form lists both files in the ZIP, but its CBA Settings section says cba_settings.sqf is only needed for
+    mission-specific changes. Confirm the requirement with Republic Intelligence before submitting.
