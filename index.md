@@ -22,7 +22,7 @@ Welcome to the SOB documentation library. Browse by section or use **Search docu
 
 - [Objective Collection]({{ '/missionmaking/objective-collection' | relative_url }}) — mission objective ideas and outcomes
 - [Zeus Asset Limitations]({{ '/missionmaking/zeus-asset-limitations' | relative_url }}) — asset and module restrictions
-- [Mission Validation Checklist]({{ '/missionmaking/validation-checklist.html' | relative_url }}) — Checklist for mission makers
+- [Mission Validation Checklist]({{ '/missionmaking/validation-checklist/' | relative_url }}) — Checklist for mission makers
 
 ## Field References
 
