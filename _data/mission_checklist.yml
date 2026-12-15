@@ -163,6 +163,7 @@ sections:
     items:
     - id: template
       text: Ensure the most up-to-date template was used.
+      notice: The templates are update via the SOB-Aux mod. Ensure that is up to date and you are using the provided templates under the groups tab.
     - id: dynamic-units
       text: Enable Dynamic Simulation on all units, except for Anti-Air assets and Aircraft
     - id: floating-objects
@@ -202,3 +203,4 @@ sections:
       text: Follow the instructions in the bot’s DM; make sure that you send only the zip file and nothing else
     - id: verify
       text: Verify that your mission file has been submitted by waiting for the bot’s response in DMs
+
