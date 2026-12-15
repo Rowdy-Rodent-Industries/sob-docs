@@ -42,10 +42,10 @@ permalink: /missionmaking/validation-checklist/
                     <span>{{ item.text | escape }}</span>
 
                     {% if item.notice %}
-                        <div class="mvc-item-notice">
-                            {{ item.notice | escape }}
-                        </div>
-                    {% endif %}
+                    <div class="mvc-notice">
+                        {{ item.notice | escape }}
+                    </div>
+                {% endif %}
                 </div>
             </label>
             {% endfor %}
