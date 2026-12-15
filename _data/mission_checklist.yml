@@ -1,5 +1,3 @@
-# Derived from SOB Mission Submission Form (PDF export, December 15, 2026).
-# Stable IDs preserve local checklist progress.
 complete: true
 sections:
 - id: general-settings
