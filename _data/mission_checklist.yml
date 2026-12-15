@@ -153,8 +153,6 @@ sections:
   title: CBA Settings
   description: CBA settings are handled by the server. Only include a CBA settings file if you are changing the settings for
     your specific mission; otherwise, it is not required.
-  notice: The original form also lists cba_settings.sqf as required in the submission ZIP. Confirm with Republic Intelligence
-    whether a file is needed when using server defaults.
   groups: []
 - id: finishing-touches
   title: Finishing Touches
@@ -164,7 +162,7 @@ sections:
     title: Finishing Touches
     items:
     - id: template
-      text: Ensure the most up-to-date template and CBA Settings were used
+      text: Ensure the most up-to-date template was used.
     - id: dynamic-units
       text: Enable Dynamic Simulation on all units, except for Anti-Air assets and Aircraft
     - id: floating-objects
@@ -204,5 +202,3 @@ sections:
       text: Follow the instructions in the bot’s DM; make sure that you send only the zip file and nothing else
     - id: verify
       text: Verify that your mission file has been submitted by waiting for the bot’s response in DMs
-  notice: The source form lists both files in the ZIP, but its CBA Settings section says cba_settings.sqf is only needed for
-    mission-specific changes. Confirm the requirement with Republic Intelligence before submitting.
