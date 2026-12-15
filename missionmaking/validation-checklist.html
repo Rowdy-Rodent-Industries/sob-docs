@@ -36,18 +36,23 @@ permalink: /missionmaking/validation-checklist/
               <details class="mvc-reference"><summary>View reference configuration</summary><figure><a href="{{ group.image | relative_url }}"><img src="{{ group.image | relative_url }}" alt="{{ group.image_alt | default: group.title | escape }}" loading="lazy"></a>{% if group.image_caption %}<figcaption>{{ group.image_caption | escape }}</figcaption>{% endif %}</figure></details>
             {% endif %}
             {% for item in group.items %}
-              <label class="mvc-item">
-                <input type="checkbox" data-key="{{ section.id | escape }}/{{ group.id | escape }}/{{ item.id | escape }}">
+              <div class="mvc-item">
+                {% assign item_key = section.id | append: '/' | append: group.id | append: '/' | append: item.id %}
+                <input type="checkbox" id="mvc-{{ item_key | escape }}" data-key="{{ item_key | escape }}">
                 <div class="mvc-item-content">
-                    <span>{{ item.text | escape }}</span>
-
-                    {% if item.notice %}
-                    <div class="mvc-notice">
-                        {{ item.notice | escape }}
+                  <label class="mvc-item-label" for="mvc-{{ item_key | escape }}">{{ item.text | escape }}</label>
+                  {% if item.notice %}
+                    <div class="mvc-notice">{{ item.notice | escape }}</div>
+                  {% endif %}
+                  {% if item.copy %}
+                    <div class="mvc-copy-block">
+                      <code>{{ item.copy | escape }}</code>
+                      <button type="button" class="mvc-copy-btn" data-copy="{{ item.copy | escape }}" aria-label="Copy {{ item.text | escape }}">Copy</button>
+                      <span class="mvc-copy-feedback" role="status" aria-live="polite"></span>
                     </div>
-                {% endif %}
+                  {% endif %}
                 </div>
-            </label>
+              </div>
             {% endfor %}
           </fieldset>
         {% endfor %}

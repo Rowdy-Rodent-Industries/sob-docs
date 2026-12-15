@@ -16,10 +16,9 @@
 .mvc-section-body { border-top: 1px solid var(--mvc-border); padding: 1rem; }
 .mvc-group { border: 0; padding: 0; margin: 1.2rem 0; min-width: 0; }
 .mvc-group legend { font-weight: 700; font-size: 1.1em; margin-bottom: .5rem; }
-.mvc-item { display: flex; gap: .65rem; padding: .65rem .35rem; align-items: flex-start; border-bottom: 1px solid var(--mvc-border); cursor: pointer; }
+.mvc-item { display: flex; gap: .65rem; padding: .65rem .35rem; align-items: flex-start; border-bottom: 1px solid var(--mvc-border); }
 .mvc-item input { flex-shrink: 0; width: 1.15rem; height: 1.15rem; margin: .2rem 0 0; accent-color: var(--mvc-accent); }
-.mvc-item span { overflow-wrap: anywhere; }
-.mvc-item input:checked + span { text-decoration: line-through; opacity: .7; }
+
 .mvc-item:hover { background: rgba(128,128,128,.08); }
 .mvc figure { margin: .5rem 0 1rem; }
 .mvc img { max-width: 100%; height: auto; border-radius: 6px; }
@@ -34,27 +33,45 @@
 .mvc .mvc-reference figure { padding: 0 .8rem .8rem; margin: 0; }
 .mvc .mvc-reference img { width: auto; max-width: min(100%, 740px); }
 
-.mvc-item-content {
-    flex: 1;
-    min-width: 0;
-    overflow-wrap: anywhere;
+/* Optional notes and copyable values for individual checklist items. */
+.mvc-item-content { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.mvc-item-label { display: block; cursor: pointer; }
+.mvc-item input[type=checkbox] { cursor: pointer; }
+.mvc-item input:checked + .mvc-item-content > .mvc-item-label {
+  text-decoration: line-through;
+  opacity: .7;
 }
-
-.mvc-item-notice {
-    margin-top: 6px;
-    padding: 6px 10px;
-    border-left: 3px solid #db9c35;
-    background: rgba(219, 156, 53, 0.08);
-    font-size: 0.85em;
-    line-height: 1.5;
+.mvc-item-content .mvc-notice { margin: .5rem 0 .25rem; font-size: .9em; }
+.mvc-copy-block {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .5rem;
+  margin: .5rem 0 .25rem;
+  padding: .5rem .75rem;
+  border: 1px solid var(--mvc-border);
+  border-radius: 6px;
+  background: rgba(128,128,128,.1);
 }
-
-.mvc-item-content .mvc-notice {
-    margin: 8px 0 4px;
-    font-size: 0.9em;
+.mvc-copy-block code {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  user-select: text;
+  font-size: .85em;
 }
-
-.mvc-item input:checked + .mvc-item-content > span {
-    text-decoration: line-through;
-    opacity: 0.7;
+.mvc-copy-btn {
+  flex-shrink: 0;
+  font: inherit;
+  font-size: .85em;
+  background: transparent;
+  color: inherit;
+  border: 1px solid var(--mvc-border);
+  border-radius: 4px;
+  padding: .35rem .65rem;
+  cursor: pointer;
 }
+.mvc-copy-btn:hover { background: rgba(128,128,128,.2); }
+.mvc-copy-feedback { flex-basis: 100%; font-size: .8em; }
+.mvc-copy-feedback:empty { display: none; }
