@@ -15,6 +15,7 @@ sections:
       text: Author - Your name as it appears on Discord
     - id: picture
       text: Picture File Paths - \z\rri\Addons\common\data\insignias\SOB_insignia_ca.paa
+      copy: '\z\rri\Addons\common\data\insignias\SOB_insignia_ca.paa'
     - id: dlc
       text: DLC - Set to "none"
     - id: require-dlc
