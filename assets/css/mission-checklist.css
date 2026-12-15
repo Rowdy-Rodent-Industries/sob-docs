@@ -72,6 +72,15 @@
   padding: .35rem .65rem;
   cursor: pointer;
 }
+
+.mvc-item-link {
+    margin-top: 6px;
+    font-size: 0.9em;
+}
+
+.mvc-item-link a {
+    text-decoration: underline;
+}
 .mvc-copy-btn:hover { background: rgba(128,128,128,.2); }
 .mvc-copy-feedback { flex-basis: 100%; font-size: .8em; }
 .mvc-copy-feedback:empty { display: none; }

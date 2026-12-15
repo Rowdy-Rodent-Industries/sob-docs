@@ -169,9 +169,10 @@ sections:
       text: Enable Dynamic Simulation on all units, except for Anti-Air assets and Aircraft
     - id: floating-objects
       text: Ensure there are no floating structures/objects (from Compositions etc.)
-    - id: blacklisted-assets
-      text: Ensure that no blacklisted assets were used; the most up-to-date list can be found in the scripts-and-docs channel
-        on Discord
+    - - id: blacklisted-assets
+    text: Ensure that no blacklisted assets were used. The most up-to-date list can be found on the Zeus Asset Limitations page.
+    link: /missionmaking/zeus-asset-limitations
+    link_text: Zeus Asset Limitations
     - id: garrison-pathing
       text: 'For units garrisoned in buildings/compositions, ensure that their pathing is disabled by adding the following
         to their init field: this disableAI "PATH";'
