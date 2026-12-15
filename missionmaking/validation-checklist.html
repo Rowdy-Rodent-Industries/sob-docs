@@ -38,8 +38,16 @@ permalink: /missionmaking/validation-checklist/
             {% for item in group.items %}
               <label class="mvc-item">
                 <input type="checkbox" data-key="{{ section.id | escape }}/{{ group.id | escape }}/{{ item.id | escape }}">
-                <span>{{ item.text | escape }}</span>
-              </label>
+                <div class="mvc-item-content">
+                    <span>{{ item.text | escape }}</span>
+
+                    {% if item.notice %}
+                        <div class="mvc-item-notice">
+                            {{ item.notice | escape }}
+                        </div>
+                    {% endif %}
+                </div>
+            </label>
             {% endfor %}
           </fieldset>
         {% endfor %}

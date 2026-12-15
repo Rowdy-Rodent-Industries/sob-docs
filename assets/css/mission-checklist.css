@@ -33,3 +33,23 @@
 .mvc .mvc-reference[open] summary::before { content: '▾ '; }
 .mvc .mvc-reference figure { padding: 0 .8rem .8rem; margin: 0; }
 .mvc .mvc-reference img { width: auto; max-width: min(100%, 740px); }
+
+.mvc-item-content {
+    flex: 1;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.mvc-item-notice {
+    margin-top: 6px;
+    padding: 6px 10px;
+    border-left: 3px solid #db9c35;
+    background: rgba(219, 156, 53, 0.08);
+    font-size: 0.85em;
+    line-height: 1.5;
+}
+
+.mvc-item input:checked + .mvc-item-content > span {
+    text-decoration: line-through;
+    opacity: 0.7;
+}
