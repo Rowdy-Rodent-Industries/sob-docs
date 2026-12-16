@@ -71,6 +71,7 @@
 
     <div class="navlabel">STANDARD OPERATING PROCEDURES</div>
     <a href="{{ '/sop/leadership-sop' | relative_url }}">Leadership SOP</a>
+    <a href="{{ '/sop/warden-sop' | relative_url }}">Warden SOP</a>
 
     <div class="navlabel">Customs Rules and Allotments</div>
     <a href="{{ '/customs/overview' | relative_url }}">Customs Overview</a>

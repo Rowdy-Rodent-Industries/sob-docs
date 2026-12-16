@@ -75,3 +75,19 @@ footer { color: var(--muted); font-family: var(--mono); }
 @media(max-width: 1050px) { .network-status { display: none; } }
 @media(max-width: 850px) { article table { display: block; overflow-x: auto; } }
 @media(prefers-reduced-motion: reduce) { *,*::before,*::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
+
+/* Section-level search: use the current holographic palette. */
+.result-path { color: var(--muted); font: 11px/1.45 var(--mono); margin-bottom: 4px; }
+.search-count { color: var(--muted); font-size: 11px; padding: 7px 15px 2px; }
+.result mark, article mark[data-sob-search-mark] {
+  background: #f5d477; color: #12202a; border-radius: 2px; padding: 0 .06em;
+}
+article [data-sob-search-focus],
+article h1[id], article h2[id], article h3[id], article h4[id], article h5[id], article h6[id],
+article [data-search-heading][id], article [id^="mvc-item-"], #kg-training {
+  scroll-margin-top: 110px;
+}
+article [data-sob-search-focus] { outline: 2px solid var(--accent); outline-offset: 4px; }
+@media (max-width: 480px) {
+  article [data-sob-search-focus], article [id] { scroll-margin-top: 90px; }
+}

@@ -25,19 +25,19 @@ permalink: /missionmaking/validation-checklist/
   <noscript>Enable JavaScript to track and save checklist progress.</noscript>
   {% for section in site.data.mission_checklist.sections %}
     <details class="mvc-section" open>
-      <summary><span>{{ section.title | escape }}</span><span class="mvc-section-count"></span></summary>
+      <summary id="mvc-section-{{ section.id | escape }}" data-search-heading="2" data-search-label="{{ section.title | escape }}"><span>{{ section.title | escape }}</span><span class="mvc-section-count"></span></summary>
       <div class="mvc-section-body">
         {% if section.description %}<p>{{ section.description | escape }}</p>{% endif %}
         {% if section.notice %}<p class="mvc-notice">{{ section.notice | escape }}</p>{% endif %}
         {% for group in section.groups %}
           <fieldset class="mvc-group">
-            <legend>{{ group.title | escape }}</legend>
+            <legend id="mvc-group-{{ section.id | escape }}-{{ group.id | escape }}" data-search-heading="3">{{ group.title | escape }}</legend>
             {% if group.image %}
               <details class="mvc-reference"><summary>View reference configuration</summary><figure><a href="{{ group.image | relative_url }}"><img src="{{ group.image | relative_url }}" alt="{{ group.image_alt | default: group.title | escape }}" loading="lazy"></a>{% if group.image_caption %}<figcaption>{{ group.image_caption | escape }}</figcaption>{% endif %}</figure></details>
             {% endif %}
             {% for item in group.items %}
-              <div class="mvc-item">
-                {% assign item_key = section.id | append: '/' | append: group.id | append: '/' | append: item.id %}
+              {% assign item_key = section.id | append: '/' | append: group.id | append: '/' | append: item.id %}
+              <div class="mvc-item" id="mvc-item-{{ item_key | escape }}">
                 <input type="checkbox" id="mvc-{{ item_key | escape }}" data-key="{{ item_key | escape }}">
                 <div class="mvc-item-content">
                   <label class="mvc-item-label" for="mvc-{{ item_key | escape }}">{{ item.text | escape }}</label>

@@ -2,15 +2,17 @@
 layout: null
 permalink: /search.json
 ---
-
-{% assign docs = site.pages | where_exp: "p", "p.title != nil" %}
-[
-{% for p in docs %}
-{% unless forloop.first %},{% endunless %}
-{
-    "title": {{ p.title | jsonify }},
-    "url": {{ p.url | relative_url | jsonify }},
-    "content": {{ p.content | markdownify | strip_html | normalize_whitespace | jsonify }}
-}
-{% endfor %}
-]
+{%- assign docs = site.pages | where: "layout", "default" -%}
+{ "version": {{ site.time | date_to_xmlschema | jsonify }}, "documents": [
+{%- assign emitted = false -%}
+{%- for p in docs -%}
+  {%- if p.title and p.search_exclude != true -%}
+    {%- if emitted -%},{%- endif -%}
+    {
+      "title": {{ p.title | jsonify }},
+      "url": {{ p.url | relative_url | jsonify }}
+    }
+    {%- assign emitted = true -%}
+  {%- endif -%}
+{%- endfor -%}
+] }
