@@ -50,7 +50,7 @@ Quick references and training handouts for SOB members.
 Operating procedures for different parts of the community 
 
 - [Leadership SOP]({{ '/sop/leadership-sop' | relative_url }})
-- [Warden SOP]({{ '/sops/warden-sop' | relative_url }})
+- [Warden SOP]({{ '/sop/warden-sop' | relative_url }})
 
 ## Customization Information
 
