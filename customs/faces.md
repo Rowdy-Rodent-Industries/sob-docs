@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Faces Rules
+title: Custom Face Rules
 category: Customs
 ---
 

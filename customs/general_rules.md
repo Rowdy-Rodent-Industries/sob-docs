@@ -1,6 +1,6 @@
 ---
 layout: default
-title: General Rules
+title: General Armor Rules
 category: Customs
 ---
 

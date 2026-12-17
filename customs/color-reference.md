@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Color Codes Reference
+title: Color References
 category: Customs
 ---
 

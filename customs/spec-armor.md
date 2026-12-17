@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Specialized Armor Rules
+title: Specialized Trooper Armor
 category: Customs
 ---
 
