@@ -243,7 +243,7 @@
   },
   "mos": {
     "Rifleman": {
-      "training": "",
+      "training": "Basic Training",
       "equipment": {}
     },
     "Recon Sniper": {

@@ -213,7 +213,7 @@
   },
   "mos": {
     "Rifleman": {
-      "training": "",
+      "training": "Basic Training",
       "equipment": {}
     },
     "Enhanced Combat Medic": {
