@@ -22,7 +22,7 @@ Reference guide to Brigade awards, recommendation authorities, and associated re
     <tr><th>Name</th><th>Description</th><th>Award Criteria</th><th>Recommendation Authority</th><th>Reward</th></tr>
   </thead>
   <tbody>
-    <tr id="support-staff-awards"><th colspan="5" scope="rowgroup">Support Staff Awards</th></tr>
+    <tr id="support-staff-awards"><th colspan="5" scope="rowgroup" style="text-align: center;">Support Staff Awards</th></tr>
     <tr id="republic-cross">
       <th scope="row">Republic Cross</th>
       <td>Awarded for constant and outstanding service to the unit.</td>
@@ -81,7 +81,7 @@ Reference guide to Brigade awards, recommendation authorities, and associated re
     </tr>
   </tbody>
   <tbody>
-    <tr id="performance-awards"><th colspan="5" scope="rowgroup">Performance Awards</th></tr>
+   <tr id="performance-awards"><th colspan="5" scope="rowgroup" style="text-align: center;">Performance Awards</th></tr>
     <tr id="order-of-the-gundark">
       <th scope="row">Order of the Gundark</th>
       <td>Awarded for outstanding performance as a billeted Commando.</td>
@@ -259,7 +259,7 @@ Reference guide to Brigade awards, recommendation authorities, and associated re
     </tr>
   </tbody>
   <tbody>
-    <tr id="operation-awards"><th colspan="5" scope="rowgroup">Operation Awards</th></tr>
+    <tr id="operation-awards"><th colspan="5" scope="rowgroup" style="text-align: center;">Operation Awards</th></tr>
     <tr id="brigade-battle-honour">
       <th scope="row">Brigade Battle Honour</th>
       <td>Awarded to a squad for exceptional performance during a Campaign.</td>
@@ -346,7 +346,7 @@ Reference guide to Brigade awards, recommendation authorities, and associated re
     </tr>
   </tbody>
   <tbody>
-    <tr id="service-stars"><th colspan="5" scope="rowgroup">Service Stars</th></tr>
+    <tr id="service-stars"><th colspan="5" scope="rowgroup" style="text-align: center;">Service Stars</th></tr>
     <tr id="platinum-service-star">
       <th scope="row">Platinum Service Star</th>
       <td>Awarded for being an active member of the unit for 2 years.</td>
