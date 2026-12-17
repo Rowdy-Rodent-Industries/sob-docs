@@ -1,7 +1,6 @@
 ---
 layout: default
 title: Custom Templates
-permalink: /templates/
 ---
 
 # Customization Templates
