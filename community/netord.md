@@ -10,25 +10,21 @@ title: NETORD
 ## Radio Assignments
 
 <style>
-.netord-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%, 250px),1fr)); gap:12px; align-items:start; }
-.netord-grid table { width:100%; margin:0; display:table; font-size:0.85rem; }
-.netord-grid th,.netord-grid td,.netord-usage th,.netord-usage td { padding:4px 6px; text-align:center; vertical-align:middle; }
+.netord-scroll { overflow-x:auto; }
+.netord-grid { display:grid; grid-template-columns:repeat(4,minmax(205px,1fr)); gap:8px; align-items:start; min-width:844px; }
+.netord-grid table { width:100%; margin:0 !important; display:table; font-size:0.78rem; table-layout:auto; }
+.netord-grid th,.netord-grid td,.netord-usage th,.netord-usage td { padding:4px 3px !important; text-align:center; vertical-align:middle; }
+.netord-grid td:nth-child(2) { white-space:nowrap; }
 .netord-usage table { width:100%; font-size:0.85rem; }
 </style>
 
+<div class="netord-scroll">
 <div class="netord-grid">
 <table>
 <tr id="command"><th colspan="3" scope="rowgroup" style="text-align: center;">Command</th></tr>
 <tr><th style="text-align: center; vertical-align: middle;">Element</th><th style="text-align: center; vertical-align: middle;">Channel</th><th style="text-align: center; vertical-align: middle;">Callsign</th></tr>
 <tr id="brigade"><td style="text-align: center; vertical-align: middle;">Brigade</td><td style="text-align: center; vertical-align: middle;">LR 45/46</td><td style="text-align: center; vertical-align: middle;">Alor</td></tr>
 <tr id="company"><td style="text-align: center; vertical-align: middle;">Company</td><td style="text-align: center; vertical-align: middle;">LR 45/46</td><td style="text-align: center; vertical-align: middle;">See Callsigns</td></tr>
-</table>
-<table>
-<tr id="detachment"><th colspan="3" scope="rowgroup" style="text-align: center;">Detachment</th></tr>
-<tr><th style="text-align: center; vertical-align: middle;">Element</th><th style="text-align: center; vertical-align: middle;">Channel</th><th style="text-align: center; vertical-align: middle;">Callsign</th></tr>
-<tr id="warden-leads"><td style="text-align: center; vertical-align: middle;">Warden Leads</td><td style="text-align: center; vertical-align: middle;">LR 46</td><td style="text-align: center; vertical-align: middle;">See ORBAT</td></tr>
-<tr id="warden"><td style="text-align: center; vertical-align: middle;">Warden</td><td style="text-align: center; vertical-align: middle;">LR 50</td><td style="text-align: center; vertical-align: middle;">See ORBAT</td></tr>
-<tr id="warden-artillery"><td style="text-align: center; vertical-align: middle;">Warden Artillery</td><td style="text-align: center; vertical-align: middle;">LR 70</td><td style="text-align: center; vertical-align: middle;">See ORBAT</td></tr>
 </table>
 <table>
 <tr id="zulu-platoon"><th colspan="3" scope="rowgroup" style="text-align: center;">Zulu Platoon</th></tr>
@@ -61,6 +57,13 @@ title: NETORD
 <tr id="echo-4"><td style="text-align: center; vertical-align: middle;">Echo 4</td><td style="text-align: center; vertical-align: middle;">SR 104</td><td style="text-align: center; vertical-align: middle;">Echo 4</td></tr>
 </table>
 <table>
+<tr id="detachment"><th colspan="3" scope="rowgroup" style="text-align: center;">Detachment</th></tr>
+<tr><th style="text-align: center; vertical-align: middle;">Element</th><th style="text-align: center; vertical-align: middle;">Channel</th><th style="text-align: center; vertical-align: middle;">Callsign</th></tr>
+<tr id="warden-leads"><td style="text-align: center; vertical-align: middle;">Warden Leads</td><td style="text-align: center; vertical-align: middle;">LR 46</td><td style="text-align: center; vertical-align: middle;">See ORBAT</td></tr>
+<tr id="warden"><td style="text-align: center; vertical-align: middle;">Warden</td><td style="text-align: center; vertical-align: middle;">LR 50</td><td style="text-align: center; vertical-align: middle;">See ORBAT</td></tr>
+<tr id="warden-artillery"><td style="text-align: center; vertical-align: middle;">Warden Artillery</td><td style="text-align: center; vertical-align: middle;">LR 70</td><td style="text-align: center; vertical-align: middle;">See ORBAT</td></tr>
+</table>
+<table>
 <tr id="alpha-platoon"><th colspan="3" scope="rowgroup" style="text-align: center;">Alpha Platoon</th></tr>
 <tr><th style="text-align: center; vertical-align: middle;">Element</th><th style="text-align: center; vertical-align: middle;">Channel</th><th style="text-align: center; vertical-align: middle;">Callsign</th></tr>
 <tr id="alpha-co"><td style="text-align: center; vertical-align: middle;">Alpha CO</td><td style="text-align: center; vertical-align: middle;">LR 41</td><td style="text-align: center; vertical-align: middle;">Alpha Lead</td></tr>
@@ -90,6 +93,7 @@ title: NETORD
 <tr id="charlie-3"><td style="text-align: center; vertical-align: middle;">Charlie 3</td><td style="text-align: center; vertical-align: middle;">SR 203</td><td style="text-align: center; vertical-align: middle;">Heretic</td></tr>
 <tr id="charlie-4"><td style="text-align: center; vertical-align: middle;">Charlie 4</td><td style="text-align: center; vertical-align: middle;">SR 204</td><td style="text-align: center; vertical-align: middle;">Nyx</td></tr>
 </table>
+</div>
 </div>
 
 ## Channel Usage
