@@ -13,6 +13,7 @@ Welcome to the SOB documentation library. Browse by section or use **Search docu
 - [SOB Discipline Guide]({{ '/community/discipline_guide' | relative_url }}) — Leadership Discipline Guide
 - [SOB Leadership Structure]({{ '/community/leadership_structure' | relative_url }}) — Leadership Structure
 - [SOB Path to Specialization]({{ '/community/spec_path' | relative_url }}) — The guide to how to be come specialized
+- [SOB Awards Information]({{ '/community/awards' | relative_url }}) — Requirements and information on Awards
 
 ## Kit & Equipment Guides
 
