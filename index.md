@@ -15,6 +15,7 @@ Welcome to the SOB documentation library. Browse by section or use **Search docu
 - [SOB Path to Specialization]({{ '/community/spec_path' | relative_url }}) — The guide to how to be come specialized
 - [SOB Awards Information]({{ '/community/awards' | relative_url }}) — Requirements and information on Awards
 - [SOB Netord]({{ '/community/netord' | relative_url }}) — Radio channels for all elements within SOB.
+- [SOB Rank Information]({{ '/community/ranks' | relative_url }}) — Rank structure for SOB.
 - [SOB Kitguide]({{ '/kit-guides/' | relative_url }}) — Equipment allowances, MOS requirements, qualification restrictions, and approved equipment for all Brigade divisions.
 
 ## Mission Making
