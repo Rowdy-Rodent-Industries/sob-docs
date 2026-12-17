@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Kit & Equipment Guide
+title: Kit Guide
 category: Kit Guides
 permalink: /kit-guides/
 ---
