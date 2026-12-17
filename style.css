@@ -46,6 +46,7 @@
     <a href="{{ '/community/leadership_structure' | relative_url }}">SOB Leadership Structure</a>
     <a href="{{ '/community/spec_path' | relative_url }}">SOB Path to Specialization</a>
     <a href="{{ '/community/awards' | relative_url }}">Awards Information</a>
+    <a href="{{ 'community/netord' | relative_url }}">Netord</a>
     <a href="{{ '/kit-guides/' | relative_url }}">Kitguide</a>
 
     <div class="navlabel">MISSION MAKING</div>
