@@ -1,0 +1,192 @@
+- name: Armor & Vests
+  id: armor-vests
+  items:
+  - name: Standard Clone Armor
+    id: clone-armor
+    file: /downloads/templates/armor-vests/clone-armor.webp
+    format: WEBP
+    width: 1920
+    height: 1120
+  - name: ARC Vest
+    id: arc-vest
+    file: /downloads/templates/armor-vests/arc-vest.webp
+    format: WEBP
+    width: 491
+    height: 979
+  - name: Jump Trooper Armor
+    id: jump-trooper-armor
+    file: /downloads/templates/armor-vests/jump-trooper-armor.webp
+    format: WEBP
+    width: 2000
+    height: 1953
+  - name: Jump Trooper Vest
+    id: jump-trooper-vest
+    file: /downloads/templates/armor-vests/jump-trooper-vest.webp
+    format: WEBP
+    width: 2000
+    height: 1680
+  - name: Commando Armor
+    id: commando-armor
+    file: /downloads/templates/armor-vests/commando-armor.webp
+    format: WEBP
+    width: 1920
+    height: 1080
+- name: Helmets
+  id: helmets
+  items:
+  - name: Phase I Helmet
+    id: phase-1-helmet
+    file: /downloads/templates/helmets/phase-1-helmet.webp
+    format: WEBP
+    width: 1500
+    height: 1151
+  - name: Phase II Helmet
+    id: phase-2-helmet
+    file: /downloads/templates/helmets/phase-2-helmet.webp
+    format: WEBP
+    width: 1650
+    height: 2048
+  - name: Airborne Helmet
+    id: airborne-helmet
+    file: /downloads/templates/helmets/airborne-helmet.webp
+    format: WEBP
+    width: 1500
+    height: 1151
+  - name: ARF Helmet
+    id: arf-helmet
+    file: /downloads/templates/helmets/arf-helmet.webp
+    format: WEBP
+    width: 1500
+    height: 1154
+  - name: Spec Ops Helmet
+    id: spec-ops-helmet
+    file: /downloads/templates/helmets/spec-ops-helmet.webp
+    format: WEBP
+    width: 1500
+    height: 1151
+  - name: Engineer Helmet
+    id: engineer-helmet
+    file: /downloads/templates/helmets/engineer-helmet.webp
+    format: WEBP
+    width: 1500
+    height: 1151
+  - name: ARC Helmet
+    id: arc-helmet
+    file: /downloads/templates/helmets/arc-helmet.webp
+    format: WEBP
+    width: 1500
+    height: 1151
+  - name: Field Support / Tanker Helmet
+    id: field-support-helmet
+    file: /downloads/templates/helmets/field-support-helmet.webp
+    format: WEBP
+    width: 2000
+    height: 1680
+  - name: Phase I Pilot Helmet
+    id: phase-1-pilot-helmet
+    file: /downloads/templates/helmets/phase-1-pilot-helmet.webp
+    format: WEBP
+    width: 1500
+    height: 1151
+  - name: Phase II Pilot Helmet
+    id: phase-2-pilot-helmet
+    file: /downloads/templates/helmets/phase-2-pilot-helmet.webp
+    format: WEBP
+    width: 1650
+    height: 2048
+- name: Backpacks & Jump Packs
+  id: backpacks-jump-packs
+  items:
+  - name: Phase II Backpack
+    id: phase-2-backpack
+    file: /downloads/templates/backpacks-jump-packs/phase-2-backpack.webp
+    format: WEBP
+    width: 2000
+    height: 1680
+  - name: Commando Backpack
+    id: commando-backpack
+    file: /downloads/templates/backpacks-jump-packs/commando-backpack.webp
+    format: WEBP
+    width: 2048
+    height: 996
+  - name: Commando EOD Backpack
+    id: commando-eod-backpack
+    file: /downloads/templates/backpacks-jump-packs/commando-eod-backpack.webp
+    format: WEBP
+    width: 2048
+    height: 996
+  - name: Commando Tech Backpack
+    id: commando-tech-backpack
+    file: /downloads/templates/backpacks-jump-packs/commando-tech-backpack.webp
+    format: WEBP
+    width: 2048
+    height: 996
+  - name: Commando RTO Backpack
+    id: commando-rto-backpack
+    file: /downloads/templates/backpacks-jump-packs/commando-rto-backpack.webp
+    format: WEBP
+    width: 2048
+    height: 996
+  - name: JT-12 Jump Pack
+    id: jt-12-jump-pack
+    file: /downloads/templates/backpacks-jump-packs/jt-12-jump-pack.webp
+    format: WEBP
+    width: 2000
+    height: 1680
+  - name: Field Support Backpack
+    id: field-support-backpack
+    file: /downloads/templates/backpacks-jump-packs/field-support-backpack.webp
+    format: WEBP
+    width: 1416
+    height: 1018
+  - name: Survival Backpack
+    id: survival-backpack
+    file: /downloads/templates/backpacks-jump-packs/survival-backpack.webp
+    format: WEBP
+    width: 900
+    height: 709
+- name: Accessories
+  id: accessories
+  items:
+  - name: ARC Kama
+    id: arc-kama
+    file: /downloads/templates/accessories/arc-kama.webp
+    format: WEBP
+    width: 1920
+    height: 1080
+  - name: Macrobinoculars
+    id: macrobinoculars
+    file: /downloads/templates/accessories/macrobinoculars.webp
+    format: WEBP
+    width: 862
+    height: 661
+  - name: Visor
+    id: visor
+    file: /downloads/templates/accessories/visor.webp
+    format: WEBP
+    width: 862
+    height: 659
+  - name: Commando Antenna
+    id: commando-antenna
+    file: /downloads/templates/accessories/commando-antenna.webp
+    format: WEBP
+    width: 2000
+    height: 1680
+- name: Awards & Insignia
+  id: awards-insignia
+  items:
+  - name: Awards & Insignia Reference
+    id: awards-insignia
+    file: /downloads/templates/awards-insignia/awards-insignia.webp
+    format: WEBP
+    width: 891
+    height: 507
+- name: Vehicles
+  id: vehicles
+  items:
+  - name: LAAT Template
+    id: laat-template
+    file: /downloads/templates/vehicles/laat-template.png
+    format: PNG
+    width: 1382
+    height: 690

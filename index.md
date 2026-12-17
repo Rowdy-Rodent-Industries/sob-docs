@@ -57,6 +57,7 @@ Operating procedures for different parts of the community
 All information pertaining to customization within the commmunity
 
 - [Customization Overview]({{ '/customs/overview' | relative_url }})
+- [Customization Tempaltes]({{ '/customs/templates' | relative_url }})
 - [General Armor Rules]({{ '/customs/general_rules' | relative_url }})
 - [Squad Naming Rules]({{ '/customs/squad-naming' | relative_url }})
 - [Custom Allotments]({{ '/customs/custom-allotments' | relative_url }})

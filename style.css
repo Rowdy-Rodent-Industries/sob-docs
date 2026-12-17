@@ -78,6 +78,7 @@
 
     <div class="navlabel">Customs Rules and Allotments</div>
     <a href="{{ '/customs/overview' | relative_url }}">Customs Overview</a>
+    <a href="{{ '/customs/templates' | relative_url }}">Custom Templates</a>
     <a href="{{ '/customs/general_rules' | relative_url }}">General Armor Rules</a>
     <a href="{{ '/customs/squad-naming' | relative_url }}">Squad Naming Rules</a>
     <a href="{{ '/customs/custom-allotments' | relative_url }}">Custom Allotments</a>
