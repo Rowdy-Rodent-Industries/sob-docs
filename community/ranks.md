@@ -7,7 +7,7 @@ title: Rank Information
 
 <style>
 .rank-table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
-.rank-table th, .rank-table td { text-align: center; vertical-align: middle; padding: 6px; border: 1px solid #426176; }
+.rank-table th, .rank-table td { text-align: center; vertical-align: middle; padding: 3px; border: 1px solid #426176; }
 .rank-table .rank-group th { text-align: center; border-top: 3px solid #a1c5db; border-bottom: 2px solid #a1c5db; }
 .rank-table td:nth-child(4) { text-align: center; }
 .rank-scroll { overflow-x: auto; }
