@@ -1,0 +1,7 @@
+---
+layout: null
+---
+{
+  "announcements": {{ site.data.announcements | default: empty | jsonify }},
+  "events": {{ site.data.events | default: empty | jsonify }}
+}

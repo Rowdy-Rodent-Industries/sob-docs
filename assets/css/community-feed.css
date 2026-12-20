@@ -1,0 +1,114 @@
+/* Load after assets/holographic.css. Uses the existing SOB theme tokens. */
+.sob-announcements {
+  display: grid;
+  gap: 1px;
+  background: var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.sob-announcements[hidden] { display: none; }
+.sob-announcement {
+  --notice-color: var(--accent);
+  background: var(--panel, var(--sidebar));
+  border-left: 4px solid var(--notice-color);
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 12px clamp(16px, 3vw, 50px);
+  font-size: 13px;
+  line-height: 1.55;
+}
+.sob-announcement[data-type="warning"] { --notice-color: #f5ca73; }
+.sob-announcement[data-type="critical"] { --notice-color: #ff9292; }
+.sob-announcement[data-type="success"] { --notice-color: #80dcb8; }
+.sob-announcement-label {
+  color: var(--notice-color);
+  text-transform: uppercase;
+  letter-spacing: .09em;
+  font: 700 10px/1.4 var(--mono, monospace);
+  flex-shrink: 0;
+}
+.sob-announcement-body { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.sob-announcement-body strong { color: var(--ink); margin-right: 8px; }
+.sob-announcement-body a { display: inline-block; margin-left: 8px; }
+.sob-announcement-close {
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--ink);
+  font: 20px/1.2 system-ui;
+  border-radius: 3px;
+  min-width: 32px;
+  min-height: 32px;
+  cursor: pointer;
+}
+.sob-announcement-close:hover { background: var(--accent-bg); }
+
+/* Third column only where it fits without crushing reference tables. */
+.sob-events-sidebar {
+  min-width: 0;
+  border-left: 1px solid var(--line);
+  background: var(--sidebar);
+  padding: 23px 16px 28px;
+}
+.sob-events-sidebar .sob-events-heading {
+  font: 700 12px/1.5 var(--mono, monospace);
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  margin: 0 0 6px;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 12px;
+  color: var(--accent);
+}
+.sob-events-timezone, .sob-events-empty {
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.5;
+  margin: 8px 0 15px;
+}
+.sob-event {
+  display: grid;
+  grid-template-columns: 48px minmax(0, 1fr);
+  gap: 11px;
+  align-items: start;
+  padding: 15px 0;
+  border-bottom: 1px solid var(--line);
+}
+.sob-event-date {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: var(--panel, var(--sidebar));
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  min-height: 52px;
+  color: var(--accent);
+  font: 11px/1.4 var(--mono, monospace);
+  text-transform: uppercase;
+}
+.sob-event-date strong { font-size: 21px; color: var(--ink); }
+.sob-event-main { min-width: 0; overflow-wrap: anywhere; }
+.sob-event-title { display: block; color: var(--ink); font-size: 13px; line-height: 1.4; font-weight: 700; }
+.sob-event-time, .sob-event-source { display: block; color: var(--muted); font-size: 11px; line-height: 1.5; margin-top: 4px; }
+.sob-event-source[data-source="discord"] { color: #aebaff; }
+.sob-event-description { margin: 8px 0 0; color: var(--ink); font-size: 12px; line-height: 1.5; white-space: pre-line; }
+.sob-event-link, .sob-calendar-link { display: inline-block; margin-top: 8px; font-size: 12px; }
+.sob-calendar-link { margin-top: 17px; font-weight: 650; }
+.sob-calendar-list .sob-event { grid-template-columns: 60px minmax(0, 1fr); padding: 20px 0; }
+.sob-calendar-list .sob-event-title { font-size: 17px; }
+.sob-calendar-list .sob-event-time,
+.sob-calendar-list .sob-event-source,
+.sob-calendar-list .sob-event-description { font-size: 13px; }
+@media (min-width: 1250px) {
+  .shell:has(> .sob-events-sidebar) { grid-template-columns: 280px minmax(0, 1fr) 260px; }
+  .shell:has(> .sob-events-sidebar) > .content { padding-inline: clamp(20px, 2.8vw, 55px); }
+  .sob-events-sidebar { position: sticky; top: 86px; max-height: calc(100vh - 86px); overflow-y: auto; align-self: start; }
+}
+@media (min-width: 851px) and (max-width: 1249px) {
+  .sob-events-sidebar { grid-column: 2; border-left: 0; border-top: 1px solid var(--line); padding-inline: clamp(24px, 6vw, 110px); }
+  .shell:has(> .sob-events-sidebar) > .sidebar { grid-row: 1 / 3; }
+}
+@media (max-width: 850px) {
+  .sob-events-sidebar { border-left: 0; border-top: 1px solid var(--line); padding: 22px; }
+  .sob-announcement { gap: 10px; align-items: flex-start; }
+  .sob-announcement-label { display: none; }
+}

@@ -1,0 +1,9 @@
+# Manual events. Set enabled: true and edit dates before publishing.
+- id: main-op-example
+  enabled: false
+  title: "Main Operation"
+  starts_at: "2027-01-09T19:00:00-05:00"
+  ends_at: "2027-01-09T21:00:00-05:00"  # optional (otherwise disappears at start)
+  description: "Main brigade operation."
+  # link: "https://discord.com/events/SERVER_ID/EVENT_ID"
+  # link_text: "Event details"

@@ -1,0 +1,42 @@
+name: Sync Discord events
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17,47 * * * *"
+permissions:
+  contents: read
+concurrency:
+  group: sob-discord-event-sync
+  cancel-in-progress: false
+jobs:
+  sync:
+    # Manual input works without Discord; opt in through a repository variable.
+    if: vars.DISCORD_SYNC_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out the publishing branch
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          token: ${{ secrets.PAGES_SYNC_TOKEN }}
+      - name: Fetch public scheduled events
+        env:
+          DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+          DISCORD_GUILD_ID: ${{ vars.DISCORD_GUILD_ID }}
+          DISCORD_EVENT_PREFIX: ${{ vars.DISCORD_EVENT_PREFIX }}
+          DISCORD_SYNC_ALL: ${{ vars.DISCORD_SYNC_ALL }}
+        run: python3 .github/scripts/sync_discord_events.py
+      - name: Commit and publish changed calendar
+        shell: bash
+        run: |
+          git add assets/data/discord-events.json
+          if git diff --cached --quiet; then
+            echo "No calendar changes."
+            exit 0
+          fi
+          git config user.name "SOB Event Sync"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update Discord event feed"
+          git pull --rebase origin main
+          git push origin HEAD:main

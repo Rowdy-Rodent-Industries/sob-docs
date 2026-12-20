@@ -1,0 +1,21 @@
+# Set enabled: true to publish. Change the id to show a revised announcement
+# to members who dismissed its previous version.
+# - id: kit-guide-update-v1
+#   enabled: false
+#   type: info                   # info, warning, critical, success
+#   title: "Kit guide update"
+#   message: "Please review the updated kit requirements before the next operation."
+#   link: "/kit-guides/"          # optional; paths beginning / are relative to the site
+#   link_text: "Review kit guide"
+#   dismissible: true
+  # Optional scheduling (ISO 8601 with time zone; end is exclusive).
+  # starts_at: "2027-01-01T09:00:00-05:00"
+  # expires_at: "2027-01-15T23:59:00-05:00"
+
+- id: holiday-break-2026
+  enabled: true
+  type: warning
+  title: "Winter Stand Down"
+  message: "Regular operations will resume on January 8th."
+  dismissible: true
+  expires_at: "2027-01-08"
