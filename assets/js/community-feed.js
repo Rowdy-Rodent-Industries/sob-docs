@@ -4,6 +4,7 @@
   const root = new URL(config.siteRoot, location.origin);
   const announcementBox = document.getElementById("sob-announcements");
   const eventBoxes = [...document.querySelectorAll("[data-sob-events]")];
+  const calendar = document.querySelector("[data-sob-calendar]");
   const allowedTypes = ["info", "warning", "critical", "success"];
   const zone = Intl.DateTimeFormat().resolvedOptions().timeZone;
   const dateFormat = new Intl.DateTimeFormat("en-US", {
@@ -35,11 +36,25 @@
     return Date.parse(value);
   }
 
+  // Dates without a time are interpreted as midnight in the visitor's local
+  // time zone. Explicit ISO timestamps still use their specified offset.
+  function announcementTime(value) {
+    if (typeof value === "string" && /^\d{4}-\d{2}-\d{2}$/.test(value)) {
+      const [year, month, day] = value.split("-").map(Number);
+      const date = new Date(0);
+      date.setFullYear(year, month - 1, day);
+      date.setHours(0, 0, 0, 0);
+      return date.getFullYear() === year && date.getMonth() === month - 1 &&
+        date.getDate() === day ? date.getTime() : NaN;
+    }
+    return time(value);
+  }
+
   function withinWindow(a, now) {
     return a && a.enabled === true && typeof a.id === "string" && a.id.trim() &&
       typeof a.message === "string" && a.message.trim() &&
-      (!a.starts_at || time(a.starts_at) <= now) &&
-      (!a.expires_at || time(a.expires_at) > now);
+      (!a.starts_at || announcementTime(a.starts_at) <= now) &&
+      (!a.expires_at || announcementTime(a.expires_at) > now);
   }
 
   function link(value, label, cls) {
@@ -125,17 +140,124 @@
     return row;
   }
 
-  function renderEvents(manual, discord, manualOK, discordOK) {
-    const events = upcoming(manual, discord);
-    for (const box of eventBoxes) {
-      const limit = Number(box.dataset.limit) || Infinity;
-      box.replaceChildren();
-      if (!events.length) box.append(el("p", "sob-events-empty",
-        manualOK && discordOK ? "No upcoming events." : "No events available from the loaded feeds."));
-      for (const event of events.slice(0, limit)) box.append(eventNode(event));
-      if (!manualOK || !discordOK) box.append(el("p", "sob-events-empty",
-        "Some events could not be loaded. Please try again later."));
+  const currentDate = new Date();
+  let viewedMonth = new Date(currentDate.getFullYear(), currentDate.getMonth(), 1);
+  let selectedDate = null;
+  let latestEvents = [];
+  let feedsOK = true;
+  const monthTitle = new Intl.DateTimeFormat("en-US", { month: "long", year: "numeric" });
+  const fullDate = new Intl.DateTimeFormat("en-US", { weekday: "long", month: "long", day: "numeric", year: "numeric" });
+  function dayKey(date) {
+    return [date.getFullYear(), String(date.getMonth() + 1).padStart(2, "0"),
+      String(date.getDate()).padStart(2, "0")].join("-");
+  }
+
+  function renderAgenda(box, events, allOK, filtered = false) {
+    const limit = Number(box.dataset.limit) || Infinity;
+    box.replaceChildren();
+    if (!events.length) box.append(el("p", "sob-events-empty",
+      allOK ? (filtered ? "No upcoming events on this date." : "No upcoming events.")
+        : "No events available from the loaded feeds."));
+    for (const event of events.slice(0, limit)) box.append(eventNode(event));
+    if (!allOK) box.append(el("p", "sob-events-empty",
+      "Some events could not be loaded. Please try again later."));
+  }
+
+  function renderCalendar(focusKey = null) {
+    if (!calendar) return;
+    const title = calendar.querySelector("[data-sob-month]");
+    const grid = calendar.querySelector("[data-sob-grid]");
+    const heading = document.querySelector("[data-sob-agenda-heading]");
+    const clear = document.querySelector("[data-sob-clear]");
+    const year = viewedMonth.getFullYear(), month = viewedMonth.getMonth();
+    const firstDay = new Date(year, month, 1).getDay();
+    const days = new Date(year, month + 1, 0).getDate();
+    const today = dayKey(new Date());
+    const byDay = new Map();
+    for (const event of latestEvents) {
+      const key = dayKey(new Date(event.start));
+      if (!byDay.has(key)) byDay.set(key, []);
+      byDay.get(key).push(event);
     }
+
+    title.textContent = monthTitle.format(viewedMonth);
+    grid.replaceChildren();
+    for (const day of ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"])
+      grid.append(el("span", "sob-calendar-weekday", day));
+    for (let i = 0; i < firstDay; i++) grid.append(el("div", "sob-calendar-blank"));
+
+    for (let day = 1; day <= days; day++) {
+      const date = new Date(year, month, day);
+      const key = dayKey(date);
+      const dayEvents = byDay.get(key) || [];
+      const button = el("button", "sob-calendar-day");
+      button.type = "button";
+      button.dataset.date = key;
+      button.setAttribute("aria-label", fullDate.format(date) + ", " + dayEvents.length +
+        (dayEvents.length === 1 ? " event" : " events"));
+      button.setAttribute("aria-pressed", String(selectedDate === key));
+      if (key === today) button.setAttribute("aria-current", "date");
+      const number = el("span", "sob-calendar-day-number", day);
+      button.append(number);
+      if (dayEvents.length) {
+        button.classList.add("has-events");
+        button.append(el("span", "sob-calendar-count", dayEvents.length +
+          (dayEvents.length === 1 ? " event" : " events")));
+        for (const event of dayEvents.slice(0, 2)) {
+          const summary = el("span", "sob-calendar-summary", event.title);
+          summary.dataset.source = event.source;
+          button.append(summary);
+        }
+        if (dayEvents.length > 2) button.append(el("span", "sob-calendar-more", "+" + (dayEvents.length - 2) + " more"));
+      }
+      button.addEventListener("click", () => {
+        selectedDate = key;
+        renderCalendar(key);
+      });
+      grid.append(button);
+      if (focusKey === key) button.focus({ preventScroll: true });
+    }
+
+    // Pad the final week to maintain consistent grid borders.
+    const trailing = (7 - (firstDay + days) % 7) % 7;
+    for (let i = 0; i < trailing; i++) grid.append(el("div", "sob-calendar-blank"));
+    heading.textContent = selectedDate
+      ? fullDate.format(new Date(selectedDate + "T00:00:00")) : "All upcoming events";
+    clear.hidden = !selectedDate;
+    const agenda = eventBoxes.find(box => box.hasAttribute("data-sob-calendar-agenda"));
+    if (agenda) renderAgenda(agenda, selectedDate ? (byDay.get(selectedDate) || []) : latestEvents,
+      feedsOK, Boolean(selectedDate));
+  }
+
+  if (calendar) {
+    const move = offset => {
+      viewedMonth = new Date(viewedMonth.getFullYear(), viewedMonth.getMonth() + offset, 1);
+      selectedDate = null;
+      renderCalendar();
+    };
+    calendar.querySelector("[data-sob-prev]").addEventListener("click", () => move(-1));
+    calendar.querySelector("[data-sob-next]").addEventListener("click", () => move(1));
+    calendar.querySelector("[data-sob-today]").addEventListener("click", () => {
+      const today = new Date();
+      viewedMonth = new Date(today.getFullYear(), today.getMonth(), 1);
+      selectedDate = null;
+      renderCalendar();
+    });
+    document.querySelector("[data-sob-clear]").addEventListener("click", () => {
+      selectedDate = null;
+      renderCalendar();
+      calendar.querySelector("[data-sob-today]").focus();
+    });
+  }
+
+  function renderEvents(manual, discord, manualOK, discordOK) {
+    latestEvents = upcoming(manual, discord);
+    feedsOK = manualOK && discordOK;
+    for (const box of eventBoxes) {
+      if (calendar && box.hasAttribute("data-sob-calendar-agenda")) continue;
+      renderAgenda(box, latestEvents, feedsOK);
+    }
+    renderCalendar();
   }
 
   async function fetchJSON(url) {
@@ -168,7 +290,8 @@
     // Avoid replacing DOM while somebody is interacting with a link/button.
     setInterval(() => {
       if (!announcementBox?.contains(document.activeElement) &&
-          !eventBoxes.some(box => box.contains(document.activeElement))) refresh();
+          !eventBoxes.some(box => box.contains(document.activeElement)) &&
+          !calendar?.contains(document.activeElement)) refresh();
     }, 60000);
   }
   init();

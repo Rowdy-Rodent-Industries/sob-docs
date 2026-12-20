@@ -99,16 +99,133 @@
 .sob-calendar-list .sob-event-source,
 .sob-calendar-list .sob-event-description { font-size: 13px; }
 @media (min-width: 1250px) {
-  .shell:has(> .sob-events-sidebar) { grid-template-columns: 280px minmax(0, 1fr) 260px; }
-  .shell:has(> .sob-events-sidebar) > .content { padding-inline: clamp(20px, 2.8vw, 55px); }
+  .shell.shell-with-events { grid-template-columns: 280px minmax(0, 1fr) 260px; }
+  .shell.shell-with-events > .content { padding-inline: clamp(20px, 2.8vw, 55px); }
   .sob-events-sidebar { position: sticky; top: 86px; max-height: calc(100vh - 86px); overflow-y: auto; align-self: start; }
 }
 @media (min-width: 851px) and (max-width: 1249px) {
   .sob-events-sidebar { grid-column: 2; border-left: 0; border-top: 1px solid var(--line); padding-inline: clamp(24px, 6vw, 110px); }
-  .shell:has(> .sob-events-sidebar) > .sidebar { grid-row: 1 / 3; }
+  .shell.shell-with-events > .sidebar { grid-row: 1 / 3; }
 }
 @media (max-width: 850px) {
   .sob-events-sidebar { border-left: 0; border-top: 1px solid var(--line); padding: 22px; }
   .sob-announcement { gap: 10px; align-items: flex-start; }
   .sob-announcement-label { display: none; }
+}
+
+/* Calendar uses the existing holographic theme, without another dependency. */
+.sob-month-calendar {
+  margin: 20px 0 30px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: var(--sidebar);
+  overflow: hidden;
+}
+.sob-calendar-toolbar, .sob-agenda-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.sob-calendar-toolbar { padding: 14px 16px; border-bottom: 1px solid var(--line); }
+.sob-calendar-toolbar .sob-calendar-month, .sob-agenda-heading h2 {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font: 650 18px/1.4 system-ui, sans-serif;
+  color: var(--ink);
+}
+.sob-calendar-controls { display: flex; gap: 6px; align-items: center; }
+.sob-calendar-controls button, .sob-agenda-heading button {
+  background: var(--panel);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  padding: 7px 11px;
+  min-height: 34px;
+  min-width: 34px;
+  font: 600 12px/1.2 system-ui, sans-serif;
+  cursor: pointer;
+}
+.sob-calendar-controls button:hover, .sob-agenda-heading button:hover {
+  background: var(--accent-bg);
+  border-color: var(--accent);
+}
+.sob-calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 1px;
+  background: var(--line);
+}
+.sob-calendar-weekday {
+  background: var(--panel);
+  padding: 8px 0;
+  text-align: center;
+  color: var(--muted);
+  font: 600 11px/1.3 var(--mono, monospace);
+}
+.sob-calendar-day, .sob-calendar-blank {
+  min-width: 0;
+  min-height: 106px;
+  padding: 8px;
+  background: var(--sidebar);
+}
+.sob-calendar-blank { background: var(--paper); }
+.sob-calendar-day {
+  border: 0;
+  border-radius: 0;
+  font: inherit;
+  text-align: left;
+  color: var(--ink);
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 3px;
+  cursor: pointer;
+}
+.sob-calendar-day:hover, .sob-calendar-day[aria-pressed="true"] { background: var(--accent-bg); }
+.sob-calendar-day[aria-pressed="true"] { box-shadow: inset 0 0 0 2px var(--accent); }
+.sob-calendar-day:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+.sob-calendar-day-number {
+  display: inline-flex;
+  width: 23px;
+  height: 23px;
+  align-items: center;
+  justify-content: center;
+  font: 600 12px/1 var(--mono, monospace);
+}
+.sob-calendar-day[aria-current="date"] .sob-calendar-day-number {
+  color: var(--paper);
+  background: var(--accent);
+  border-radius: 3px;
+}
+.sob-calendar-count, .sob-calendar-more {
+  color: var(--muted);
+  font: 10px/1.25 var(--mono, monospace);
+}
+.sob-calendar-count { color: var(--accent); }
+.sob-calendar-summary {
+  display: block;
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  border-left: 2px solid var(--accent);
+  padding: 3px 4px;
+  background: var(--panel);
+  font: 600 11px/1.3 system-ui, sans-serif;
+}
+.sob-calendar-summary[data-source="discord"] { border-left-color: #aebaff; }
+.sob-calendar-hint { margin: 0; padding: 9px 14px; color: var(--muted); font-size: 11px; }
+.sob-agenda-heading { margin: 25px 0 8px; }
+.sob-agenda-heading button[hidden] { display: none; }
+@media (max-width: 1050px) {
+  .sob-calendar-day, .sob-calendar-blank { min-height: 74px; padding: 5px; }
+  .sob-calendar-summary, .sob-calendar-more { display: none; }
+}
+@media (max-width: 480px) {
+  .sob-calendar-day, .sob-calendar-blank { min-height: 56px; padding: 4px; }
+  .sob-calendar-count { font-size: 9px; overflow-wrap: anywhere; }
+  .sob-calendar-toolbar { padding: 12px; }
 }

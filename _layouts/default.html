@@ -7,6 +7,7 @@
   <title>{{ page.title | default: site.title }} | {{ site.title }}</title>
   <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/holographic.css' | relative_url }}">
+  {% include community-feed-assets.html %}
   {% if page.url == "/" %}
   <script src="{{ '/assets/intro.js' | relative_url }}" defer></script>
   {% endif %}
@@ -32,13 +33,16 @@
       <button class="menu" id="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
     </div>
   </header>
+  {% include announcements.html %}
 
-  <div class="shell">
+  <div class="shell{% unless page.hide_events_sidebar %} shell-with-events{% endunless %}">
     <nav class="sidebar" aria-label="Documentation">
       <button class="sidebar-search" type="button" id="sidebar-search">⌕ &nbsp; Search all documents <span>/</span></button>
 
       <div class="navlabel">GET STARTED</div>
       <a href="{{ '/' | relative_url }}" {% if page.url == '/' %}aria-current="page"{% endif %}>⌂ &nbsp; Overview</a>
+
+      <a href="{{ '/events/' | relative_url }}" {% if page.url == '/events/' %}aria-current="page"{% endif %}>Event Calendar</a>
 
       <div class="navlabel">COMMUNITY</div>
       <a href="{{ '/community/sob-constitution' | relative_url }}" {% if page.title == 'SOB Constitution' %}aria-current="page"{% endif %}>SOB Constitution</a>
@@ -104,6 +108,7 @@
 
       <footer>Special Operations Brigade <span>·</span> Documentation Library {% if page.url == "/" %}<button type="button" id="replay-intro">Replay startup</button>{% endif %}</footer>
     </main>
+    {% unless page.hide_events_sidebar %}{% include events-sidebar.html %}{% endunless %}
   </div>
 
   <div class="search-overlay" id="search-dialog" role="dialog" aria-modal="true" aria-label="Search documentation" hidden>
