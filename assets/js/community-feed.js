@@ -11,6 +11,10 @@
     weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit",
     timeZoneName: "short"
   });
+  const rangeDateFormat = new Intl.DateTimeFormat("en-US", {
+    weekday: "short", month: "short", day: "numeric", year: "numeric",
+    hour: "numeric", minute: "2-digit", timeZoneName: "short"
+  });
   const monthFormat = new Intl.DateTimeFormat("en-US", { month: "short" });
 
   function el(tag, cls, value) {
@@ -127,12 +131,22 @@
     badge.setAttribute("aria-hidden", "true");
     badge.append(el("span", "", monthFormat.format(date)), el("strong", "", date.getDate()));
     const main = el("div", "sob-event-main");
-    const timeNode = el("time", "sob-event-time", dateFormat.format(date));
+    const hasEnd = Number.isFinite(e.end);
+    const multiDay = isMultiDay(e);
+    const formatter = multiDay ? rangeDateFormat : dateFormat;
+    const timeNode = el("time", "sob-event-time", (hasEnd ? "Starts: " : "") + formatter.format(date));
     timeNode.dateTime = date.toISOString();
+    const endDate = hasEnd ? new Date(e.end) : null;
     const source = el("span", "sob-event-source",
       (e.start <= Date.now() ? "In progress · " : "") + (e.source === "discord" ? "Discord event" : "Brigade event"));
     source.dataset.source = e.source;
-    main.append(el("span", "sob-event-title", e.title), timeNode, source);
+    main.append(el("span", "sob-event-title", e.title), timeNode);
+    if (endDate) {
+      const endNode = el("time", "sob-event-time sob-event-end", "Ends: " + formatter.format(endDate));
+      endNode.dateTime = endDate.toISOString();
+      main.append(endNode);
+    }
+    main.append(source);
     if (e.description) main.append(el("p", "sob-event-description", e.description));
     const anchor = link(e.link, e.link_text || (e.source === "discord" ? "View in Discord →" : "Event details →"), "sob-event-link");
     if (anchor) main.append(anchor);
@@ -150,6 +164,26 @@
   function dayKey(date) {
     return [date.getFullYear(), String(date.getMonth() + 1).padStart(2, "0"),
       String(date.getDate()).padStart(2, "0")].join("-");
+  }
+
+  // An event covers every local date whose time interval overlaps the event.
+  // Treat its end as exclusive: an event ending exactly at midnight does
+  // not occupy the next day. Events without an end occupy their start date.
+  function lastCoveredDay(event) {
+    return dayKey(new Date(Number.isFinite(event.end) ? event.end - 1 : event.start));
+  }
+
+  function isMultiDay(event) {
+    return dayKey(new Date(event.start)) !== lastCoveredDay(event);
+  }
+
+  function eventsOnDay(date, events) {
+    const start = new Date(date.getFullYear(), date.getMonth(), date.getDate()).getTime();
+    // Construct tomorrow in local time instead of adding 24 hours (DST).
+    const next = new Date(date.getFullYear(), date.getMonth(), date.getDate() + 1).getTime();
+    return events.filter(event => Number.isFinite(event.end)
+      ? event.start < next && event.end > start
+      : event.start >= start && event.start < next);
   }
 
   function renderAgenda(box, events, allOK, filtered = false) {
@@ -174,10 +208,9 @@
     const days = new Date(year, month + 1, 0).getDate();
     const today = dayKey(new Date());
     const byDay = new Map();
-    for (const event of latestEvents) {
-      const key = dayKey(new Date(event.start));
-      if (!byDay.has(key)) byDay.set(key, []);
-      byDay.get(key).push(event);
+    for (let day = 1; day <= days; day++) {
+      const date = new Date(year, month, day);
+      byDay.set(dayKey(date), eventsOnDay(date, latestEvents));
     }
 
     title.textContent = monthTitle.format(viewedMonth);
@@ -201,11 +234,19 @@
       button.append(number);
       if (dayEvents.length) {
         button.classList.add("has-events");
+        if (dayEvents.some(isMultiDay)) button.dataset.multiDay = "true";
         button.append(el("span", "sob-calendar-count", dayEvents.length +
           (dayEvents.length === 1 ? " event" : " events")));
         for (const event of dayEvents.slice(0, 2)) {
           const summary = el("span", "sob-calendar-summary", event.title);
           summary.dataset.source = event.source;
+          if (isMultiDay(event)) {
+            const first = dayKey(new Date(event.start));
+            const last = lastCoveredDay(event);
+            summary.dataset.span = key === first ? "start" : key === last ? "end" : "middle";
+            summary.title = event.title + " · " + rangeDateFormat.format(new Date(event.start)) +
+              " – " + rangeDateFormat.format(new Date(event.end));
+          }
           button.append(summary);
         }
         if (dayEvents.length > 2) button.append(el("span", "sob-calendar-more", "+" + (dayEvents.length - 2) + " more"));
